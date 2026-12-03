@@ -1,0 +1,16 @@
+name: 🧫 Wrong or confusing question
+description: A quiz question looks wrong, unclear, or disagrees with your textbook
+labels: [question-bank]
+body:
+  - type: textarea
+    attributes:
+      label: The question
+      description: Copy the question text (or describe it) and the answer the game gave.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What's wrong with it?
+      description: If you have a source (textbook, teacher, website), mention it.
+    validations:
+      required: true

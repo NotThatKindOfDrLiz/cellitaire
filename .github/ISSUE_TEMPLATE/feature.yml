@@ -1,0 +1,12 @@
+name: 💡 Idea or feature request
+description: Suggest something new for Cellitaire
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why would it help?

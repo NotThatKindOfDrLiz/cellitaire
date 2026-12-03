@@ -30,8 +30,10 @@ The build validates every question before writing `cellitaire.html` and `site/in
 
 Deploying (Cloudflare Workers static assets): `npx wrangler deploy`
 
-## A note on accuracy
-The questions were written and checked with AI help. If something disagrees with your teacher or textbook, go with them, and please [open an issue](../../issues) so it can be fixed.
+## Bugs, ideas and wrong answers
+Found a bug, a question that looks wrong, or have an idea? [Open an issue](../../issues/new/choose). There are templates for bug reports, question-bank fixes and feature requests.
+
+The questions were written and checked with AI help. If something disagrees with your teacher or textbook, go with them, and please report it so it can be fixed.
 
 ## License
 Cellitaire is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). You may share and adapt it for **non-commercial** purposes, as long as you give credit and release your version under the same license. You may not sell it, put it behind a paywall or monetize it. See [LICENSE](LICENSE).
