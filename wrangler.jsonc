@@ -1,0 +1,15 @@
+// Cloudflare config for cellitaire.com — a Worker that only serves the static files in ./site.
+// Deploy: python3 dev/build.py && npx wrangler deploy
+{
+  "name": "cellitaire",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "single-page-application"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "cellitaire.com", "custom_domain": true },
+    { "pattern": "www.cellitaire.com", "custom_domain": true }
+  ]
+}

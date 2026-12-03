@@ -1,0 +1,974 @@
+[
+ {
+  "id": "mito-01",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 1,
+  "prompt": "What is the main job of a mitochondrion?",
+  "choices": [
+   "Release energy from food as ATP",
+   "Store the cell's genetic instructions",
+   "Package proteins for shipping",
+   "Capture light energy to make sugar"
+  ],
+  "key": 0,
+  "explanation": "Mitochondria finish breaking down fuel molecules from food and trap the released energy in ATP, the cell's ready-to-spend energy carrier."
+ },
+ {
+  "id": "mito-02",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 1,
+  "prompt": "Cells \"spend\" ATP to get work done. What does ATP actually do?",
+  "choices": [
+   "Delivers usable energy to cell processes",
+   "Stores the cell's genetic code",
+   "Forms the cell's outer boundary",
+   "Captures light for photosynthesis"
+  ],
+  "key": 0,
+  "explanation": "ATP is like a charged battery: breaking one of its bonds releases a small, usable packet of energy for jobs like muscle contraction and pumping ions."
+ },
+ {
+  "id": "mito-03",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 1,
+  "prompt": "What are the reactants (starting materials) of aerobic cellular respiration?",
+  "choices": [
+   "Glucose and oxygen",
+   "Carbon dioxide and water",
+   "Glucose and carbon dioxide",
+   "Oxygen and water"
+  ],
+  "key": 0,
+  "explanation": "Glucose + oxygen → carbon dioxide + water + energy (ATP). Carbon dioxide and water are the products, which is why you breathe out CO2."
+ },
+ {
+  "id": "mito-04",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "Cyanide blocks a key protein on the mitochondrion's inner membrane. Why is it so deadly even if a person keeps breathing?",
+  "choices": [
+   "Cells can no longer make most of their ATP",
+   "It stops the lungs from taking in air",
+   "It dissolves every cell membrane",
+   "It makes cells produce far too much ATP"
+  ],
+  "key": 0,
+  "explanation": "Cyanide stops the last step that hands electrons to oxygen, so cells can't use the oxygen they receive. Without most of their ATP, heart and brain cells fail fast."
+ },
+ {
+  "id": "mito-05",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "You breathe faster during a hard run. What is the main reason at the level of your cells?",
+  "choices": [
+   "Muscle cells need more oxygen for respiration",
+   "Your lungs need to make extra ATP",
+   "Muscle cells need more carbon dioxide",
+   "Your blood needs glucose from the air"
+  ],
+  "key": 0,
+  "explanation": "Breathing is not cellular respiration, but it supports it: faster breathing delivers more oxygen to mitochondria and removes the extra CO2 they produce."
+ },
+ {
+  "id": "mito-06",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "In which part of a mitochondrion is most ATP made?",
+  "choices": [
+   "The folded inner membrane",
+   "The smooth outer membrane",
+   "The mitochondrial DNA",
+   "The surrounding cytosol"
+  ],
+  "key": 0,
+  "explanation": "The inner membrane's folds (cristae) hold the electron transport chain and ATP synthase, the enzyme that makes ATP. More folds means more room for ATP-making machinery."
+ },
+ {
+  "id": "mito-07",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 3,
+  "prompt": "Which observation best supports the idea that mitochondria evolved from bacteria that lived inside ancient cells?",
+  "choices": [
+   "They have their own circular DNA and ribosomes",
+   "They are found in both plant and animal cells",
+   "They make ATP for the rest of the cell",
+   "They are surrounded by the cytosol"
+  ],
+  "key": 0,
+  "explanation": "Like bacteria, mitochondria have small circular DNA, bacteria-like ribosomes and a double membrane, and they divide by splitting. This is the endosymbiotic theory."
+ },
+ {
+  "id": "mito-08",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 3,
+  "prompt": "During an all-out sprint, muscle cells run short of oxygen but still make a little ATP. Which stage keeps working?",
+  "choices": [
+   "Glycolysis in the cytosol",
+   "The electron transport chain",
+   "Photosynthesis in the muscle",
+   "Protein building at ribosomes"
+  ],
+  "key": 0,
+  "explanation": "Glycolysis splits glucose in the cytosol without needing oxygen, giving 2 ATP per glucose. The muscle then makes lactate so glycolysis can keep going."
+ },
+ {
+  "id": "mito-09",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "Which of these cells would you expect to contain the most mitochondria?",
+  "choices": [
+   "A heart muscle cell",
+   "A fat-storage cell",
+   "A mature red blood cell",
+   "A dead outer skin cell"
+  ],
+  "key": 0,
+  "explanation": "Heart muscle beats nonstop and needs huge amounts of ATP, so its cells are packed with mitochondria. Mature red blood cells actually have none."
+ },
+ {
+  "id": "mito-10",
+  "type": "mc",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "Some inherited disorders make mitochondria work poorly. Which tissues are usually affected most?",
+  "choices": [
+   "Muscles and brain, which use lots of energy",
+   "Bones, which mainly store calcium and minerals",
+   "Hair, which is made mostly of dead cells",
+   "Fat, which mainly stores energy for later"
+  ],
+  "key": 0,
+  "explanation": "Tissues with the highest ATP demand, like muscle and the brain, suffer first when mitochondria can't keep up, so weakness and fatigue are common symptoms."
+ },
+ {
+  "id": "mito-11",
+  "type": "riddle",
+  "topic": "Mitochondria & respiration",
+  "level": 1,
+  "prompt": "I have my own small loop of DNA.\nMy inner membrane is folded into cristae.\nI turn the energy in food into ATP.",
+  "choices": [
+   "Mitochondrion",
+   "Chloroplast",
+   "Nucleus",
+   "Golgi apparatus"
+  ],
+  "key": 0,
+  "explanation": "Mitochondria have their own small loop of DNA and a folded inner membrane, and they convert energy from food into ATP. Chloroplasts also have DNA but capture light."
+ },
+ {
+  "id": "mito-12",
+  "type": "riddle",
+  "topic": "Mitochondria & respiration",
+  "level": 3,
+  "prompt": "Enzymes in me finish breaking down fuel from glycolysis, releasing CO2.\nI'm enclosed by the folded inner membrane.\nI'm the fluid-filled center of a mitochondrion.",
+  "choices": [
+   "Matrix",
+   "Cristae",
+   "Outer membrane",
+   "Cytosol"
+  ],
+  "key": 0,
+  "explanation": "The matrix is the fluid inside a mitochondrion's inner membrane, where enzymes finish breaking down fuel and release CO2. Cristae are the folds, not the fluid."
+ },
+ {
+  "id": "mito-13",
+  "type": "tf",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "Plant cells don't need mitochondria because their chloroplasts make all their energy.",
+  "answer": false,
+  "explanation": "Myth. Plant cells have mitochondria too. Chloroplasts make sugar; mitochondria break it down into ATP, including at night and in roots that never see light."
+ },
+ {
+  "id": "mito-14",
+  "type": "tf",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "Cellular respiration takes place mainly in your lungs.",
+  "answer": false,
+  "explanation": "Myth. Lungs handle breathing (gas exchange). Cellular respiration is a chemical process that happens inside nearly every cell, mostly in mitochondria."
+ },
+ {
+  "id": "mito-15",
+  "type": "tf",
+  "topic": "Mitochondria & respiration",
+  "level": 3,
+  "prompt": "Your mitochondrial DNA is inherited almost entirely from your mother.",
+  "answer": true,
+  "explanation": "Fact. The egg contributes the embryo's mitochondria, while the sperm's few mitochondria are usually destroyed, so mitochondrial DNA follows the maternal line."
+ },
+ {
+  "id": "mito-16",
+  "type": "order",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "Put these steps in order, from eating food to powering a muscle.",
+  "steps": [
+   "You eat and digest food",
+   "Glucose enters a muscle cell",
+   "Glycolysis splits glucose in the cytosol",
+   "Mitochondria finish breaking it down",
+   "ATP powers muscle contraction"
+  ],
+  "explanation": "Digestion releases glucose, glycolysis starts its breakdown in the cytosol, and mitochondria finish the job using oxygen, making most of the ATP that muscles use."
+ },
+ {
+  "id": "mito-17",
+  "type": "spot",
+  "topic": "Mitochondria & respiration",
+  "level": 1,
+  "prompt": "Click the structure where most of this animal cell's ATP is made.",
+  "cell": "animal",
+  "target": "mitochondrion",
+  "explanation": "Mitochondria are the main site of aerobic respiration, producing most of the cell's ATP."
+ },
+ {
+  "id": "mito-18",
+  "type": "spot",
+  "topic": "Mitochondria & respiration",
+  "level": 2,
+  "prompt": "Plant cells respire too. Click the structure that uses oxygen to release energy from sugar.",
+  "cell": "plant",
+  "target": "mitochondrion",
+  "explanation": "Even cells with chloroplasts rely on mitochondria to turn sugar into ATP. Chloroplasts make sugar; mitochondria spend it."
+ },
+ {
+  "id": "chloro-01",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 1,
+  "prompt": "What is the main job of a chloroplast?",
+  "choices": [
+   "Capture light energy to make sugar",
+   "Break down sugar to release ATP",
+   "Store water to keep the cell firm",
+   "Build proteins from amino acids"
+  ],
+  "key": 0,
+  "explanation": "Chloroplasts use light energy to turn carbon dioxide and water into sugar. Breaking sugar down for ATP is the mitochondria's job."
+ },
+ {
+  "id": "chloro-02",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 1,
+  "prompt": "Why do most leaves look green?",
+  "choices": [
+   "Chlorophyll reflects green light",
+   "Chlorophyll absorbs green light best",
+   "Chloroplasts are full of green water",
+   "Cell walls are made of green cellulose"
+  ],
+  "key": 0,
+  "explanation": "Chlorophyll absorbs mostly red and blue light and reflects green, so green light is what bounces back to your eyes."
+ },
+ {
+  "id": "chloro-03",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "What are the main products of photosynthesis?",
+  "choices": [
+   "Glucose and oxygen",
+   "Carbon dioxide and water",
+   "ATP and carbon dioxide",
+   "Oxygen and water"
+  ],
+  "key": 0,
+  "explanation": "Carbon dioxide + water + light energy → glucose + oxygen. Its products are the reactants of cellular respiration, and vice versa."
+ },
+ {
+  "id": "chloro-04",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "Inside a chloroplast, where is chlorophyll found?",
+  "choices": [
+   "In the thylakoid membranes",
+   "In the outer membrane",
+   "In the cell wall",
+   "In the central vacuole"
+  ],
+  "key": 0,
+  "explanation": "Thylakoids are flattened sacs, often stacked into grana, and their membranes hold chlorophyll where light is captured."
+ },
+ {
+  "id": "chloro-05",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "A potato's underground tuber cells store lots of starch but have no chloroplasts. Where did that sugar come from?",
+  "choices": [
+   "Leaves made it and sent it down",
+   "Tuber cells built it from soil minerals",
+   "Its mitochondria built it from ATP",
+   "Its vacuoles built it from water"
+  ],
+  "key": 0,
+  "explanation": "Leaf chloroplasts make sugar, which travels through the plant to storage organs like tubers, where it is stored as starch."
+ },
+ {
+  "id": "chloro-06",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "A plant is kept in bright light but in air with no carbon dioxide. What happens to photosynthesis?",
+  "choices": [
+   "Sugar production soon stops",
+   "It releases extra oxygen instead",
+   "Its chloroplasts become mitochondria",
+   "It pulls sugar in from the air"
+  ],
+  "key": 0,
+  "explanation": "Carbon dioxide supplies the carbon atoms in sugar. Light alone provides energy, but without CO2 there is nothing to build sugar from."
+ },
+ {
+  "id": "chloro-07",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "Photosynthesis and cellular respiration are often called opposites. Which pairing shows why?",
+  "choices": [
+   "Photosynthesis uses CO2; respiration releases CO2",
+   "Photosynthesis uses O2; respiration releases O2",
+   "Both processes take place in chloroplasts",
+   "Both processes release carbon dioxide"
+  ],
+  "key": 0,
+  "explanation": "Photosynthesis takes in CO2 and gives off O2; respiration takes in O2 and gives off CO2. Plant cells do both."
+ },
+ {
+  "id": "chloro-08",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 3,
+  "prompt": "Pondweed in water gives off bubbles under a lamp. If the lamp is moved farther away, what most likely happens?",
+  "choices": [
+   "Fewer bubbles: less light slows photosynthesis",
+   "More bubbles: dim light makes plants work harder",
+   "No change: the bubbles come from the water",
+   "The bubbles turn into carbon dioxide"
+  ],
+  "key": 0,
+  "explanation": "The bubbles are mostly oxygen from photosynthesis. Less light means less energy for chloroplasts, so the rate, and the bubbling, drops."
+ },
+ {
+  "id": "chloro-09",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 3,
+  "prompt": "Chloroplasts have their own DNA and divide by splitting in two. What did they most likely evolve from?",
+  "choices": [
+   "Photosynthetic bacteria",
+   "Mitochondria inside plant cells",
+   "Pieces of the plant's nucleus",
+   "Viruses that infected algae"
+  ],
+  "key": 0,
+  "explanation": "Chloroplasts likely descend from cyanobacteria, photosynthetic bacteria that were engulfed by an ancient cell and kept instead of digested."
+ },
+ {
+  "id": "chloro-10",
+  "type": "mc",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 1,
+  "prompt": "Which of these cells would you expect to contain chloroplasts?",
+  "choices": [
+   "A spinach leaf cell",
+   "A human muscle cell",
+   "An onion bulb cell",
+   "A mushroom cell"
+  ],
+  "key": 0,
+  "explanation": "Chloroplasts are in plant cells that get light, like leaf cells. Onion bulb cells grow underground and lack them, and fungi like mushrooms never have them."
+ },
+ {
+  "id": "chloro-11",
+  "type": "riddle",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 1,
+  "prompt": "I contain stacks of flattened sacs called thylakoids.\nI'm packed with a green pigment.\nI use light energy to make sugar.",
+  "choices": [
+   "Chloroplast",
+   "Mitochondrion",
+   "Central vacuole",
+   "Cell wall"
+  ],
+  "key": 0,
+  "explanation": "Chloroplasts have stacks of thylakoids and green chlorophyll that capture light to make sugar. Mitochondria also have two membranes but break sugar down."
+ },
+ {
+  "id": "chloro-12",
+  "type": "riddle",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 3,
+  "prompt": "Water is split inside me, releasing oxygen.\nI'm often stacked in a pile called a granum.\nI'm a flattened sac inside a chloroplast whose membrane holds chlorophyll.",
+  "choices": [
+   "Thylakoid",
+   "Stroma",
+   "Crista",
+   "Cell wall"
+  ],
+  "key": 0,
+  "explanation": "Thylakoids are the flattened sacs where light is captured. Stroma is the fluid around them, and cristae are the folds inside mitochondria."
+ },
+ {
+  "id": "chloro-13",
+  "type": "tf",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 3,
+  "prompt": "Most of a tree's mass (the stuff its body is made of) comes from the soil.",
+  "answer": false,
+  "explanation": "Myth. Most of a plant's dry mass is carbon taken from CO2 in the air during photosynthesis. Soil supplies water and small amounts of minerals."
+ },
+ {
+  "id": "chloro-14",
+  "type": "tf",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "Plants photosynthesize during the day and respire only at night.",
+  "answer": false,
+  "explanation": "Myth. Plant cells respire all the time, day and night, to make ATP. In daylight photosynthesis is usually faster, so it hides the respiration."
+ },
+ {
+  "id": "chloro-15",
+  "type": "tf",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "Plant cells use sugar made in photosynthesis to build cellulose for their cell walls.",
+  "answer": true,
+  "explanation": "Fact. Cellulose is a long chain of glucose units, so sugar from photosynthesis is building material as well as fuel."
+ },
+ {
+  "id": "chloro-16",
+  "type": "order",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "Put these steps in order to trace a carbon atom from the air into a plant's sugar.",
+  "steps": [
+   "CO2 enters a leaf through tiny pores",
+   "CO2 diffuses into a leaf cell",
+   "CO2 moves into a chloroplast",
+   "The carbon is built into sugar"
+  ],
+  "explanation": "CO2 enters through leaf pores called stomata, diffuses into cells and chloroplasts, and there enzymes attach its carbon to build sugar."
+ },
+ {
+  "id": "chloro-17",
+  "type": "spot",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 1,
+  "prompt": "Click the structure that captures light energy to make sugar.",
+  "cell": "plant",
+  "target": "chloroplast",
+  "explanation": "Chloroplasts contain chlorophyll, which absorbs light to power photosynthesis."
+ },
+ {
+  "id": "chloro-18",
+  "type": "spot",
+  "topic": "Chloroplasts & photosynthesis",
+  "level": 2,
+  "prompt": "Click the green organelle that a spinach leaf cell has but a human cheek cell lacks.",
+  "cell": "plant",
+  "target": "chloroplast",
+  "explanation": "Animal cells get sugar by eating, so they have no chloroplasts. Both cell types do have mitochondria."
+ },
+ {
+  "id": "mem-01",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 1,
+  "prompt": "What is the cell membrane mainly made of?",
+  "choices": [
+   "Two layers of phospholipids with proteins",
+   "A rigid layer of cellulose fibers",
+   "A single sheet of pure protein",
+   "A tightly woven net of DNA"
+  ],
+  "key": 0,
+  "explanation": "Phospholipids form a double layer (bilayer) with water-fearing tails inside, and proteins in it act as channels, pumps and signal receivers."
+ },
+ {
+  "id": "mem-02",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 1,
+  "prompt": "During diffusion, particles spread out with a net movement from...",
+  "choices": [
+   "Higher concentration to lower concentration",
+   "Lower concentration to higher concentration",
+   "Inside the cell to outside only",
+   "Cooler regions to warmer regions only"
+  ],
+  "key": 0,
+  "explanation": "Particles move randomly, so more of them move away from crowded areas than into them. This net flow \"downhill\" needs no energy from the cell."
+ },
+ {
+  "id": "mem-03",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 1,
+  "prompt": "Osmosis is the diffusion of which substance across a membrane?",
+  "choices": [
+   "Water",
+   "Glucose",
+   "Oxygen",
+   "Salt"
+  ],
+  "key": 0,
+  "explanation": "Osmosis is specifically water moving across a selectively permeable membrane. Other substances diffuse too, but that is not called osmosis."
+ },
+ {
+  "id": "mem-04",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "Limp, wilted lettuce becomes crisp again after soaking in plain water. Why?",
+  "choices": [
+   "Water enters its cells by osmosis",
+   "Sugar leaves its cells by active transport",
+   "Its cell walls absorb oxygen from the water",
+   "Its chloroplasts make extra water"
+  ],
+  "key": 0,
+  "explanation": "Plain water has fewer dissolved particles than the cells, so water moves in. The cells swell against their walls, making the leaf firm again."
+ },
+ {
+  "id": "mem-05",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "Salt sprinkled on a slug makes it shrivel. What is happening to its cells?",
+  "choices": [
+   "Water leaves them toward the salty outside",
+   "Water rushes in until they burst",
+   "Salt dissolves their cell membranes",
+   "Salt blocks their mitochondria"
+  ],
+  "key": 0,
+  "explanation": "The salt makes the outside far more concentrated, so water leaves the slug's cells by osmosis and they shrink. Slugs have no shell or wall to resist."
+ },
+ {
+  "id": "mem-06",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "A red blood cell is placed in pure (distilled) water. What happens?",
+  "choices": [
+   "It swells and may burst",
+   "It shrinks and shrivels",
+   "It stays exactly the same size",
+   "It builds a cell wall to protect itself"
+  ],
+  "key": 0,
+  "explanation": "Water rushes in by osmosis because the cell has more dissolved particles than pure water. Animal cells have no wall to stop them bursting."
+ },
+ {
+  "id": "mem-07",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "Pancreas cells release insulin when vesicles fuse with the cell membrane and spill their contents outside. What is this called?",
+  "choices": [
+   "Exocytosis",
+   "Endocytosis",
+   "Osmosis",
+   "Diffusion"
+  ],
+  "key": 0,
+  "explanation": "Exo- means out: exocytosis exports large molecules in vesicles. Endocytosis is the reverse, pulling material in by folding the membrane around it."
+ },
+ {
+  "id": "mem-08",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "Glucose is too large and polar to slip easily through the lipid bilayer. How does it usually enter cells?",
+  "choices": [
+   "Through transport proteins in the membrane",
+   "Directly between the phospholipids",
+   "By briefly dissolving the membrane",
+   "Through pores in the nuclear envelope"
+  ],
+  "key": 0,
+  "explanation": "Carrier proteins give glucose a passage through the membrane. \"Polar\" means it has charged regions, which the oily inside of the bilayer repels."
+ },
+ {
+  "id": "mem-09",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 3,
+  "prompt": "Root hair cells keep absorbing mineral ions even when the soil has fewer of those ions than the cell. What must they use?",
+  "choices": [
+   "Active transport using ATP",
+   "Simple diffusion",
+   "Osmosis",
+   "Facilitated diffusion"
+  ],
+  "key": 0,
+  "explanation": "Moving ions from low to high concentration is uphill, so it needs pump proteins powered by ATP. Diffusion only moves things downhill."
+ },
+ {
+  "id": "mem-10",
+  "type": "mc",
+  "topic": "Membrane & transport",
+  "level": 3,
+  "prompt": "Why do most cells stay tiny? As a cell grows larger...",
+  "choices": [
+   "Its volume grows faster than its membrane area",
+   "Its membrane area grows faster than its volume",
+   "Its nucleus stops copying its DNA",
+   "Its mitochondria move out of the cell"
+  ],
+  "key": 0,
+  "explanation": "Doubling a cell's width multiplies its volume by 8 but its surface by only 4, so the membrane can't move materials in and out fast enough."
+ },
+ {
+  "id": "mem-11",
+  "type": "riddle",
+  "topic": "Membrane & transport",
+  "level": 1,
+  "prompt": "I'm a double layer of phospholipids.\nProteins float in me like boats on a lake.\nI'm the flexible boundary that controls what enters and leaves the cell.",
+  "choices": [
+   "Cell membrane",
+   "Cell wall",
+   "Nuclear envelope",
+   "Cytoplasm"
+  ],
+  "key": 0,
+  "explanation": "The cell membrane is a flexible phospholipid bilayer with proteins. The cell wall is a rigid layer outside it in plants, not a selective gatekeeper."
+ },
+ {
+  "id": "mem-12",
+  "type": "riddle",
+  "topic": "Membrane & transport",
+  "level": 3,
+  "prompt": "I let substances move only down their concentration gradient, with no ATP.\nI form a tunnel for certain ions or for water.\nI'm a protein that spans the membrane, used in facilitated diffusion.",
+  "choices": [
+   "Channel protein",
+   "Protein pump",
+   "Phospholipid",
+   "Transport vesicle"
+  ],
+  "key": 0,
+  "explanation": "Channel proteins form tunnels that let specific ions or water flow down their gradient with no ATP. Pumps, by contrast, spend ATP to move things uphill."
+ },
+ {
+  "id": "mem-13",
+  "type": "tf",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "In osmosis, water moves toward the side with less dissolved salt or sugar.",
+  "answer": false,
+  "explanation": "Myth. Water moves toward the side with MORE dissolved particles, because that side has relatively less free water. That's why salt draws water out of cells."
+ },
+ {
+  "id": "mem-14",
+  "type": "tf",
+  "topic": "Membrane & transport",
+  "level": 3,
+  "prompt": "Once particles are evenly spread out, they stop moving and diffusion ends.",
+  "answer": false,
+  "explanation": "Myth. Particles keep moving randomly forever. At equilibrium they move equally in both directions, so there is just no NET movement."
+ },
+ {
+  "id": "mem-15",
+  "type": "tf",
+  "topic": "Membrane & transport",
+  "level": 1,
+  "prompt": "Plant cells have both a cell wall and a cell membrane.",
+  "answer": true,
+  "explanation": "Fact. The membrane sits just inside the wall. The rigid wall gives support, while the membrane decides what enters and leaves."
+ },
+ {
+  "id": "mem-16",
+  "type": "order",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "Put these steps in order as a white blood cell engulfs and destroys a bacterium.",
+  "steps": [
+   "The cell membrane touches the bacterium",
+   "The membrane wraps around it",
+   "A vesicle pinches off inside the cell",
+   "The vesicle fuses with a lysosome",
+   "Enzymes digest the bacterium"
+  ],
+  "explanation": "This is endocytosis (specifically phagocytosis, \"cell eating\"). The membrane encloses the bacterium in a vesicle, and lysosome enzymes break it down."
+ },
+ {
+  "id": "mem-17",
+  "type": "spot",
+  "topic": "Membrane & transport",
+  "level": 1,
+  "prompt": "Click the boundary that controls what enters and leaves this animal cell.",
+  "cell": "animal",
+  "target": "membrane",
+  "explanation": "The cell membrane is selectively permeable: it lets some substances through easily and blocks or regulates others."
+ },
+ {
+  "id": "mem-18",
+  "type": "spot",
+  "topic": "Membrane & transport",
+  "level": 2,
+  "prompt": "Click the thin, flexible, selectively permeable layer just inside this plant cell's rigid wall.",
+  "cell": "plant",
+  "target": "membrane",
+  "explanation": "The wall is strong but lets most things through. The membrane inside it is the real gatekeeper."
+ },
+ {
+  "id": "cyto-01",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 1,
+  "prompt": "Which best describes a cell's cytoplasm?",
+  "choices": [
+   "Everything inside the membrane except the nucleus",
+   "Only the watery fluid inside the nucleus",
+   "The rigid layer just outside the cell membrane",
+   "The folded inner membrane of a mitochondrion"
+  ],
+  "key": 0,
+  "explanation": "Cytoplasm = the cytosol (the fluid) plus the organelles and cytoskeleton in it. The nucleus has its own contents, called nucleoplasm."
+ },
+ {
+  "id": "cyto-02",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 1,
+  "prompt": "What is the main job of the cytoskeleton?",
+  "choices": [
+   "Give the cell shape, support and movement",
+   "Make proteins from RNA instructions",
+   "Store water and dissolved salts",
+   "Release energy from glucose"
+  ],
+  "key": 0,
+  "explanation": "The cytoskeleton is a network of protein fibers that holds the cell's shape, anchors organelles and acts as tracks and muscles for movement."
+ },
+ {
+  "id": "cyto-03",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "Ribosomes floating free in the cytosol mostly make proteins that...",
+  "choices": [
+   "Stay inside the cell to work there",
+   "Are shipped out of the cell",
+   "Become part of the cell wall",
+   "Are stored in the nucleus as DNA"
+  ],
+  "key": 0,
+  "explanation": "Free ribosomes make proteins used in the cytosol, like glycolysis enzymes. Proteins for export are made by ribosomes on the rough ER."
+ },
+ {
+  "id": "cyto-04",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "Cells lining your airways have tiny hair-like cilia that sweep mucus and dust upward. What are cilia built from?",
+  "choices": [
+   "Microtubules",
+   "Cellulose fibers",
+   "Phospholipids",
+   "Ribosomes"
+  ],
+  "key": 0,
+  "explanation": "Cilia have a core of microtubules that bend as motor proteins pull on them, making the cilia beat like oars."
+ },
+ {
+  "id": "cyto-05",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "Muscle cells contract when protein filaments slide past each other. Which cytoskeleton protein is key to this?",
+  "choices": [
+   "Actin",
+   "Cellulose",
+   "Chlorophyll",
+   "Hemoglobin"
+  ],
+  "key": 0,
+  "explanation": "Actin filaments are pulled by the motor protein myosin, shortening the muscle cell. The same actin also helps many other cells change shape."
+ },
+ {
+  "id": "cyto-06",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 3,
+  "prompt": "In a pondweed leaf under a microscope, chloroplasts slowly circle around the edge of each cell. What drives this motion?",
+  "choices": [
+   "Cytoskeleton filaments and motor proteins",
+   "Water rushing into the cell by osmosis",
+   "The cell wall squeezing the cell inward",
+   "Heat from the microscope lamp stirring it"
+  ],
+  "key": 0,
+  "explanation": "This is cytoplasmic streaming: motor proteins crawl along actin filaments, dragging the cytoplasm and organelles around the cell."
+ },
+ {
+  "id": "cyto-07",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "A drug breaks down a cell's microtubules. Which process would be disrupted most directly?",
+  "choices": [
+   "Moving vesicles from the Golgi to the membrane",
+   "Making ATP inside the mitochondria",
+   "Water diffusing across the cell membrane",
+   "Chlorophyll absorbing light in chloroplasts"
+  ],
+  "key": 0,
+  "explanation": "Vesicles are carried along microtubule tracks by motor proteins. Without tracks, deliveries stall, while diffusion and ATP production carry on."
+ },
+ {
+  "id": "cyto-08",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 3,
+  "prompt": "Which cytoskeleton fiber acts like strong rope, helping skin cells resist stretching and tearing?",
+  "choices": [
+   "Intermediate filaments",
+   "Microtubules",
+   "Actin filaments",
+   "Cellulose fibers"
+  ],
+  "key": 0,
+  "explanation": "Intermediate filaments (like keratin in skin) are tough and stable, built for strength rather than movement. Cellulose is in plant walls, not the cytoskeleton."
+ },
+ {
+  "id": "cyto-09",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 1,
+  "prompt": "Which everyday comparison fits the cytoskeleton best?",
+  "choices": [
+   "A tent's poles and ropes",
+   "A factory's power plant",
+   "A library's book collection",
+   "A post office's sorting room"
+  ],
+  "key": 0,
+  "explanation": "Like tent poles and ropes, the cytoskeleton holds the cell's shape. Power plant = mitochondria, library = nucleus, sorting room = Golgi."
+ },
+ {
+  "id": "cyto-10",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "Unlike the steel frame of a building, the cytoskeleton can...",
+  "choices": [
+   "Be taken apart and rebuilt quickly",
+   "Make its own new proteins",
+   "Turn glucose into ATP itself",
+   "Store the cell's genetic DNA"
+  ],
+  "key": 0,
+  "explanation": "Cytoskeleton fibers constantly add and remove protein subunits, letting a cell change shape, crawl, or build a spindle for division within minutes."
+ },
+ {
+  "id": "cyto-11",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "A bacterium has no nucleus, no mitochondria and no ER. Where does it carry out most of its chemical reactions?",
+  "choices": [
+   "In its cytoplasm",
+   "In its Golgi apparatus",
+   "In its chloroplasts",
+   "In its nucleus"
+  ],
+  "key": 0,
+  "explanation": "Bacteria have cytoplasm with ribosomes and enzymes but no membrane-bound organelles, so reactions happen in the cytoplasm or on the cell membrane."
+ },
+ {
+  "id": "cyto-12",
+  "type": "mc",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 3,
+  "prompt": "Some nerve cells have extensions about a meter long. Why do they depend on microtubule tracks to deliver materials?",
+  "choices": [
+   "Diffusion is far too slow over that distance",
+   "Vesicles cannot form near the nucleus",
+   "Nerve cells have no cytosol",
+   "Microtubules make the cell's proteins"
+  ],
+  "key": 0,
+  "explanation": "Diffusion works over tiny distances but would take years across a meter. Motor proteins walking along microtubules deliver cargo in hours to days."
+ },
+ {
+  "id": "cyto-13",
+  "type": "riddle",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 1,
+  "prompt": "I'm made of protein fibers, not membranes.\nI can be built up and broken down quickly.\nI'm the cell's internal framework of supports and tracks.",
+  "choices": [
+   "Cytoskeleton",
+   "Cell wall",
+   "Endoplasmic reticulum",
+   "Cell membrane"
+  ],
+  "key": 0,
+  "explanation": "The cytoskeleton is made of protein fibers, not membranes, and is rebuilt constantly. The cell wall also supports cells, but it is outside the membrane."
+ },
+ {
+  "id": "cyto-14",
+  "type": "riddle",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 3,
+  "prompt": "I'm built from a protein called tubulin.\nI'm the thickest of the three cytoskeleton fibers.\nI'm a hollow tube that forms the spindle and the core of cilia.",
+  "choices": [
+   "Microtubule",
+   "Actin filament",
+   "Intermediate filament",
+   "Cellulose fiber"
+  ],
+  "key": 0,
+  "explanation": "Microtubules are hollow tubes of tubulin, the thickest cytoskeleton fibers. They form the spindle in division and the core of cilia and flagella."
+ },
+ {
+  "id": "cyto-15",
+  "type": "tf",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "Plant cells don't need a cytoskeleton because their cell wall supports them.",
+  "answer": false,
+  "explanation": "Myth. Plant cells have a cytoskeleton too. It guides where new wall material is laid down, moves organelles and organizes cell division."
+ },
+ {
+  "id": "cyto-16",
+  "type": "tf",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "The cytoplasm is basically plain water with organelles drifting loosely in it.",
+  "answer": false,
+  "explanation": "Myth. The cytosol is a crowded, jelly-like mix of proteins, salts and sugars, and the cytoskeleton holds organelles in place and moves them."
+ },
+ {
+  "id": "cyto-17",
+  "type": "tf",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 1,
+  "prompt": "Some cells, like white blood cells, constantly change shape using their cytoskeleton.",
+  "answer": true,
+  "explanation": "Fact. White blood cells rebuild actin filaments at their front edge to crawl through tissues and wrap around invaders."
+ },
+ {
+  "id": "cyto-18",
+  "type": "spot",
+  "topic": "Cytoplasm & cytoskeleton",
+  "level": 2,
+  "prompt": "Proteins used in the cytosol are made by tiny structures scattered through the cytoplasm. Click one.",
+  "cell": "animal",
+  "target": "ribosome",
+  "explanation": "Free ribosomes in the cytoplasm build proteins the cell uses itself. Ribosomes make proteins; the Golgi only processes and packages them."
+ }
+]

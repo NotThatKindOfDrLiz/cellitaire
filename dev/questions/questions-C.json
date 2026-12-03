@@ -1,0 +1,495 @@
+[
+  {
+    "id": "lyso-01", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 1,
+    "prompt": "What is the main job of a lysosome?",
+    "choices": [
+      "Breaking down worn-out parts and food with enzymes",
+      "Packaging proteins into vesicles for export",
+      "Making ATP from glucose and oxygen",
+      "Linking amino acids together into proteins"
+    ],
+    "key": 0,
+    "explanation": "Lysosomes are membrane sacs of digestive enzymes, the cell's cleanup and recycling crew. Packaging is the Golgi's job, ATP comes mostly from mitochondria, and ribosomes build proteins."
+  },
+  {
+    "id": "lyso-02", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 1,
+    "prompt": "What does the large central vacuole in a plant cell mainly do?",
+    "choices": [
+      "Stores water and presses outward to keep the cell firm",
+      "Captures light energy to make sugar",
+      "Holds the DNA that controls the cell",
+      "Builds proteins for the cell to export"
+    ],
+    "key": 0,
+    "explanation": "The central vacuole is a big water-filled sac. Its outward push against the cell wall (turgor pressure) keeps plant tissues stiff. Sugar-making happens in chloroplasts, and DNA is kept in the nucleus."
+  },
+  {
+    "id": "lyso-03", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "Lettuce left on the counter goes limp. What is happening inside its cells?",
+    "choices": [
+      "Central vacuoles lose water, so cells lose their firmness",
+      "Cell walls dissolve, so the leaf collapses",
+      "Chloroplasts stop working, so the leaf runs out of water",
+      "Mitochondria shrink, so the cells lose their shape"
+    ],
+    "key": 0,
+    "explanation": "As water evaporates, vacuoles shrink and stop pushing against the walls. The walls are still there, which is why soaking limp lettuce in cold water can refill the vacuoles and make it crisp again."
+  },
+  {
+    "id": "lyso-04", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 3,
+    "prompt": "In Tay-Sachs disease, nerve cells are missing one lysosome enzyme. What would you expect to happen in those cells?",
+    "choices": [
+      "Undigested fatty material builds up inside lysosomes",
+      "Mitochondria stop making ATP in nerve cells",
+      "The nucleus loses its copy of the DNA",
+      "Ribosomes stop making every kind of protein"
+    ],
+    "key": 0,
+    "explanation": "Each lysosome enzyme breaks down specific molecules. Without this one, a fatty substance can't be digested and piles up, swelling lysosomes and damaging nerve cells. That's why it's called a lysosomal storage disease."
+  },
+  {
+    "id": "lyso-05", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "Why are a lysosome's digestive enzymes kept inside a membrane?",
+    "choices": [
+      "To keep them from digesting the rest of the cell",
+      "To keep them close to the nucleus for instructions",
+      "To keep sunlight from damaging them",
+      "To keep them from being turned into ATP"
+    ],
+    "key": 0,
+    "explanation": "These enzymes can break down proteins, fats, and other molecules the cell is made of. The membrane keeps them, and the acidic fluid they work best in, sealed off from the rest of the cell."
+  },
+  {
+    "id": "lyso-06", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "A white blood cell swallows a bacterium, trapping it in a vesicle. Which organelle fuses with that vesicle to destroy the bacterium?",
+    "choices": ["Lysosome", "Golgi apparatus", "Smooth ER", "Nucleus"],
+    "key": 0,
+    "explanation": "The lysosome merges with the vesicle and dumps its enzymes inside, digesting the bacterium. The Golgi packages proteins but doesn't digest invaders."
+  },
+  {
+    "id": "lyso-07", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 3,
+    "prompt": "A few lysosome enzymes accidentally leak into the cytosol (the fluid filling the cell). Why does the cell usually survive?",
+    "choices": [
+      "The enzymes work poorly in the less acidic cytosol",
+      "The nucleus instantly rebuilds any damaged organelle",
+      "Mitochondria pump the leaked enzymes straight back",
+      "The cell membrane soaks up the leaked enzymes"
+    ],
+    "key": 0,
+    "explanation": "Lysosome enzymes work best in acid, and the inside of a lysosome is far more acidic than the cytosol. A small leak does little harm, a built-in safety feature. Mass leakage, though, can kill a cell."
+  },
+  {
+    "id": "lyso-08", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 3,
+    "prompt": "Some plants store bitter or toxic chemicals in their vacuoles. What is the most likely benefit?",
+    "choices": [
+      "They discourage animals from eating the plant",
+      "They give the plant extra energy at night",
+      "They help chloroplasts capture more light",
+      "They thin the cell wall so the cell can grow"
+    ],
+    "key": 0,
+    "explanation": "Vacuoles store more than water: wastes, pigments (like the red in beets), and defense chemicals that make leaves taste bad or harmful to plant-eaters."
+  },
+  {
+    "id": "lyso-09", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 3,
+    "prompt": "A plant cell is placed in very salty water, and its central vacuole shrinks. What happens to the cell?",
+    "choices": [
+      "The membrane pulls away from the wall as water leaves",
+      "The cell wall bursts from too much pressure",
+      "The cell swells until the vacuole pops",
+      "The chloroplasts start storing the cell's water"
+    ],
+    "key": 0,
+    "explanation": "Water moves out toward the saltier side (osmosis), so the vacuole shrinks and the membrane pulls away from the rigid wall. The wall keeps its shape, but the plant wilts. This is why salty soil harms plants."
+  },
+  {
+    "id": "lyso-10", "type": "mc", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "Which human cell would you expect to have an especially large number of lysosomes?",
+    "choices": [
+      "A white blood cell that engulfs bacteria",
+      "A red blood cell that carries oxygen",
+      "A fat cell that stores lipids",
+      "A flat skin cell at the body's surface"
+    ],
+    "key": 0,
+    "explanation": "Cells that eat invaders need many lysosomes to digest what they swallow. Mature red blood cells actually have no lysosomes at all; they lose most organelles to make room for oxygen-carrying hemoglobin."
+  },
+  {
+    "id": "lyso-11", "type": "riddle", "topic": "Lysosomes & vacuoles", "level": 1,
+    "prompt": "My inside is more acidic than the cytosol around me.\nI break down worn-out organelles and swallowed bacteria.\nI'm a membrane sac full of digestive enzymes.",
+    "choices": ["Lysosome", "Central vacuole", "Golgi apparatus", "Vesicle"],
+    "key": 0,
+    "explanation": "The lysosome is the cell's digestion and recycling center. Its acidic interior helps its enzymes work. A plain vesicle is a transport bubble and doesn't carry a full set of digestive enzymes."
+  },
+  {
+    "id": "lyso-12", "type": "riddle", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "I can fill most of a mature plant cell's volume.\nI store water, pigments, and wastes.\nWhen I'm full, I press against the wall and keep the plant crisp.",
+    "choices": ["Central vacuole", "Lysosome", "Chloroplast", "Cell wall"],
+    "key": 0,
+    "explanation": "The central vacuole can take up as much as 80-90% of a plant cell. The cell wall is what it pushes against; the vacuole itself provides the pressure."
+  },
+  {
+    "id": "lyso-13", "type": "tf", "topic": "Lysosomes & vacuoles", "level": 1,
+    "prompt": "Plant cells and animal cells both have a large central vacuole.",
+    "answer": false,
+    "explanation": "Myth. A large central vacuole is a hallmark of plant cells. Animal cells may have a few small, often temporary vacuoles, but nothing like the plant's giant water sac."
+  },
+  {
+    "id": "lyso-14", "type": "tf", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "A plant wilts mainly because the vacuoles in its cells have lost water.",
+    "answer": true,
+    "explanation": "Fact. Full vacuoles push against cell walls, keeping stems and leaves stiff. When they lose water, that pressure drops and the plant droops, even though its cell walls are still intact."
+  },
+  {
+    "id": "lyso-15", "type": "tf", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "Lysosomes are found only in white blood cells, where they destroy germs.",
+    "answer": false,
+    "explanation": "Myth. Most animal cells have lysosomes, because every cell needs to recycle its own worn-out parts. White blood cells just have a lot of them for digesting germs."
+  },
+  {
+    "id": "lyso-16", "type": "order", "topic": "Lysosomes & vacuoles", "level": 2,
+    "prompt": "Put in order how a cell recycles a worn-out mitochondrion.",
+    "steps": [
+      "A membrane wraps the old mitochondrion",
+      "The wrapped package fuses with a lysosome",
+      "Enzymes break it into small molecules",
+      "The cell reuses them to build new parts"
+    ],
+    "explanation": "This self-recycling is called autophagy (\"self-eating\"). The cell seals off the broken part, lets lysosome enzymes digest it, and then reuses the building blocks instead of wasting them."
+  },
+  {
+    "id": "lyso-17", "type": "spot", "topic": "Lysosomes & vacuoles", "level": 1,
+    "cell": "animal", "target": "lysosome",
+    "prompt": "Click the membrane sac of digestive enzymes that breaks down worn-out cell parts.",
+    "explanation": "That's the lysosome. Its enzymes break old organelles and swallowed particles into small molecules the cell can reuse."
+  },
+  {
+    "id": "lyso-18", "type": "spot", "topic": "Lysosomes & vacuoles", "level": 1,
+    "cell": "plant", "target": "vacuole",
+    "prompt": "Click the structure that stores water and keeps a plant cell firm.",
+    "explanation": "That's the central vacuole. It's often the biggest structure in a plant cell, pushing the rest of the cell's contents toward the edges."
+  },
+
+  {
+    "id": "pva-01", "type": "mc", "topic": "Plant vs. animal cells", "level": 1,
+    "prompt": "Which structure do plant cells have that animal cells lack?",
+    "choices": ["Cell wall", "Cell membrane", "Mitochondria", "Ribosomes"],
+    "key": 0,
+    "explanation": "Both cell types have a membrane, mitochondria, and ribosomes. Plant cells add a tough wall of cellulose outside the membrane."
+  },
+  {
+    "id": "pva-02", "type": "mc", "topic": "Plant vs. animal cells", "level": 1,
+    "prompt": "Which organelle is found in BOTH plant and animal cells?",
+    "choices": ["Mitochondrion", "Chloroplast", "Cell wall", "Large central vacuole"],
+    "key": 0,
+    "explanation": "Plant cells need ATP just like animal cells, so they have mitochondria too. Chloroplasts, cell walls, and large central vacuoles are plant features."
+  },
+  {
+    "id": "pva-03", "type": "mc", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "A student says, \"Plants have chloroplasts instead of mitochondria.\" What is the best correction?",
+    "choices": [
+      "Plants have both; chloroplasts make sugar, mitochondria get ATP from it",
+      "Plants have neither; their vacuoles store all the energy they need",
+      "Nothing is wrong; chloroplasts do every job mitochondria do",
+      "Plants have mitochondria only in their flowers and seeds"
+    ],
+    "key": 0,
+    "explanation": "Chloroplasts capture light to make sugar, but cells still need cellular respiration, finished in mitochondria, to turn that sugar's energy into ATP, in every plant cell, day and night."
+  },
+  {
+    "id": "pva-04", "type": "mc", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "Which statement correctly compares the cell wall and the cell membrane?",
+    "choices": [
+      "The wall is a rigid outer layer; the membrane controls what enters and exits",
+      "The wall controls what enters; the membrane gives the cell its rigid shape",
+      "The wall and the membrane are two names for the same layer",
+      "The wall sits inside the membrane and holds the nucleus in place"
+    ],
+    "key": 0,
+    "explanation": "In plant cells the membrane lies just inside the wall. The wall is strong but full of pores, so the membrane is the real gatekeeper that chooses what gets in or out."
+  },
+  {
+    "id": "pva-05", "type": "mc", "topic": "Plant vs. animal cells", "level": 1,
+    "prompt": "What is a plant cell wall mainly made of?",
+    "choices": ["Cellulose", "Chlorophyll", "Cholesterol", "Phospholipids"],
+    "key": 0,
+    "explanation": "Cellulose is made of long chains of sugar bundled into tough fibers. It's the same material in paper and cotton, and the \"fiber\" you eat in vegetables."
+  },
+  {
+    "id": "pva-06", "type": "mc", "topic": "Plant vs. animal cells", "level": 3,
+    "prompt": "Why do plant root cells underground usually have no chloroplasts?",
+    "choices": [
+      "Little light reaches them, so photosynthesis isn't useful there",
+      "They have no mitochondria to work alongside chloroplasts",
+      "Their cell walls are too thick for chloroplasts to fit",
+      "Their vacuoles already make all the sugar they need"
+    ],
+    "key": 0,
+    "explanation": "Chloroplasts only pay off where there is light. Root cells receive sugar sent down from the leaves and use their own mitochondria to make ATP from it, so not every plant cell has chloroplasts."
+  },
+  {
+    "id": "pva-07", "type": "mc", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "Under a microscope, plant cells often look like boxy rectangles while animal cells look rounder or irregular. Why?",
+    "choices": [
+      "Plant cells have a rigid wall; animal cells have only a flexible membrane",
+      "Plant cells have extra mitochondria pushing out on the corners",
+      "Animal cells have a soft cell wall that bends easily",
+      "Animal cells have chloroplasts that round out their shape"
+    ],
+    "key": 0,
+    "explanation": "The stiff wall holds plant cells in fixed shapes that pack together like bricks. Animal cells have no wall at all, so their flexible membranes allow many shapes."
+  },
+  {
+    "id": "pva-08", "type": "mc", "topic": "Plant vs. animal cells", "level": 3,
+    "prompt": "Without a cell wall, what helps an animal cell keep its shape?",
+    "choices": [
+      "A network of protein fibers called the cytoskeleton",
+      "A thin layer of cellulose just under the membrane",
+      "Pressure from a large central vacuole",
+      "Chloroplasts stacked against the membrane"
+    ],
+    "key": 0,
+    "explanation": "The cytoskeleton is an internal scaffold of protein fibers that supports the cell and helps it move. Plant cells have one too; the wall adds extra support from outside."
+  },
+  {
+    "id": "pva-09", "type": "mc", "topic": "Plant vs. animal cells", "level": 3,
+    "prompt": "A red blood cell and a plant cell are both placed in pure water. Water rushes into both. What happens?",
+    "choices": [
+      "The red blood cell may burst; the plant cell's wall keeps it from bursting",
+      "The plant cell bursts; the red blood cell stays the same size",
+      "Both cells burst because neither can resist the water",
+      "Neither changes, because membranes block all water"
+    ],
+    "key": 0,
+    "explanation": "Water enters both by osmosis. The plant cell swells until its wall pushes back, which actually keeps plants firm. The red blood cell has no wall, so it can swell until it bursts."
+  },
+  {
+    "id": "pva-10", "type": "mc", "topic": "Plant vs. animal cells", "level": 1,
+    "prompt": "A cell has a nucleus, mitochondria, a cell wall, chloroplasts, and a large central vacuole. What is it most likely?",
+    "choices": ["A plant leaf cell", "A human muscle cell", "A frog skin cell", "A bacterium"],
+    "key": 0,
+    "explanation": "The wall, chloroplasts, and central vacuole point to a plant, and chloroplasts suggest a leaf. Animal cells lack all three, and bacteria have no nucleus."
+  },
+  {
+    "id": "pva-11", "type": "mc", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "Fresh celery snaps crisply, but raw meat just bends. Which cell difference best explains this?",
+    "choices": [
+      "Celery cells have walls and full vacuoles; meat cells have neither",
+      "Celery cells have more mitochondria than meat cells",
+      "Meat cells have chloroplasts that make them soft",
+      "Celery cells have walls but no membranes inside them"
+    ],
+    "key": 0,
+    "explanation": "Water-filled vacuoles press against stiff walls, so plant tissue is rigid and snaps. Muscle cells have neither walls nor large vacuoles. Every celery cell still has a membrane just inside its wall."
+  },
+  {
+    "id": "pva-12", "type": "riddle", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "I'm made of tough cellulose fibers.\nWater and small molecules pass right through my pores.\nI'm the rigid outer layer that gives plant cells their boxy shape.",
+    "choices": ["Cell wall", "Cell membrane", "Central vacuole", "Cytoskeleton"],
+    "key": 0,
+    "explanation": "The cell wall gives support and protection but isn't picky about what passes through. That selective job belongs to the cell membrane just inside it."
+  },
+  {
+    "id": "pva-13", "type": "riddle", "topic": "Plant vs. animal cells", "level": 1,
+    "prompt": "I have my own DNA and stacks of membrane discs inside.\nI'm green because of a pigment called chlorophyll.\nI use sunlight to make sugar.",
+    "choices": ["Chloroplast", "Mitochondrion", "Central vacuole", "Nucleus"],
+    "key": 0,
+    "explanation": "Chloroplasts run photosynthesis. Mitochondria also have their own DNA, but they release energy from sugar rather than making sugar."
+  },
+  {
+    "id": "pva-14", "type": "tf", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "Plant cells don't need mitochondria because they have chloroplasts.",
+    "answer": false,
+    "explanation": "Myth. Chloroplasts make sugar, but plant cells still need mitochondria to turn that sugar's energy into ATP. Roots and cells in the dark depend on them completely."
+  },
+  {
+    "id": "pva-15", "type": "tf", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "Animal cells have a cell membrane but no cell wall.",
+    "answer": true,
+    "explanation": "Fact. Every animal cell is wrapped in a flexible membrane, but none has a wall. That flexibility lets cells like white blood cells change shape and squeeze between other cells."
+  },
+  {
+    "id": "pva-16", "type": "tf", "topic": "Plant vs. animal cells", "level": 2,
+    "prompt": "In plant cells, the cell wall takes the place of the cell membrane.",
+    "answer": false,
+    "explanation": "Myth. Plant cells have both. The membrane sits just inside the wall and controls what enters and leaves; the wall adds strength and support on the outside."
+  },
+  {
+    "id": "pva-17", "type": "spot", "topic": "Plant vs. animal cells", "level": 1,
+    "cell": "plant", "target": "wall",
+    "prompt": "Click the rigid outer layer that supports a plant cell and is missing from animal cells.",
+    "explanation": "That's the cell wall, made of cellulose. Notice the cell membrane lies just inside it."
+  },
+  {
+    "id": "pva-18", "type": "spot", "topic": "Plant vs. animal cells", "level": 2,
+    "cell": "plant", "target": "mitochondrion",
+    "prompt": "Plant cells have this energy organelle too, not just animal cells. Click where most of this plant cell's ATP is made.",
+    "explanation": "That's a mitochondrion. Chloroplasts make sugar, but mitochondria turn its energy into ATP, which the plant cell needs to power its work."
+  },
+
+  {
+    "id": "team-01", "type": "order", "topic": "Organelles working together", "level": 2,
+    "prompt": "Put in order how a pancreas cell makes and releases insulin, a protein hormone.",
+    "steps": [
+      "Nucleus copies the insulin gene into mRNA",
+      "mRNA travels out to a ribosome",
+      "Ribosome on the rough ER builds the protein",
+      "Vesicle carries the protein to the Golgi",
+      "Golgi modifies and packages it",
+      "Vesicle fuses with the membrane, releasing it"
+    ],
+    "explanation": "This is the secretion pathway. The nucleus holds the instructions, ribosomes make the protein, the Golgi processes and ships it, and vesicles carry it between stops and out of the cell."
+  },
+  {
+    "id": "team-02", "type": "order", "topic": "Organelles working together", "level": 1,
+    "prompt": "Put in order the flow of energy from sunlight to cell work in a plant cell.",
+    "steps": [
+      "Chloroplast captures light energy",
+      "Chloroplast stores the energy in sugar",
+      "Respiration moves sugar's energy into ATP",
+      "ATP powers pumps, motors, and building"
+    ],
+    "explanation": "Chloroplasts turn light energy into chemical energy in sugar. Cellular respiration, which starts in the cytosol and finishes in mitochondria, transfers it to ATP, the cell's spendable energy."
+  },
+  {
+    "id": "team-03", "type": "order", "topic": "Organelles working together", "level": 3,
+    "prompt": "Put in order how a new digestive enzyme ends up inside a lysosome.",
+    "steps": [
+      "Nucleus sends out mRNA for the enzyme",
+      "Ribosome on the rough ER builds the enzyme",
+      "Vesicle carries the enzyme to the Golgi",
+      "Golgi tags it for delivery to a lysosome",
+      "Vesicle delivers it to a lysosome"
+    ],
+    "explanation": "Lysosome enzymes are proteins, so they follow the same ER-to-Golgi route as exported proteins. The Golgi adds a chemical tag that works like a shipping label, sending them to lysosomes instead of out of the cell."
+  },
+  {
+    "id": "team-04", "type": "order", "topic": "Organelles working together", "level": 2,
+    "prompt": "Put in order how a muscle cell gets the energy to contract.",
+    "steps": [
+      "Glucose enters the muscle cell",
+      "Glucose is split in the cytosol",
+      "Mitochondria make most of the ATP",
+      "ATP powers motor proteins",
+      "The muscle cell contracts"
+    ],
+    "explanation": "Glycolysis splits glucose in the cytosol, and mitochondria finish the job, making most of the ATP. Motor proteins spend ATP to pull protein fibers past each other, shortening the cell."
+  },
+  {
+    "id": "team-05", "type": "spot", "topic": "Organelles working together", "level": 2,
+    "cell": "animal", "target": "golgi",
+    "prompt": "A protein just built on the rough ER travels by vesicle to be modified, sorted, and packaged. Click where it goes next.",
+    "explanation": "That's the Golgi apparatus. Ribosomes make the protein; the Golgi finishes it, labels it, and ships it out in new vesicles."
+  },
+  {
+    "id": "team-06", "type": "spot", "topic": "Organelles working together", "level": 1,
+    "cell": "animal", "target": "membrane",
+    "prompt": "In a pancreas cell, vesicles full of insulin fuse with this structure to release insulin outside the cell. Click it.",
+    "explanation": "That's the cell membrane. When a vesicle merges with it, the vesicle's contents spill outside the cell. This release process is called exocytosis."
+  },
+  {
+    "id": "team-07", "type": "spot", "topic": "Organelles working together", "level": 1,
+    "cell": "plant", "target": "chloroplast",
+    "prompt": "Sugar made here is later broken down to make ATP in the plant's mitochondria. Click where the sugar is made.",
+    "explanation": "That's a chloroplast, where photosynthesis stores light energy in sugar. The same plant cell's mitochondria then release that energy as ATP."
+  },
+  {
+    "id": "team-08", "type": "mc", "topic": "Organelles working together", "level": 3,
+    "prompt": "The poison cyanide stops mitochondria from using oxygen. Why is this so deadly?",
+    "choices": [
+      "Cells can't make enough ATP to power their work",
+      "The nucleus can no longer copy the cell's DNA",
+      "Lysosomes burst and digest the whole cell",
+      "The lungs can no longer pull air into the body"
+    ],
+    "key": 0,
+    "explanation": "Cyanide blocks a key step of cellular respiration inside mitochondria. A person may keep breathing, but cells can't use the oxygen, so ATP runs out and heart and brain cells fail quickly."
+  },
+  {
+    "id": "team-09", "type": "mc", "topic": "Organelles working together", "level": 2,
+    "prompt": "If a cell's Golgi apparatus stopped working, what would happen to proteins made on the rough ER?",
+    "choices": [
+      "They couldn't be properly processed, sorted, and shipped",
+      "They could not be built in the first place",
+      "They would be broken down to make extra ATP",
+      "They would move straight into the nucleus"
+    ],
+    "key": 0,
+    "explanation": "Ribosomes would still make proteins, since making and packaging are separate jobs. But without the Golgi, those proteins wouldn't be finished or sent to the right places, so they'd pile up."
+  },
+  {
+    "id": "team-10", "type": "mc", "topic": "Organelles working together", "level": 1,
+    "prompt": "Membrane pumps use ATP to move molecules into or out of a cell. Which organelle makes most of that ATP?",
+    "choices": ["Mitochondrion", "Golgi apparatus", "Nucleus", "Lysosome"],
+    "key": 0,
+    "explanation": "Pumping against the natural flow takes energy, paid for with ATP made mostly in mitochondria. Nerve cells spend a big share of their ATP just keeping their pumps running."
+  },
+  {
+    "id": "team-11", "type": "mc", "topic": "Organelles working together", "level": 2,
+    "prompt": "Pancreas cells that make large amounts of digestive enzymes to export are packed with which pair of structures?",
+    "choices": [
+      "Rough ER and Golgi apparatus",
+      "Chloroplasts and central vacuoles",
+      "Lysosomes and a cell wall",
+      "Smooth ER and lysosomes"
+    ],
+    "key": 0,
+    "explanation": "Exported proteins are built by ribosomes on the rough ER and then processed and packaged by the Golgi. Cells that secrete a lot need plenty of both."
+  },
+  {
+    "id": "team-12", "type": "mc", "topic": "Organelles working together", "level": 2,
+    "prompt": "Tears and saliva contain lysozyme, an enzyme that attacks bacteria. How do gland cells get lysozyme out of the cell?",
+    "choices": [
+      "The Golgi packs it in vesicles that fuse with the membrane",
+      "Lysosomes burst and spill it outside the cell",
+      "Mitochondria pump it out through the membrane",
+      "The nucleus pushes it out through a nuclear pore"
+    ],
+    "key": 0,
+    "explanation": "Lysozyme is a protein for export, so it follows the secretion route: rough ER to Golgi to vesicle to membrane. Bursting lysosomes would damage the cell, not secrete anything."
+  },
+  {
+    "id": "team-13", "type": "mc", "topic": "Organelles working together", "level": 3,
+    "prompt": "At night, a leaf cell's chloroplasts can't run photosynthesis. Where does the cell get its ATP?",
+    "choices": [
+      "From mitochondria using sugar made during the day",
+      "From chloroplasts using light stored from daytime",
+      "From the central vacuole releasing stored ATP",
+      "From the cell wall breaking down its cellulose"
+    ],
+    "key": 0,
+    "explanation": "Plant mitochondria work day and night. At night they run on sugar (often stored as starch) that chloroplasts made in daylight, the same teamwork as by day but on stored fuel."
+  },
+  {
+    "id": "team-14", "type": "riddle", "topic": "Organelles working together", "level": 1,
+    "prompt": "I pinch off from one membrane and fuse with another.\nI carry proteins from the ER to the Golgi, and on to the cell membrane.\nI'm a tiny membrane bubble that delivers cargo.",
+    "choices": ["Vesicle", "Lysosome", "Ribosome", "Central vacuole"],
+    "key": 0,
+    "explanation": "Vesicles are the cell's delivery trucks, linking the ER, Golgi, lysosomes, and membrane. Motor proteins powered by ATP often haul them along the cytoskeleton."
+  },
+  {
+    "id": "team-15", "type": "riddle", "topic": "Organelles working together", "level": 2,
+    "prompt": "My membranes connect to the envelope around the nucleus.\nProteins made on me leave in vesicles bound for the Golgi.\nRibosomes stud my surface, making me look bumpy.",
+    "choices": ["Rough ER", "Smooth ER", "Golgi apparatus", "Lysosome"],
+    "key": 0,
+    "explanation": "The rough ER is the first stop for proteins headed for export, the membrane, or lysosomes. Smooth ER lacks ribosomes and mainly makes lipids."
+  },
+  {
+    "id": "team-16", "type": "tf", "topic": "Organelles working together", "level": 2,
+    "prompt": "Cellular respiration is the same thing as breathing.",
+    "answer": false,
+    "explanation": "Myth. Breathing moves air in and out of the lungs. Cellular respiration is a chemical process in nearly every cell, in the cytosol and mitochondria, that uses sugar and oxygen to make ATP. Breathing supplies the oxygen."
+  },
+  {
+    "id": "team-17", "type": "tf", "topic": "Organelles working together", "level": 2,
+    "prompt": "Ribosomes both make proteins and package them for shipping out of the cell.",
+    "answer": false,
+    "explanation": "Myth. Ribosomes make proteins by linking amino acids. Processing and packaging happen afterward in the Golgi, which sends proteins off in vesicles."
+  },
+  {
+    "id": "team-18", "type": "tf", "topic": "Organelles working together", "level": 3,
+    "prompt": "ATP from mitochondria powers motor proteins that carry vesicles along the cell's cytoskeleton.",
+    "answer": true,
+    "explanation": "Fact. Motor proteins \"walk\" along cytoskeleton tracks, spending ATP with each step, to haul vesicles to places like the Golgi or the cell membrane. It's a clear case of organelles depending on each other."
+  }
+]

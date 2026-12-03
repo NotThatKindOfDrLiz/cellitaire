@@ -1,0 +1,8 @@
+# Cloudflare / Wrangler local caches (contain account info)
+.wrangler/
+.cloudflare/
+node_modules/
+.DS_Store
+
+# Original prototype, not part of this project
+cellbio.html

@@ -1,0 +1,969 @@
+[
+  {
+    "id": "nuc-01",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 1,
+    "prompt": "What is the main job of the nucleus?",
+    "choices": [
+      "Store DNA and control the cell's activities",
+      "Make most of the cell's ATP",
+      "Package proteins for shipping",
+      "Digest worn-out cell parts"
+    ],
+    "key": 0,
+    "explanation": "The nucleus holds the DNA, the cell's instruction set. By controlling which instructions get used, it directs what the cell makes and does."
+  },
+  {
+    "id": "nuc-02",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "A ribosome part built in the nucleolus must get out to the cytoplasm. How does it leave the nucleus?",
+    "choices": [
+      "Through a nuclear pore",
+      "By dissolving the nuclear envelope",
+      "Inside a lysosome",
+      "Through a gap in the cell wall"
+    ],
+    "key": 0,
+    "explanation": "The nuclear envelope is a double membrane dotted with pores. The pores act like guarded gates, letting ribosome parts and mRNA out without the envelope breaking down."
+  },
+  {
+    "id": "nuc-03",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "What does the nucleolus do?",
+    "choices": [
+      "Builds ribosome parts",
+      "Copies the chromosomes",
+      "Digests old messenger RNA",
+      "Makes ATP for the nucleus"
+    ],
+    "key": 0,
+    "explanation": "The nucleolus is a dense region inside the nucleus where ribosomal RNA is made and joined with proteins to form ribosome subunits, which then exit through nuclear pores."
+  },
+  {
+    "id": "nuc-04",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 1,
+    "prompt": "What is a gene?",
+    "choices": [
+      "A section of DNA with instructions for one product",
+      "An entire set of chromosomes in a cell",
+      "A protein that reads DNA in the cytoplasm",
+      "A small organelle found inside the nucleolus"
+    ],
+    "key": 0,
+    "explanation": "A chromosome is a long DNA molecule holding many genes. Each gene is one section with the instructions for a product, usually a protein."
+  },
+  {
+    "id": "nuc-05",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "Why does a cell keep its DNA in the nucleus and send out mRNA copies instead?",
+    "choices": [
+      "It protects the master instructions while copies do the work",
+      "Ribosomes only work inside the nucleus",
+      "mRNA makes the ATP the nucleus needs",
+      "DNA must be digested by lysosomes first"
+    ],
+    "key": 0,
+    "explanation": "It's like keeping a master recipe book safe in the library and taking photocopies to the kitchen. mRNA copies can be used up and replaced; the DNA original stays protected."
+  },
+  {
+    "id": "nuc-06",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "Which of these human cells has NO nucleus when fully mature?",
+    "choices": [
+      "Red blood cell",
+      "Liver cell",
+      "Skin cell",
+      "Muscle cell"
+    ],
+    "key": 0,
+    "explanation": "Red blood cells push out their nucleus as they mature, leaving more room for oxygen-carrying hemoglobin. Without DNA they can't make new proteins, so they wear out in about 120 days."
+  },
+  {
+    "id": "nuc-07",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "What is a chromosome made of?",
+    "choices": [
+      "DNA coiled around proteins",
+      "RNA coiled around lipids",
+      "Sugars coiled around ribosomes",
+      "Lipids coiled around enzymes"
+    ],
+    "key": 0,
+    "explanation": "DNA wraps around proteins called histones like thread on spools. That packing lets about 2 meters of DNA fit inside a nucleus far smaller than a grain of sand."
+  },
+  {
+    "id": "nuc-08",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 3,
+    "prompt": "In a classic experiment, scientists removed the nucleus from an amoeba (a single-celled organism). What happened?",
+    "choices": [
+      "It lived briefly but couldn't divide and soon died",
+      "It grew a new nucleus from its mitochondria",
+      "It divided faster with less DNA to copy",
+      "Its ribosomes took over as the control center"
+    ],
+    "key": 0,
+    "explanation": "Without DNA, the cell can't make new mRNA, so worn-out proteins can't be replaced. It coasts on existing proteins for a while, then fails. Putting a nucleus back in rescued it."
+  },
+  {
+    "id": "nuc-09",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 3,
+    "prompt": "Your nerve cells and skin cells contain the same DNA, yet they look and act very differently. Why?",
+    "choices": [
+      "Each cell type uses a different set of genes",
+      "Each cell type has different DNA",
+      "Each cell deletes the genes it doesn't need",
+      "Only nerve cells have a complete set of genes"
+    ],
+    "key": 0,
+    "explanation": "Nearly every body cell carries the full set of genes. What differs is which genes are switched on, which decides the proteins each cell makes and so its shape and job."
+  },
+  {
+    "id": "nuc-10",
+    "type": "mc",
+    "topic": "Nucleus & DNA",
+    "level": 3,
+    "prompt": "Pancreas cells make huge amounts of digestive enzymes (proteins). Which structure would you expect to be especially large in their nuclei?",
+    "choices": [
+      "Nucleolus",
+      "Nuclear pore",
+      "Chromosome",
+      "Nuclear envelope"
+    ],
+    "key": 0,
+    "explanation": "Making lots of protein takes lots of ribosomes, and ribosome parts are built in the nucleolus. Protein-heavy cells often have a large, busy nucleolus."
+  },
+  {
+    "id": "nuc-11",
+    "type": "riddle",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "I'm a dense region with no membrane of my own.\nI build the parts that ribosomes are made from.\nI'm a dark spot found inside the nucleus.",
+    "choices": [
+      "Nucleolus",
+      "Nucleus",
+      "Ribosome",
+      "Rough ER"
+    ],
+    "key": 0,
+    "explanation": "The nucleolus isn't membrane-bound; it's a crowded zone of the nucleus where ribosome subunits are assembled before being shipped out through nuclear pores."
+  },
+  {
+    "id": "nuc-12",
+    "type": "riddle",
+    "topic": "Nucleus & DNA",
+    "level": 1,
+    "prompt": "I'm wrapped in a double membrane full of pores.\nI hold the cell's chromosomes.\nI'm known as the cell's control center.",
+    "choices": [
+      "Nucleus",
+      "Mitochondrion",
+      "Nucleolus",
+      "Golgi apparatus"
+    ],
+    "key": 0,
+    "explanation": "The nucleus is enclosed by the nuclear envelope, a double membrane with pores. Mitochondria also have two membranes, but they don't hold chromosomes or have pores like these."
+  },
+  {
+    "id": "nuc-13",
+    "type": "tf",
+    "topic": "Nucleus & DNA",
+    "level": 1,
+    "prompt": "Every living cell has a nucleus.",
+    "answer": false,
+    "explanation": "Myth. Bacteria are prokaryotes: their DNA sits in the cytoplasm with no nucleus. Even in humans, mature red blood cells lack one."
+  },
+  {
+    "id": "nuc-14",
+    "type": "tf",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "To make a protein, a cell's DNA leaves the nucleus so ribosomes can read it.",
+    "answer": false,
+    "explanation": "Myth. DNA stays in the nucleus. A gene is copied into messenger RNA, and that mRNA copy travels out through a nuclear pore to the ribosomes."
+  },
+  {
+    "id": "nuc-15",
+    "type": "tf",
+    "topic": "Nucleus & DNA",
+    "level": 3,
+    "prompt": "The nucleolus is not surrounded by its own membrane.",
+    "answer": true,
+    "explanation": "Fact. The nucleolus is a dense cluster of RNA and proteins inside the nucleus, held together without a membrane, unlike the nucleus itself."
+  },
+  {
+    "id": "nuc-16",
+    "type": "order",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "Put these in order from smallest to largest.",
+    "steps": [
+      "Nucleotide (one DNA building block)",
+      "Gene",
+      "Chromosome",
+      "Nucleus"
+    ],
+    "explanation": "Nucleotides link into a DNA strand. A gene is one stretch of that DNA, a chromosome is a long DNA molecule with many genes, and the nucleus holds all the chromosomes."
+  },
+  {
+    "id": "nuc-17",
+    "type": "spot",
+    "topic": "Nucleus & DNA",
+    "level": 1,
+    "prompt": "Click the structure that holds the cell's chromosomes and controls its activities.",
+    "cell": "animal",
+    "target": "nucleus",
+    "explanation": "The nucleus stores the DNA (packed into chromosomes) and controls which proteins the cell makes."
+  },
+  {
+    "id": "nuc-18",
+    "type": "spot",
+    "topic": "Nucleus & DNA",
+    "level": 2,
+    "prompt": "In this plant cell, click the dense spot inside the nucleus where ribosome parts are assembled.",
+    "cell": "plant",
+    "target": "nucleolus",
+    "explanation": "The nucleolus builds ribosome subunits. Plant and animal cells both have one, because both need ribosomes to make proteins."
+  },
+  {
+    "id": "ribo-01",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 1,
+    "prompt": "What is the main job of a ribosome?",
+    "choices": [
+      "Linking amino acids into protein chains",
+      "Packaging proteins into vesicles",
+      "Storing the cell's genetic instructions",
+      "Breaking down proteins for recycling"
+    ],
+    "key": 0,
+    "explanation": "Ribosomes MAKE proteins by joining amino acids. Packaging and shipping is the Golgi's job, storing instructions is DNA's, and breakdown happens in lysosomes."
+  },
+  {
+    "id": "ribo-02",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 1,
+    "prompt": "What are the building blocks that ribosomes join together to make proteins?",
+    "choices": [
+      "Amino acids",
+      "Nucleotides",
+      "Fatty acids",
+      "Simple sugars"
+    ],
+    "key": 0,
+    "explanation": "There are 20 kinds of amino acids. Joining them in different orders makes thousands of different proteins. Nucleotides build DNA and RNA, not proteins."
+  },
+  {
+    "id": "ribo-03",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "Free ribosomes float in the cytosol (the fluid inside the cell). Which proteins do they mostly make?",
+    "choices": [
+      "Proteins that stay and work in the cytosol",
+      "Proteins the cell will secrete",
+      "Proteins built into the cell membrane",
+      "Proteins sent to the lysosomes"
+    ],
+    "key": 0,
+    "explanation": "Free ribosomes make proteins used right there in the cytosol, like many enzymes. Proteins for export, membranes, or lysosomes are made by ribosomes bound to the rough ER."
+  },
+  {
+    "id": "ribo-04",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 3,
+    "prompt": "Pancreas cells export large amounts of digestive enzymes. Where would you expect many of their ribosomes to be?",
+    "choices": [
+      "Attached to the rough ER",
+      "Inside the nucleolus",
+      "Inside the Golgi apparatus",
+      "Inside the lysosomes"
+    ],
+    "key": 0,
+    "explanation": "Proteins headed out of the cell are built by ribosomes on the rough ER, which feed the growing chain into the ER. Pancreas cells are packed with rough ER for this reason."
+  },
+  {
+    "id": "ribo-05",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "You eat a protein-rich meal. What do your muscle cells do with the amino acids from it?",
+    "choices": [
+      "Ribosomes join them into the cell's own proteins",
+      "The nucleus turns them into new DNA",
+      "The Golgi stores them as finished muscle",
+      "Lysosomes join them into fat droplets"
+    ],
+    "key": 0,
+    "explanation": "Digestion breaks food proteins down into amino acids. Your ribosomes then rebuild them into your own proteins, following your DNA's instructions rather than the food's."
+  },
+  {
+    "id": "ribo-06",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "What does messenger RNA (mRNA) bring to the ribosome?",
+    "choices": [
+      "A copy of a gene's instructions",
+      "The energy to power the ribosome",
+      "A finished, folded protein",
+      "A new set of ribosome parts"
+    ],
+    "key": 0,
+    "explanation": "mRNA is a copy of one gene made in the nucleus. The ribosome reads it a few letters at a time to know which amino acid to add next."
+  },
+  {
+    "id": "ribo-07",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 3,
+    "prompt": "Some antibiotics jam bacterial ribosomes but not human ones. Why does this kill the bacteria?",
+    "choices": [
+      "They can no longer make the proteins they need",
+      "Their cell walls instantly dissolve",
+      "Their mitochondria stop making ATP",
+      "Their DNA turns into messenger RNA"
+    ],
+    "key": 0,
+    "explanation": "Without working ribosomes, bacteria can't replace enzymes and other proteins, so they stop growing and die. Bacterial ribosomes are shaped a bit differently, so ours keep working."
+  },
+  {
+    "id": "ribo-08",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "What decides the order in which a ribosome links amino acids?",
+    "choices": [
+      "The sequence of code in the mRNA",
+      "How the Golgi folds the chain",
+      "The size of the ribosome",
+      "Random joining in the cytosol"
+    ],
+    "key": 0,
+    "explanation": "The mRNA's code, copied from a gene, spells out the amino acid order. The ribosome just follows it, so changing a gene can change the protein."
+  },
+  {
+    "id": "ribo-09",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 1,
+    "prompt": "Why are ribosomes found in bacteria, plants, and animals alike?",
+    "choices": [
+      "Every living cell must make proteins",
+      "Ribosomes are needed to copy DNA",
+      "Ribosomes build the cell membrane",
+      "Ribosomes store the cell's energy"
+    ],
+    "key": 0,
+    "explanation": "All cells depend on proteins to survive, and ribosomes are the only protein-building machines, so every cell, even a simple bacterium, has them."
+  },
+  {
+    "id": "ribo-10",
+    "type": "mc",
+    "topic": "Ribosomes & proteins",
+    "level": 3,
+    "prompt": "A protein chain has all the right amino acids, but it folds into the wrong shape. What is most likely?",
+    "choices": [
+      "It may fail, since shape determines function",
+      "It works normally, since only length matters",
+      "Smooth ER converts it into a lipid",
+      "It returns to the nucleus to be re-coded"
+    ],
+    "key": 0,
+    "explanation": "A protein's job depends on its 3D shape, like a key fitting a lock. Misfolded proteins often don't work; cells usually tag them for breakdown."
+  },
+  {
+    "id": "ribo-11",
+    "type": "riddle",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "I'm not wrapped in any membrane.\nI'm built from two subunits made of RNA and protein.\nI read mRNA and link amino acids together.",
+    "choices": [
+      "Ribosome",
+      "Nucleolus",
+      "Golgi apparatus",
+      "Lysosome"
+    ],
+    "key": 0,
+    "explanation": "Ribosomes have a large and a small subunit, built in the nucleolus. Because they have no membrane, they're found in every type of cell, including bacteria."
+  },
+  {
+    "id": "ribo-12",
+    "type": "riddle",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "I'm a single strand, not a double helix.\nI'm made in the nucleus and leave through a pore.\nI carry a gene's instructions to the ribosome.",
+    "choices": [
+      "Messenger RNA",
+      "DNA",
+      "Amino acid",
+      "Chromosome"
+    ],
+    "key": 0,
+    "explanation": "mRNA is a single-stranded copy of one gene. DNA is double-stranded and stays in the nucleus; mRNA is the travelling message."
+  },
+  {
+    "id": "ribo-13",
+    "type": "tf",
+    "topic": "Ribosomes & proteins",
+    "level": 1,
+    "prompt": "Ribosomes package proteins and ship them out of the cell.",
+    "answer": false,
+    "explanation": "Myth. Ribosomes MAKE proteins. Packaging and shipping are done by the Golgi apparatus and vesicles."
+  },
+  {
+    "id": "ribo-14",
+    "type": "tf",
+    "topic": "Ribosomes & proteins",
+    "level": 3,
+    "prompt": "Free ribosomes and ribosomes on the rough ER are two different kinds of ribosome.",
+    "answer": false,
+    "explanation": "Myth. They are the same kind. A ribosome binds to the ER only when the protein it's building starts with an 'ER signal'; afterward it can return to the cytosol."
+  },
+  {
+    "id": "ribo-15",
+    "type": "tf",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "Ribosomes are not surrounded by a membrane.",
+    "answer": true,
+    "explanation": "Fact. A ribosome is a clump of RNA and protein with no membrane, unlike organelles such as the nucleus, ER, or Golgi."
+  },
+  {
+    "id": "ribo-16",
+    "type": "order",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "Put the steps of making a protein in order.",
+    "steps": [
+      "A gene's DNA is copied into mRNA",
+      "mRNA leaves the nucleus through a pore",
+      "A ribosome attaches to the mRNA",
+      "The ribosome links amino acids in order",
+      "The finished chain folds into a protein"
+    ],
+    "explanation": "DNA → mRNA → ribosome → amino acid chain. The instructions are copied in the nucleus, read in the cytoplasm, and the chain then folds into its working shape."
+  },
+  {
+    "id": "ribo-17",
+    "type": "spot",
+    "topic": "Ribosomes & proteins",
+    "level": 1,
+    "prompt": "Click the tiny structure that links amino acids into protein chains.",
+    "cell": "animal",
+    "target": "ribosome",
+    "explanation": "Ribosomes are the protein builders. They are tiny dots, found free in the cytosol or attached to the rough ER."
+  },
+  {
+    "id": "ribo-18",
+    "type": "spot",
+    "topic": "Ribosomes & proteins",
+    "level": 2,
+    "prompt": "In this plant cell, click a free-floating structure that builds proteins for use in the cytosol.",
+    "cell": "plant",
+    "target": "ribosome",
+    "explanation": "Free ribosomes make proteins that stay in the cytosol. Plant cells need them just as animal cells do."
+  },
+  {
+    "id": "er-01",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 1,
+    "prompt": "What is the main difference between rough ER and smooth ER?",
+    "choices": [
+      "Rough ER has ribosomes on its surface; smooth ER doesn't",
+      "Rough ER has a cell wall; smooth ER doesn't",
+      "Rough ER holds DNA; smooth ER holds RNA",
+      "Rough ER makes ATP; smooth ER stores it"
+    ],
+    "key": 0,
+    "explanation": "The ribosomes dotting rough ER give it a bumpy look under a microscope and let it handle protein making. Smooth ER lacks ribosomes and focuses on lipids and other jobs."
+  },
+  {
+    "id": "er-02",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 1,
+    "prompt": "What is the endoplasmic reticulum (ER)?",
+    "choices": [
+      "A network of membrane tubes and sacs",
+      "A strand of DNA inside the nucleus",
+      "A rigid wall surrounding the cell",
+      "A cluster of free ribosomes"
+    ],
+    "key": 0,
+    "explanation": "The name means 'little net within the cytoplasm.' The ER is a folded membrane network that spreads through the cell and connects to the nuclear envelope."
+  },
+  {
+    "id": "er-03",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 1,
+    "prompt": "Which kind of molecule does smooth ER especially help make?",
+    "choices": [
+      "Lipids, such as membrane fats",
+      "Proteins for export",
+      "DNA and RNA",
+      "Glucose from sunlight"
+    ],
+    "key": 0,
+    "explanation": "Smooth ER makes lipids, including the phospholipids that build membranes. Proteins for export are handled by rough ER, and glucose from sunlight is a chloroplast job."
+  },
+  {
+    "id": "er-04",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "Liver cells break down drugs and alcohol. Which organelle is especially plentiful in them?",
+    "choices": [
+      "Smooth ER",
+      "Rough ER",
+      "Nucleolus",
+      "Golgi apparatus"
+    ],
+    "key": 0,
+    "explanation": "Smooth ER enzymes detoxify drugs and alcohol. Regular heavy use can make liver cells build more smooth ER, one reason the body grows tolerant to some drugs."
+  },
+  {
+    "id": "er-05",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 3,
+    "prompt": "In muscle cells, a special smooth ER releases a substance that triggers contraction. What is it?",
+    "choices": [
+      "Calcium ions",
+      "Glucose",
+      "Oxygen",
+      "Amino acids"
+    ],
+    "key": 0,
+    "explanation": "Muscle smooth ER stores calcium. A nerve signal makes it release calcium, which lets muscle proteins grip and pull; pumping calcium back lets the muscle relax."
+  },
+  {
+    "id": "er-06",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "The ER membrane is directly connected to which other membrane?",
+    "choices": [
+      "The nuclear envelope",
+      "The cell wall",
+      "The mitochondrial inner membrane",
+      "The chloroplast's outer membrane"
+    ],
+    "key": 0,
+    "explanation": "The outer membrane of the nuclear envelope continues into the rough ER, so the ER sits right where mRNA leaves the nucleus."
+  },
+  {
+    "id": "er-07",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "Which proteins does the rough ER mainly handle?",
+    "choices": [
+      "Proteins headed out of the cell or into membranes",
+      "Proteins that stay in the cytosol",
+      "Proteins made inside mitochondria",
+      "Proteins stored in the nucleolus"
+    ],
+    "key": 0,
+    "explanation": "Rough ER ribosomes make proteins for secretion, membranes, and lysosomes. Proteins used in the cytosol are made on free ribosomes instead."
+  },
+  {
+    "id": "er-08",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 3,
+    "prompt": "A toxin damages the rough ER in pancreas cells. What is the most direct effect?",
+    "choices": [
+      "Fewer digestive enzymes are made for export",
+      "The cell's DNA can no longer be copied",
+      "Mitochondria start making exported proteins",
+      "Lysosomes start building new membranes"
+    ],
+    "key": 0,
+    "explanation": "Pancreas digestive enzymes are proteins made on the rough ER. Damage it and the export pipeline backs up at its very first step."
+  },
+  {
+    "id": "er-09",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "Inside the rough ER, what happens to many newly made proteins?",
+    "choices": [
+      "They fold into shape and may get sugars attached",
+      "They are broken back down into amino acids",
+      "They are copied into messenger RNA",
+      "They are converted into lipids"
+    ],
+    "key": 0,
+    "explanation": "The ER interior is a folding workshop: proteins take their 3D shape there, and many get short sugar chains added before moving on to the Golgi."
+  },
+  {
+    "id": "er-10",
+    "type": "mc",
+    "topic": "Endoplasmic reticulum",
+    "level": 3,
+    "prompt": "Cell A makes testosterone, a steroid hormone (a lipid). Cell B makes antibodies, proteins it secretes. Which is most likely?",
+    "choices": [
+      "A has lots of smooth ER; B has lots of rough ER",
+      "A has lots of rough ER; B has lots of smooth ER",
+      "Both rely mainly on free ribosomes",
+      "Both rely mainly on lysosomes"
+    ],
+    "key": 0,
+    "explanation": "Steroid hormones are lipids built from cholesterol, a smooth ER job. Antibodies are secreted proteins, so they're made on rough ER."
+  },
+  {
+    "id": "er-11",
+    "type": "riddle",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "Proteins thread into my interior as they're being built.\nI connect to the nuclear envelope.\nMy surface is dotted with ribosomes.",
+    "choices": [
+      "Rough ER",
+      "Smooth ER",
+      "Golgi apparatus",
+      "Nucleus"
+    ],
+    "key": 0,
+    "explanation": "Rough ER is the ribosome-studded part of the ER. Proteins for export enter it while still being made, then fold inside."
+  },
+  {
+    "id": "er-12",
+    "type": "riddle",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "In muscle cells, I store calcium.\nIn liver cells, I help break down drugs and alcohol.\nI'm a network of tubes that makes lipids and has no ribosomes.",
+    "choices": [
+      "Smooth ER",
+      "Rough ER",
+      "Lysosome",
+      "Golgi apparatus"
+    ],
+    "key": 0,
+    "explanation": "Smooth ER lacks ribosomes. Its jobs vary by cell type: making lipids, detoxifying, and storing calcium."
+  },
+  {
+    "id": "er-13",
+    "type": "tf",
+    "topic": "Endoplasmic reticulum",
+    "level": 1,
+    "prompt": "Rough ER and smooth ER do the same jobs; they just look different.",
+    "answer": false,
+    "explanation": "Myth. Rough ER, with its ribosomes, handles proteins for export and membranes. Smooth ER makes lipids, detoxifies, and stores calcium."
+  },
+  {
+    "id": "er-14",
+    "type": "tf",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "Rough ER makes lipids, while smooth ER makes proteins.",
+    "answer": false,
+    "explanation": "Myth, the jobs are swapped. Ribosomes make proteins, so the ribosome-covered rough ER handles proteins; smooth ER makes lipids."
+  },
+  {
+    "id": "er-15",
+    "type": "tf",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "Rough ER and smooth ER are connected parts of one membrane network.",
+    "answer": true,
+    "explanation": "Fact. They are regions of a single, continuous ER. Some areas have ribosomes (rough) and some don't (smooth)."
+  },
+  {
+    "id": "er-16",
+    "type": "order",
+    "topic": "Endoplasmic reticulum",
+    "level": 3,
+    "prompt": "Put these steps in order for a protein the cell will export.",
+    "steps": [
+      "Ribosome starts building the protein",
+      "Ribosome docks on the rough ER",
+      "Growing chain threads into the ER",
+      "Protein folds inside the ER",
+      "Vesicle buds off toward the Golgi"
+    ],
+    "explanation": "Export proteins begin on a ribosome in the cytosol; a signal sends it to the rough ER, the chain enters the ER and folds, then a vesicle carries it to the Golgi."
+  },
+  {
+    "id": "er-17",
+    "type": "spot",
+    "topic": "Endoplasmic reticulum",
+    "level": 1,
+    "prompt": "Click the membrane network that is dotted with ribosomes.",
+    "cell": "animal",
+    "target": "rough-er",
+    "explanation": "Rough ER is studded with ribosomes, which makes it the starting point for proteins that will be exported or placed in membranes."
+  },
+  {
+    "id": "er-18",
+    "type": "spot",
+    "topic": "Endoplasmic reticulum",
+    "level": 2,
+    "prompt": "In this plant cell, click the ribosome-free network of tubes that makes lipids.",
+    "cell": "plant",
+    "target": "smooth-er",
+    "explanation": "Smooth ER has no ribosomes and builds lipids, including the phospholipids needed for new membranes."
+  },
+  {
+    "id": "golgi-01",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 1,
+    "prompt": "What is the main job of the Golgi apparatus?",
+    "choices": [
+      "Modify, sort, and package proteins",
+      "Build proteins from amino acids",
+      "Store the cell's DNA",
+      "Make ATP from glucose"
+    ],
+    "key": 0,
+    "explanation": "The Golgi is the cell's post office: it finishes, labels, and ships proteins. It doesn't make them; ribosomes do that."
+  },
+  {
+    "id": "golgi-02",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 1,
+    "prompt": "What does the Golgi apparatus look like?",
+    "choices": [
+      "A stack of flattened membrane sacs",
+      "A bean shape with a folded inner membrane",
+      "A round body full of chromosomes",
+      "A tiny grain of RNA and protein"
+    ],
+    "key": 0,
+    "explanation": "The Golgi looks like a stack of pancakes. The other descriptions fit a mitochondrion, the nucleus, and a ribosome."
+  },
+  {
+    "id": "golgi-03",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 1,
+    "prompt": "What best describes a vesicle?",
+    "choices": [
+      "A small membrane sac that moves materials",
+      "A strand of DNA that leaves the nucleus",
+      "A protein fiber that holds the cell's shape",
+      "A dense spot that builds ribosomes"
+    ],
+    "key": 0,
+    "explanation": "A vesicle is a tiny membrane bubble. It pinches off one membrane, carries cargo inside, and merges with another membrane to deliver it."
+  },
+  {
+    "id": "golgi-04",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "Salivary gland cells release the enzyme amylase into your saliva. How does it get out of the cell?",
+    "choices": [
+      "A vesicle fuses with the cell membrane",
+      "It slips out through a nuclear pore",
+      "It leaks through gaps in a cell wall",
+      "A lysosome digests a hole for it"
+    ],
+    "key": 0,
+    "explanation": "This is exocytosis: a vesicle from the Golgi merges with the cell membrane and its contents spill outside. Tears and digestive juices are released the same way."
+  },
+  {
+    "id": "golgi-05",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "Lysosomes' digestive enzymes are made on the rough ER. Which organelle sorts them and sends them to lysosomes?",
+    "choices": [
+      "Golgi apparatus",
+      "Smooth ER",
+      "Nucleolus",
+      "Mitochondrion"
+    ],
+    "key": 0,
+    "explanation": "The Golgi tags these enzymes and packs them into vesicles bound for lysosomes. Without that tag they would be secreted, as happens in some inherited diseases."
+  },
+  {
+    "id": "golgi-06",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 3,
+    "prompt": "In a dividing plant cell, Golgi vesicles carry material to help build which new structure?",
+    "choices": [
+      "Cell wall",
+      "Chloroplast",
+      "Nucleus",
+      "Mitochondrion"
+    ],
+    "key": 0,
+    "explanation": "The Golgi makes some wall materials, like pectin, and ships them in vesicles to build the new wall between dividing cells. The wall is outside the cell membrane, not the same thing."
+  },
+  {
+    "id": "golgi-07",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "Which statement correctly compares ribosomes and the Golgi?",
+    "choices": [
+      "Ribosomes make proteins; the Golgi modifies and ships them",
+      "The Golgi makes proteins; ribosomes modify and ship them",
+      "Both make proteins by joining amino acids",
+      "Both store copies of the cell's DNA"
+    ],
+    "key": 0,
+    "explanation": "Making (ribosomes) and finishing/shipping (Golgi) are separate jobs, like a factory floor and a packing department."
+  },
+  {
+    "id": "golgi-08",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 3,
+    "prompt": "In a cell, vesicles bud off the Golgi normally but can't fuse with the cell membrane. What is most likely?",
+    "choices": [
+      "Vesicles pile up and cargo isn't released",
+      "The cell starts making more DNA",
+      "Ribosomes stop linking amino acids at once",
+      "The cargo leaks out through nuclear pores"
+    ],
+    "key": 0,
+    "explanation": "Release requires fusion. If vesicles can't merge with the cell membrane, they crowd near it and hormones or enzymes never reach the outside."
+  },
+  {
+    "id": "golgi-09",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "How does the Golgi make sure proteins reach the right destination?",
+    "choices": [
+      "It adds chemical tags that act like address labels",
+      "It rewrites the proteins' DNA instructions",
+      "It wraps each protein in a cell wall",
+      "It sends each protein back to a ribosome"
+    ],
+    "key": 0,
+    "explanation": "Tags, often sugar groups, tell the cell where each protein belongs: outside the cell, the membrane, or a lysosome. The Golgi then sorts proteins into vesicles by tag."
+  },
+  {
+    "id": "golgi-10",
+    "type": "mc",
+    "topic": "Golgi & vesicles",
+    "level": 3,
+    "prompt": "Which cell would you expect to have an especially large Golgi apparatus?",
+    "choices": [
+      "A cell that secretes lots of mucus",
+      "A cell that mostly stores fat",
+      "A mature red blood cell",
+      "A cell that mostly stores starch"
+    ],
+    "key": 0,
+    "explanation": "Mucus is made of proteins with many sugars attached, and the Golgi adds sugars and packages them for export. Heavy secretors need big Golgi stacks; mature red blood cells have none."
+  },
+  {
+    "id": "golgi-11",
+    "type": "riddle",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "I have a receiving side and a shipping side.\nI add sugar tags that work like address labels.\nI'm a stack of flattened sacs that packages proteins.",
+    "choices": [
+      "Golgi apparatus",
+      "Rough ER",
+      "Smooth ER",
+      "Lysosome"
+    ],
+    "key": 0,
+    "explanation": "The Golgi receives vesicles from the ER on one face and sends finished, labeled cargo out the other face."
+  },
+  {
+    "id": "golgi-12",
+    "type": "riddle",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "I pinch off one membrane and merge with another.\nMotor proteins can haul me along cytoskeleton tracks.\nI'm a tiny membrane bubble that carries cargo.",
+    "choices": [
+      "Vesicle",
+      "Ribosome",
+      "Nucleolus",
+      "Central vacuole"
+    ],
+    "key": 0,
+    "explanation": "Vesicles are the cell's delivery trucks, travelling between the ER, Golgi, lysosomes, and cell membrane along protein-fiber tracks."
+  },
+  {
+    "id": "golgi-13",
+    "type": "tf",
+    "topic": "Golgi & vesicles",
+    "level": 1,
+    "prompt": "The Golgi apparatus makes proteins.",
+    "answer": false,
+    "explanation": "Myth. Ribosomes make proteins. The Golgi receives them, modifies them, and packages them for delivery."
+  },
+  {
+    "id": "golgi-14",
+    "type": "tf",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "Vesicles are only used to send materials out of the cell.",
+    "answer": false,
+    "explanation": "Myth. Vesicles also carry cargo between the ER and Golgi, deliver enzymes to lysosomes, and bring material INTO the cell (endocytosis)."
+  },
+  {
+    "id": "golgi-15",
+    "type": "tf",
+    "topic": "Golgi & vesicles",
+    "level": 3,
+    "prompt": "When a vesicle fuses with the cell membrane, the vesicle's membrane becomes part of the cell membrane.",
+    "answer": true,
+    "explanation": "Fact. The two membranes merge into one. This is how a cell delivers new membrane proteins and lipids to its surface while releasing cargo."
+  },
+  {
+    "id": "golgi-16",
+    "type": "order",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "Put the final steps of shipping a protein out of the cell in order.",
+    "steps": [
+      "Vesicle from the ER reaches the Golgi",
+      "Golgi modifies and tags the protein",
+      "Protein is packed into a secretory vesicle",
+      "Vesicle moves to the cell membrane",
+      "Vesicle fuses and releases the protein"
+    ],
+    "explanation": "ER vesicles bring proteins to the Golgi, which finishes and labels them, packs them into vesicles, and sends them to the membrane for release by exocytosis."
+  },
+  {
+    "id": "golgi-17",
+    "type": "spot",
+    "topic": "Golgi & vesicles",
+    "level": 1,
+    "prompt": "Click the Golgi apparatus.",
+    "cell": "animal",
+    "target": "golgi",
+    "explanation": "The Golgi is the stack of flattened sacs, usually near the ER, where proteins are modified and packaged."
+  },
+  {
+    "id": "golgi-18",
+    "type": "spot",
+    "topic": "Golgi & vesicles",
+    "level": 2,
+    "prompt": "In this plant cell, click a small membrane bubble that carries cargo between organelles.",
+    "cell": "plant",
+    "target": "vesicle",
+    "explanation": "Vesicles shuttle materials between the ER, Golgi, and cell membrane in plant and animal cells alike."
+  }
+]
