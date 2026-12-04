@@ -1,9 +1,9 @@
 # Privacy
 
-ChemSweeper is used by teenagers, so it is built to collect nothing.
+ChemSweeper is used by teenagers, so it never collects personal information and sets no cookies.
 
 ## What ChemSweeper does not do
-No accounts. No names, emails, birthdates or school identifiers. No analytics, tracking pixels,
+No accounts. No names, emails, birthdates or school identifiers. No analytics scripts, tracking pixels,
 fingerprinting, advertising, cookies, social features, chat, public profiles or leaderboards.
 No AI service ever sees a student's answers — all answer checking happens in the browser.
 
@@ -26,14 +26,17 @@ Creative Commons and OpenStax open only when clicked.
 ## Hosting
 Like any website, the pages are delivered by a hosting provider (Cloudflare), which processes
 basic connection information such as IP addresses to serve the files. ChemSweeper does not access
-or use that information. No server-side code or database exists.
+or use that information. The only thing the owner looks at is how many times pages are visited,
+from Cloudflare's own request counts (no script runs on the page for this). The page's Content
+Security Policy blocks any script the host might inject, such as an analytics beacon. No
+server-side code or database exists.
 
 ## Share links
 Teacher links contain only public settings (topics, difficulty, frequency, board). Unknown
 parameters are ignored and removed from the address bar; nothing personal is read or stored.
 
 ## A note on law
-Collecting nothing is the strongest privacy position we can take, but the absence of accounts does
+Collecting no personal information is the strongest privacy position we can take, but the absence of accounts does
 not by itself establish compliance with every children's privacy law in every jurisdiction.
 Schools with specific requirements should review this page with their own policies.
 

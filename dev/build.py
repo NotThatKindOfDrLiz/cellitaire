@@ -63,6 +63,14 @@ data = json.dumps(questions, ensure_ascii=False, separators=(',', ':')).replace(
 template = (DEV / 'template.html').read_text()
 assert '/*__QUESTIONS__*/[]' in template, 'placeholder missing from template'
 html = template.replace('/*__QUESTIONS__*/[]', data)
+# Content Security Policy: allow only this page's own inline script (by its SHA-256), so no
+# injected or third-party script (e.g. a host's analytics beacon) can ever run.
+import base64, hashlib, re
+scripts = re.findall(r'<script>(.*?)</script>', html, re.S)
+assert len(scripts) == 1, 'expected exactly one inline <script>'
+digest = base64.b64encode(hashlib.sha256(scripts[0].encode('utf-8')).digest()).decode()
+assert '__SCRIPT_HASH__' in html, 'CSP placeholder missing from template'
+html = html.replace('__SCRIPT_HASH__', 'sha256-' + digest)
 OUT.write_text(html)
 SITE.parent.mkdir(exist_ok=True)
 SITE.write_text(html)

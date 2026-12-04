@@ -17,7 +17,7 @@ A mom made Cellitaire for her daughter, a high school student studying cell biol
 Minesweeper with a little chemistry, for Grade 10 chemistry. Source and docs in [`chemsweeper/`](chemsweeper/README.md); it is served at [extracredit.games/chemsweeper](https://extracredit.games/chemsweeper/) (the `extracredit/` folder holds that site).
 
 ## Promises
-No ads. No paywall. No data collected. The game is a single offline HTML file. Your progress stays in your own browser (localStorage) and is never sent anywhere.
+No ads. No paywall. No personal data, no cookies (we only look at how many times pages are visited, from Cloudflare’s own counts). The game is a single offline HTML file. Your progress stays in your own browser (localStorage) and is never sent anywhere.
 
 ## Running it yourself
 Download [`cellitaire.html`](cellitaire.html) and open it in a browser. That's it.

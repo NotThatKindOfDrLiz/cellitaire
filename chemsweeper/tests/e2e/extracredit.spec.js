@@ -16,7 +16,7 @@ test('home: tagline, tiles and links', async ({ page }) => {
   for (const href of ['/about/#how', '/about/#teachers', '/about/#story']) {
     await expect(page.locator(`a[href="${href}"]`)).toHaveCount(1);
   }
-  for (const badge of ['No ads', 'No paywall', 'No accounts', 'No data collected']) {
+  for (const badge of ['No ads', 'No paywall', 'No accounts', 'No personal data']) {
     await expect(page.getByText(badge, { exact: true })).toBeVisible();
   }
 });
@@ -128,4 +128,17 @@ test('about: phone layout', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 740 });
   await page.goto('/about/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+});
+
+test('privacy wording: no personal data, no cookies, and visit counts are disclosed', async ({ page }) => {
+  for (const path of ['/', '/about/']) {
+    await page.goto(path);
+    const text = await page.locator('body').innerText();
+    expect(text).not.toMatch(/No data collected|no analytics/i);   // we do count visits
+  }
+  await page.goto('/about/');
+  const privacy = await page.locator('#privacy').innerText();
+  expect(privacy).toMatch(/never collect personal information/);
+  expect(privacy).toMatch(/no cookies/i);
+  expect(privacy).toMatch(/how many times pages are visited/);
 });

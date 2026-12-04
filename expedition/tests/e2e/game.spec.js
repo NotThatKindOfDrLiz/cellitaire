@@ -289,3 +289,13 @@ test('every wall cell is drawn as wall (no flat, unpatterned patches in corners)
     await page.getByRole('button', { name: 'Carte' }).last().click();
   }
 });
+
+test('privacy wording: aucune donnée personnelle, and visit counts are disclosed in À propos', async ({ page }) => {
+  await fresh(page);
+  await expect(page.locator('.foot')).toContainText('Aucune donnée personnelle');
+  await page.getByRole('button', { name: 'À propos' }).click();
+  const about = await page.locator('#info').innerText();
+  expect(about).toMatch(/aucune donnée personnelle/i);
+  expect(about).toMatch(/cookie/i);
+  expect(about).toMatch(/combien de fois les pages sont visitées/);
+});

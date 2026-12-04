@@ -803,7 +803,7 @@ function showAbout() {
     h('ul', {},
       h('li', {}, h('b', { text: 'No ads. ' }), 'Not now, not ever.'),
       h('li', {}, h('b', { text: 'No paywall and no accounts. ' }), 'Everything is free.'),
-      h('li', {}, h('b', { text: 'No data collected. ' }), 'No analytics, trackers or cookies. Your progress is saved only in this browser, and you can export or delete it in Settings.')),
+      h('li', {}, h('b', { text: 'No personal data. ' }), 'No trackers and no cookies. Your progress is saved only in this browser, and you can export or delete it in Settings.')),
     h('h3', { text: 'About the chemistry' }),
     h('p', { text: 'The questions and notes were written with AI assistance and checked by automated tests (formulas, equations and calculations). They have not yet been reviewed by a chemistry teacher, so if something disagrees with your teacher or textbook, go with them — and please report it using the link under any question.' }),
     h('p', { text: 'The course outline is a proposed Grade 10 (MYP / pre-IB level) sequence. ChemSweeper is an independent educational resource. It is not affiliated with or endorsed by the International Baccalaureate Organization or Microsoft.' }),
@@ -812,7 +812,7 @@ function showAbout() {
     h('p', {}, 'Free to share and remix for non-commercial use under ', h('a', { href: 'https://creativecommons.org/licenses/by-nc-sa/4.0/', target: '_blank', rel: 'noopener', text: 'CC BY-NC-SA 4.0' }),
       '. Source code and bug reports: ', h('a', { href: 'https://github.com/NotThatKindOfDrLiz/cellitaire', target: '_blank', rel: 'noopener', text: 'GitHub' }),
       '. Periodic table data from PubChem (NIH). References to OpenStax Chemistry 2e (CC BY 4.0).'),
-    h('p', { class: 'fine', text: `Version ${APP_VERSION}. Like any website, ChemSweeper reaches you through a hosting service (Cloudflare), which handles basic connection details such as IP addresses to deliver the page.` }),
+    h('p', { class: 'fine', text: `Version ${APP_VERSION}. Like any website, ChemSweeper reaches you through a hosting service (Cloudflare), which handles basic connection details such as IP addresses to deliver the page. The only thing we look at is how many times pages are visited, from Cloudflare’s own counts.` }),
   );
   actions.append(h('button', { type: 'button', class: 'primary', text: 'Close', onclick: () => d.close() }));
   d.showModal();
