@@ -244,3 +244,12 @@ test('about: wording fixes (one "and", three games checked)', async ({ page }) =
   await expect(page.locator('meta[name="description"]')).not.toHaveAttribute('content', /and and/);
   await expect(page.locator('#questions')).not.toContainText('Both games');
 });
+
+test('language switch: the language being shown is underlined, the other is not', async ({ page }) => {
+  for (const path of ['/', '/about/', '/fr/', '/fr/a-propos/']) {
+    await page.goto(path);
+    const border = (sel) => page.locator(sel).evaluate(el => parseFloat(getComputedStyle(el).borderBottomWidth) + (getComputedStyle(el).textDecorationLine.includes('underline') ? 1 : 0));
+    expect(await border('.lang [aria-current="page"]'), path).toBeGreaterThan(0);
+    expect(await border('.lang a'), path).toBe(0);
+  }
+});

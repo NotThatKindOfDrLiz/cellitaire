@@ -28,7 +28,8 @@
   * { box-sizing: border-box; }
   main { position: relative; }
   .lang { position: absolute; top: 18px; right: 22px; margin: 0; font-size: .85rem; font-weight: 700; color: var(--muted); }
-  .lang a { color: var(--ink); text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  .lang [aria-current="page"] { color: var(--ink); border-bottom: 2.5px solid var(--accent); }
+  .lang a { color: var(--muted); text-decoration: none; }
   .lang a:hover { color: var(--accent-text); }
   html { background: var(--paper); }
   body {
