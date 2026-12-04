@@ -44,3 +44,21 @@ test('home: axe light and dark', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });
   expect(await axe(page)).toEqual([]);
 });
+
+test('about: sections and anchors', async ({ page }) => {
+  await page.goto('/about/');
+  for (const id of ['how', 'teachers', 'story', 'privacy', 'questions', 'open-source']) {
+    await expect(page.locator(`#${id}`)).toHaveCount(1);
+  }
+  await expect(page.getByText(/I made Cellitaire for my daughter/)).toBeVisible();
+  await expect(page.getByText(/https:\/\/extracredit\.games\/chemsweeper\/\?topics=/)).toBeVisible();
+  await expect(page.locator('a[href="https://github.com/NotThatKindOfDrLiz/cellitaire/blob/main/chemsweeper/docs/educator-guide.md"]')).toHaveCount(1);
+  await expect(page.locator('a[href="/"]').first()).toBeVisible();
+});
+
+test('about: axe light and dark', async ({ page }) => {
+  await page.goto('/about/');
+  expect(await axe(page)).toEqual([]);
+  await page.emulateMedia({ colorScheme: 'dark' });
+  expect(await axe(page)).toEqual([]);
+});

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Extra Credit</title>
+<meta name="description" content="How Extra Credit games work, how teachers can use them, why they exist, and what data they collect (none).">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Extra Credit">
+<meta property="og:description" content="Classic games with quick study questions between moves.">
+<meta property="og:url" content="https://extracredit.games/about/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='31' y='44' text-anchor='middle' font-family='Arial' font-size='34' font-weight='900' fill='%23fff'%3EE%3C/text%3E%3Ctext x='52' y='24' text-anchor='middle' font-family='Arial' font-size='16' font-weight='900' fill='%23e05a2b'%3E+%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #ffffff; --grid: #edf1f5; --ink: #111111; --muted: #3c434b; --soft: #5b636c;
+    --tile: #ffffff; --line: #111111; --accent: #e05a2b; --chem: #2f5d62; --cell: #8e3b72; --cell-bar: #d94f7c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #15181b; --grid: #22272c; --ink: #f1f1f1; --muted: #c9ced4; --soft: #a9b0b8;
+            --tile: #1d2125; --line: #f1f1f1; --accent: #ff7a45; --chem: #7fd1c6; --cell: #f19cc1; --cell-bar: #d94f7c; }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); }
+  body {
+    margin: 0; color: var(--ink); line-height: 1.5;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--paper);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 40px; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  h1 { margin: 0; font-size: clamp(2.6rem, 9vw, 3.6rem); font-weight: 900; letter-spacing: -.045em; line-height: .95; }
+  h1 sup { font-size: .4em; color: var(--accent); font-weight: 800; letter-spacing: 0; margin-left: .1em; }
+  .lede { margin: 12px 0 28px; font-size: 1.1rem; color: var(--muted); }
+
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .game { display: flex; flex-direction: column; gap: 6px; padding: 0 18px 18px; background: var(--tile);
+          border: 2.5px solid var(--line); text-decoration: none; }
+  .game .bar { height: 7px; margin: 0 -18px 12px; }
+  .game .subject { font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .game .name { font-size: 1.6rem; font-weight: 900; letter-spacing: -.03em; line-height: 1.1; }
+  .game .desc { color: var(--muted); }
+  .game .go { margin-top: auto; padding-top: 6px; font-weight: 800; }
+  .game:hover .go { color: var(--accent); }
+  .game:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--line); }
+  @media (prefers-reduced-motion: reduce) { .game:hover { transform: none; } }
+  .more { margin: 14px 0 0; font-size: .9rem; color: var(--soft); }
+
+  h2 { margin: 52px 0 6px; font-size: .85rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .rule { height: 2.5px; background: var(--line); margin-bottom: 16px; }
+  .adults { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 22px; }
+  .adults section { display: flex; flex-direction: column; align-items: flex-start; }
+  .adults h3 { margin: 0 0 4px; font-size: 1.05rem; letter-spacing: -.01em; }
+  .adults p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+  .adults a { margin-top: auto; font-weight: 700; text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  .adults a:hover { color: var(--accent); }
+
+  .promises { list-style: none; margin: 36px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .promises li { border: 2px solid var(--line); background: var(--tile); padding: 4px 12px; font-size: .85rem; font-weight: 800; }
+  footer { margin-top: 28px; font-size: .85rem; color: var(--soft); }
+  footer p { margin: 0 0 6px; }
+  .back { display: inline-block; margin-bottom: 26px; font-weight: 800; text-decoration: none; }
+  .back h1 { font-size: 2rem; }
+  article section { margin-top: 40px; scroll-margin-top: 16px; }
+  article h2 { margin: 0 0 6px; }
+  article p, article li { color: var(--muted); max-width: 40em; }
+  article ul { padding-left: 1.2em; }
+  article a { font-weight: 700; text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  table { border-collapse: collapse; margin: 10px 0; font-size: .92rem; background: var(--tile); }
+  th, td { text-align: left; padding: 6px 12px; border: 2px solid var(--line); vertical-align: top; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .88em; overflow-wrap: anywhere; }
+  .example { background: var(--tile); border: 2px solid var(--line); padding: 10px 12px; display: block; }
+  .scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/"><h1>Extra Credit<sup>+1</sup></h1></a>
+  <p class="lede">About the project, for parents and educators.</p>
+  <article>
+    <section id="how" aria-labelledby="how-h">
+      <h2 id="how-h">How it works</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>Each game is a classic you already know (Solitaire, Minesweeper) with short study questions at natural pauses: after a few moves, never in the middle of one. Students can also ask for a question whenever they like, or turn questions down or off.</p>
+      <ul>
+        <li><strong>Missed questions come back</strong> a little later, then at longer gaps once they're answered correctly, so practice is spread out over time.</li>
+        <li><strong>Wrong answers and skips never cost anything.</strong> Every question has an explanation, and wrong options explain the specific misunderstanding.</li>
+        <li><strong>Correct answers earn in-game rewards</strong> (ATP in Cellitaire, energy in ChemSweeper) that buy hints. Rewards never come from speed or daily streaks.</li>
+        <li><strong>Reference notes are always free to read:</strong> Cellitaire's Cell Atlas and ChemSweeper's Lab Notebook, including an interactive periodic table.</li>
+      </ul>
+    </section>
+
+    <section id="teachers" aria-labelledby="teachers-h">
+      <h2 id="teachers-h">For teachers</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p><strong>ChemSweeper</strong> is written for Grade 10 chemistry (MYP, pre-IB or honours level). It covers seven chapters: matter, atomic structure, the periodic table, bonding, formulas and naming, reactions (including equation balancing) and moles. <strong>Cellitaire</strong> covers the cell and its organelles at an early high school level, below AP.</p>
+      <p>You can send students a ChemSweeper link that sets their topics and settings. Only these public values are read; nothing personal is ever put in or read from a link.</p>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Setting</th><th scope="col">Values</th></tr></thead>
+        <tbody>
+          <tr><td><code>topics</code></td><td><code>matter</code>, <code>atomic-structure</code>, <code>periodic-table</code>, <code>bonding</code>, <code>formulas</code>, <code>reactions</code>, <code>moles</code></td></tr>
+          <tr><td><code>level</code></td><td>1 recall, 2 understanding, 3 application, 4 analysis</td></tr>
+          <tr><td><code>freq</code></td><td><code>classic</code> (no questions), <code>casual</code>, <code>balanced</code>, <code>study</code></td></tr>
+          <tr><td><code>board</code></td><td><code>introductory</code>, <code>intermediate</code>, <code>advanced</code></td></tr>
+          <tr><td><code>noguess</code></td><td><code>1</code> (every board solvable by logic) or <code>0</code></td></tr>
+          <tr><td><code>mode</code></td><td><code>study</code> opens a question session without a board</td></tr>
+        </tbody>
+      </table></div>
+      <p>Example, for bonding and moles at levels 2–3 with frequent questions:</p>
+      <code class="example">https://extracredit.games/chemsweeper/?topics=bonding,moles&amp;level=2,3&amp;freq=study</code>
+      <p>Progress estimates in the games reflect performance on their questions only. They are not grades, and short questions are not a complete assessment. More detail is in the <a href="https://github.com/NotThatKindOfDrLiz/cellitaire/blob/main/chemsweeper/docs/educator-guide.md">ChemSweeper educator guide</a>.</p>
+    </section>
+
+    <section id="story" aria-labelledby="story-h">
+      <h2 id="story-h">The story</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>I made Cellitaire for my daughter while she was studying cell biology. The idea was simple: take a game that's already fun and slip in quick questions, so studying feels more like a break than homework. Then I got asked for more. ChemSweeper is the next one, and more subjects are in the works.</p>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-h">
+      <h2 id="privacy-h">Privacy</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <ul>
+        <li>No accounts, no ads, no analytics, no tracking and no cookies. Nothing a student types is sent anywhere.</li>
+        <li>Progress is saved only in the student's own browser. ChemSweeper can export it to a file, import it on another device, or delete it completely.</li>
+        <li>Like any website, these pages reach you through a hosting service (Cloudflare), which handles basic connection details such as IP addresses to deliver them. The games don't use those details for anything.</li>
+      </ul>
+    </section>
+
+    <section id="questions" aria-labelledby="questions-h">
+      <h2 id="questions-h">About the questions</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>The questions and notes were written with the help of AI tools and checked by automated tests: formulas, balanced equations, calculations and duplicates. They have not yet been reviewed by a teacher. If something disagrees with your teacher or textbook, go with them.</p>
+      <p>Every ChemSweeper question has a "Report a problem" link underneath it. You can also <a href="https://github.com/NotThatKindOfDrLiz/cellitaire/issues/new/choose">report a mistake or suggest an idea on GitHub</a> (needs a free GitHub account).</p>
+    </section>
+
+    <section id="open-source" aria-labelledby="open-source-h">
+      <h2 id="open-source-h">Open source</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>Everything is free to share and adapt for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The code and question banks are on <a href="https://github.com/NotThatKindOfDrLiz/cellitaire">GitHub</a>. Extra Credit is independent and isn't affiliated with Microsoft or the International Baccalaureate Organization.</p>
+    </section>
+  </article>
+
+  <ul class="promises" aria-label="Our promises">
+    <li>No ads</li><li>No paywall</li><li>No accounts</li><li>No data collected</li>
+  </ul>
+  <footer><p><a href="/">← Back to the games</a></p></footer>
+</main>
+</body>
+</html>
