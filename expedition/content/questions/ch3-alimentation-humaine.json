@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "c3-001",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Les féculents (pain, pâtes, riz, pommes de terre) sont surtout riches en :",
+    "choices": [
+      "Protéines",
+      "Glucides",
+      "Vitamine C",
+      "Calcium"
+    ],
+    "answer": 1,
+    "why": [
+      "Les protéines se trouvent surtout dans la viande, le poisson, les œufs, les produits laitiers et les légumes secs.",
+      "Oui : les féculents contiennent beaucoup d'amidon, un glucide qui fournit de l'énergie.",
+      "La vitamine C se trouve surtout dans les fruits et légumes frais.",
+      "Le calcium se trouve surtout dans les produits laitiers."
+    ],
+    "explanation": "Les féculents sont riches en amidon, un glucide. Ce sont des aliments énergétiques : l'amidon est transformé en glucose pendant la digestion, et le glucose fournit de l'énergie aux cellules."
+  },
+  {
+    "id": "c3-002",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel est le rôle principal des protéines (protides) dans l'organisme ?",
+    "choices": [
+      "Construire et renouveler les cellules du corps (rôle bâtisseur)",
+      "Faciliter le transit intestinal",
+      "Protéger contre le scorbut",
+      "Fournir l'eau dont le corps a besoin"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : les protéines servent à construire les muscles, la peau, les organes… surtout pendant la croissance.",
+      "C'est le rôle des fibres.",
+      "C'est la vitamine C qui protège du scorbut.",
+      "L'eau vient des boissons et de l'eau contenue dans les aliments."
+    ],
+    "explanation": "Les protéines sont des nutriments bâtisseurs : elles servent à fabriquer et à réparer les cellules. On en trouve dans la viande, le poisson, les œufs, les produits laitiers et les légumes secs."
+  },
+  {
+    "id": "c3-003",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Lequel de ces aliments est riche en calcium, un sel minéral utile à la construction des os ?",
+    "choices": [
+      "L'huile d'olive",
+      "Le riz",
+      "Le fromage",
+      "Le sucre"
+    ],
+    "answer": 2,
+    "why": [
+      "L'huile est riche en lipides.",
+      "Le riz est un féculent riche en glucides.",
+      "Oui : les produits laitiers sont la principale source de calcium.",
+      "Le sucre est un glucide, sans calcium."
+    ],
+    "explanation": "Les produits laitiers (lait, yaourt, fromage) apportent beaucoup de calcium. Ce sel minéral est indispensable à la construction et à la solidité des os et des dents."
+  },
+  {
+    "id": "c3-004",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Le scorbut est une maladie provoquée par un manque (une carence) :",
+    "choices": [
+      "De vitamine D",
+      "De fer",
+      "De protéines",
+      "De vitamine C"
+    ],
+    "answer": 3,
+    "why": [
+      "Un manque de vitamine D provoque le rachitisme (os qui se déforment).",
+      "Un manque de fer provoque une anémie (grande fatigue).",
+      "Le scorbut n'est pas lié aux protéines.",
+      "Oui : la vitamine C se trouve dans les fruits et légumes frais."
+    ],
+    "explanation": "Le scorbut est une carence en vitamine C : fatigue, gencives qui saignent… Il touchait autrefois les marins privés de fruits et légumes frais pendant de longs voyages."
+  },
+  {
+    "id": "c3-005",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Les fruits et légumes sont des aliments « fonctionnels » (ou protecteurs) car ils sont riches en :",
+    "choices": [
+      "Lipides",
+      "Vitamines, sels minéraux et fibres",
+      "Protéines",
+      "Sucres ajoutés"
+    ],
+    "answer": 1,
+    "why": [
+      "Les fruits et légumes contiennent très peu de lipides (sauf l'avocat, par exemple).",
+      "Oui : ces nutriments aident l'organisme à bien fonctionner.",
+      "Ils contiennent peu de protéines, sauf les légumes secs.",
+      "Les fruits contiennent des sucres naturels, mais pas de sucres ajoutés."
+    ],
+    "explanation": "Les fruits et légumes apportent des vitamines, des sels minéraux, des fibres et de l'eau. Ils ne fournissent pas beaucoup d'énergie, mais ils sont indispensables au bon fonctionnement du corps."
+  },
+  {
+    "id": "c3-006",
+    "chapter": 3,
+    "level": 2,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "Voici l'étiquette nutritionnelle d'un paquet de céréales. D'après l'étiquette, quel nutriment est le plus abondant dans ces céréales ?",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Valeurs nutritionnelles",
+        "Pour 100 g"
+      ],
+      "rows": [
+        [
+          "Énergie",
+          "1 630 kJ / 390 kcal"
+        ],
+        [
+          "Matières grasses (lipides)",
+          "5 g"
+        ],
+        [
+          "Glucides",
+          "75 g"
+        ],
+        [
+          "dont sucres",
+          "20 g"
+        ],
+        [
+          "Fibres",
+          "6 g"
+        ],
+        [
+          "Protéines",
+          "9 g"
+        ],
+        [
+          "Sel",
+          "0,5 g"
+        ]
+      ]
+    },
+    "choices": [
+      "Les protéines",
+      "Les lipides",
+      "Les fibres",
+      "Les glucides"
+    ],
+    "answer": 3,
+    "why": [
+      "9 g pour 100 g : c'est moins que les glucides.",
+      "5 g pour 100 g : c'est la plus petite quantité après le sel.",
+      "6 g pour 100 g : beaucoup moins que les glucides.",
+      "Oui : 75 g de glucides pour 100 g de céréales."
+    ],
+    "explanation": "Pour lire une étiquette, on compare les masses indiquées pour 100 g. Ici, les glucides (75 g) dominent largement : ces céréales sont un aliment énergétique."
+  },
+  {
+    "id": "c3-007",
+    "chapter": 3,
+    "level": 3,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "Avec la même étiquette, combien de glucides apporte une portion de 30 g de ces céréales ?",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Valeurs nutritionnelles",
+        "Pour 100 g"
+      ],
+      "rows": [
+        [
+          "Énergie",
+          "1 630 kJ / 390 kcal"
+        ],
+        [
+          "Matières grasses (lipides)",
+          "5 g"
+        ],
+        [
+          "Glucides",
+          "75 g"
+        ],
+        [
+          "dont sucres",
+          "20 g"
+        ],
+        [
+          "Fibres",
+          "6 g"
+        ],
+        [
+          "Protéines",
+          "9 g"
+        ],
+        [
+          "Sel",
+          "0,5 g"
+        ]
+      ]
+    },
+    "choices": [
+      "7,5 g",
+      "22,5 g",
+      "30 g",
+      "75 g"
+    ],
+    "answer": 1,
+    "why": [
+      "C'est la quantité pour 10 g de céréales, pas pour 30 g.",
+      "Oui : 75 × 30 ÷ 100 = 22,5 g.",
+      "30 g, c'est la masse de la portion entière, pas celle des glucides.",
+      "75 g, c'est la quantité pour 100 g, pas pour une portion de 30 g."
+    ],
+    "explanation": "Les étiquettes donnent les valeurs pour 100 g. Pour une portion de 30 g, on fait un calcul de proportionnalité : 75 × 30 ÷ 100 = 22,5 g de glucides."
+  },
+  {
+    "id": "c3-008",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Dans quelle unité exprime-t-on l'énergie apportée par les aliments ?",
+    "choices": [
+      "En grammes (g)",
+      "En litres (L)",
+      "En kilojoules (kJ) ou en kilocalories (kcal)",
+      "En degrés Celsius (°C)"
+    ],
+    "answer": 2,
+    "why": [
+      "Le gramme mesure une masse.",
+      "Le litre mesure un volume.",
+      "Oui : ces deux unités figurent sur les étiquettes (1 kcal ≈ 4,2 kJ).",
+      "Le degré Celsius mesure une température."
+    ],
+    "explanation": "L'énergie des aliments s'exprime en kilojoules (kJ), l'unité officielle, ou en kilocalories (kcal). Les étiquettes indiquent souvent les deux."
+  },
+  {
+    "id": "c3-009",
+    "chapter": 3,
+    "level": 2,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "Le graphique montre les besoins énergétiques moyens par jour de plusieurs personnes. Qui a les besoins les plus élevés ?",
+    "figure": {
+      "kind": "bar",
+      "title": "Besoins énergétiques moyens par jour",
+      "x": {
+        "label": "Personne"
+      },
+      "y": {
+        "label": "Besoins énergétiques",
+        "unit": "kJ/jour"
+      },
+      "points": [
+        [
+          "Enfant de 6 ans",
+          6700
+        ],
+        [
+          "Adolescente de 13 ans",
+          9200
+        ],
+        [
+          "Adulte peu actif",
+          9000
+        ],
+        [
+          "Adulte au travail physique",
+          12500
+        ]
+      ]
+    },
+    "choices": [
+      "L'adulte qui a un travail physique",
+      "L'adolescente de 13 ans",
+      "L'adulte peu actif",
+      "L'enfant de 6 ans"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : 12 500 kJ par jour, la barre la plus haute.",
+      "9 200 kJ : c'est élevé à cause de la croissance, mais moins que 12 500 kJ.",
+      "9 000 kJ, moins que l'adulte au travail physique.",
+      "6 700 kJ : la barre la plus basse."
+    ],
+    "explanation": "Les besoins énergétiques dépendent de l'âge, du sexe et de l'activité. Un travail physique fait dépenser beaucoup d'énergie. On remarque aussi qu'une adolescente a des besoins élevés, car son corps est en pleine croissance."
+  },
+  {
+    "id": "c3-010",
+    "chapter": 3,
+    "level": 2,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "D'après ce graphique, de combien les besoins de l'adulte au travail physique dépassent-ils ceux de l'adulte peu actif ?",
+    "figure": {
+      "kind": "bar",
+      "title": "Besoins énergétiques moyens par jour",
+      "x": {
+        "label": "Personne"
+      },
+      "y": {
+        "label": "Besoins énergétiques",
+        "unit": "kJ/jour"
+      },
+      "points": [
+        [
+          "Enfant de 6 ans",
+          6700
+        ],
+        [
+          "Adolescente de 13 ans",
+          9200
+        ],
+        [
+          "Adulte peu actif",
+          9000
+        ],
+        [
+          "Adulte au travail physique",
+          12500
+        ]
+      ]
+    },
+    "choices": [
+      "12 500 kJ",
+      "9 000 kJ",
+      "3 500 kJ",
+      "2 500 kJ"
+    ],
+    "answer": 2,
+    "why": [
+      "C'est la valeur pour l'adulte au travail physique, pas la différence.",
+      "C'est la valeur pour l'adulte peu actif.",
+      "Oui : 12 500 − 9 000 = 3 500 kJ.",
+      "Vérifie la soustraction : 12 500 − 9 000."
+    ],
+    "explanation": "Pour comparer deux valeurs lues sur un graphique, on fait une soustraction : 12 500 − 9 000 = 3 500 kJ par jour. L'activité physique augmente nettement les besoins."
+  },
+  {
+    "id": "c3-011",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Dans quel organe les nutriments issus de la digestion passent-ils dans le sang ?",
+    "choices": [
+      "L'estomac",
+      "Le gros intestin",
+      "L'intestin grêle",
+      "L'œsophage"
+    ],
+    "answer": 2,
+    "why": [
+      "L'estomac brasse et commence à digérer les aliments, mais n'absorbe presque pas de nutriments.",
+      "Le gros intestin absorbe surtout de l'eau.",
+      "Oui : sa paroi très plissée et très irriguée laisse passer les nutriments dans le sang.",
+      "L'œsophage conduit seulement les aliments jusqu'à l'estomac."
+    ],
+    "explanation": "La digestion transforme les aliments en nutriments. Ceux-ci traversent la paroi de l'intestin grêle et passent dans le sang, qui les distribue à tous les organes."
+  },
+  {
+    "id": "c3-012",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pour fabriquer un yaourt, on ajoute au lait :",
+    "choices": [
+      "Des levures qui font gonfler le lait",
+      "Des bactéries lactiques qui transforment le sucre du lait en acide lactique",
+      "Du sel pour le conserver",
+      "Des vitamines qui épaississent le lait"
+    ],
+    "answer": 1,
+    "why": [
+      "Les levures servent à faire lever le pain, pas à fabriquer le yaourt.",
+      "Oui : c'est une fermentation réalisée par des micro-organismes utiles.",
+      "Le sel ne transforme pas le lait en yaourt.",
+      "Les vitamines n'épaississent pas le lait."
+    ],
+    "explanation": "Le yaourt est obtenu par fermentation : des bactéries lactiques transforment le lactose (le sucre du lait) en acide lactique. Le lait devient alors plus acide et s'épaissit."
+  },
+  {
+    "id": "c3-013",
+    "chapter": 3,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pour observer les bactéries présentes dans un yaourt, quel instrument faut-il utiliser ?",
+    "choices": [
+      "Le microscope optique",
+      "La loupe binoculaire",
+      "Une loupe à main",
+      "L'œil nu suffit"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : il grossit jusqu'à 1 000 fois environ, assez pour voir des bactéries.",
+      "Elle grossit seulement 10 à 40 fois environ : utile pour un insecte ou une graine, pas pour une bactérie.",
+      "Elle grossit encore moins que la loupe binoculaire.",
+      "Les bactéries mesurent environ 1 millième de millimètre : elles sont invisibles à l'œil nu."
+    ],
+    "explanation": "Les bactéries sont des micro-organismes minuscules. Seul le microscope optique, qui grossit plusieurs centaines de fois, permet de les voir. La loupe binoculaire sert à observer des objets plus gros."
+  },
+  {
+    "id": "c3-014",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pourquoi conserve-t-on la viande fraîche au réfrigérateur ?",
+    "choices": [
+      "Le froid tue tous les micro-organismes",
+      "Le froid ralentit la multiplication des micro-organismes",
+      "Le froid ajoute des vitamines à la viande",
+      "Le froid rend la viande plus facile à digérer"
+    ],
+    "answer": 1,
+    "why": [
+      "C'est une idée fausse fréquente : le froid ne tue pas les micro-organismes, il les ralentit.",
+      "Oui : c'est pourquoi il faut respecter la chaîne du froid.",
+      "Le froid n'apporte aucune vitamine.",
+      "Le froid ne change pas la digestion."
+    ],
+    "explanation": "Au froid (vers 4 °C), les micro-organismes se multiplient très lentement, mais ils restent vivants. Si la viande se réchauffe, ils peuvent se multiplier de nouveau : il faut donc respecter la chaîne du froid."
+  },
+  {
+    "id": "c3-015",
+    "chapter": 3,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Parmi ces habitudes, laquelle augmente le risque de développer un diabète de type 2 à l'âge adulte ?",
+    "choices": [
+      "Boire de l'eau tous les jours",
+      "Manger des fruits et des légumes",
+      "Dormir suffisamment",
+      "Une alimentation très riche en sucres et en graisses pendant des années, avec peu d'activité physique"
+    ],
+    "answer": 3,
+    "why": [
+      "L'eau est la boisson conseillée, elle n'augmente pas ce risque.",
+      "Les fruits et légumes font partie d'une alimentation équilibrée.",
+      "Un bon sommeil est plutôt protecteur.",
+      "Oui : un déséquilibre qui dure longtemps, avec peu d'activité physique, augmente ce risque."
+    ],
+    "explanation": "Le diabète de type 2 apparaît surtout chez l'adulte. Le risque augmente quand l'alimentation reste déséquilibrée pendant des années et que l'activité physique est faible. Une alimentation variée et bouger régulièrement aident à le prévenir."
+  },
+  {
+    "id": "c3-016",
+    "chapter": 3,
+    "level": 2,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "Lis le document. Dans cette expérience, à quoi sert le groupe B ?",
+    "figure": {
+      "kind": "doc",
+      "text": "D'après une expérience historique (1747). Un médecin de marine soigne des marins atteints du scorbut. Il les répartit en deux groupes. Tous reçoivent la même nourriture à bord et vivent dans les mêmes conditions. Le groupe A reçoit en plus deux oranges et un citron chaque jour. Le groupe B ne reçoit rien de plus. Au bout de six jours, les marins du groupe A vont beaucoup mieux ; ceux du groupe B sont toujours malades."
+    },
+    "choices": [
+      "C'est le groupe témoin : il permet de vérifier que la guérison est bien due aux agrumes",
+      "Il permet de soigner plus de marins en même temps",
+      "Il permet de tester une deuxième variable : la nourriture à bord",
+      "Il ne sert à rien : seul le groupe A compte"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : les deux groupes ne diffèrent que par les agrumes, on peut donc comparer.",
+      "Les marins du groupe B ne reçoivent justement pas de traitement.",
+      "La nourriture à bord est la même pour les deux groupes : ce n'est pas une variable testée.",
+      "Sans groupe B, on ne saurait pas si les marins auraient guéri tout seuls."
+    ],
+    "explanation": "Le groupe témoin est identique au groupe testé, sauf pour un seul facteur (ici, les agrumes). La comparaison montre que c'est bien ce facteur qui explique la guérison."
+  },
+  {
+    "id": "c3-017",
+    "chapter": 3,
+    "level": 3,
+    "type": "qcm",
+    "skill": "raisonnement",
+    "prompt": "Léa émet l'hypothèse : « Chauffer un jus d'orange détruit une partie de sa vitamine C. » Quelle expérience permet de tester cette hypothèse ?",
+    "choices": [
+      "Chauffer un jus d'orange et vérifier s'il a toujours bon goût",
+      "Mesurer la vitamine C d'un jus d'orange chauffé et celle d'un jus de pomme non chauffé",
+      "Mesurer la vitamine C d'un jus d'orange chauffé uniquement",
+      "Mesurer la vitamine C dans deux verres du même jus d'orange, l'un chauffé et l'autre non, tout le reste étant identique"
+    ],
+    "answer": 3,
+    "why": [
+      "Le goût ne mesure pas la quantité de vitamine C.",
+      "Deux variables changent (le chauffage et le type de jus) : on ne peut pas conclure.",
+      "Sans témoin non chauffé, on ne peut pas comparer.",
+      "Oui : une seule variable change (le chauffage), et le verre non chauffé sert de témoin."
+    ],
+    "explanation": "Pour tester une hypothèse, on compare un essai et un témoin qui ne diffèrent que par un seul facteur. Ici, seul le chauffage doit changer entre les deux verres du même jus."
+  },
+  {
+    "id": "c3-018",
+    "chapter": 3,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel constituant n'apporte aucune énergie mais est indispensable à la vie et représente environ 60 % de la masse du corps ?",
+    "choices": [
+      "L'eau",
+      "Les lipides",
+      "Les glucides",
+      "Les protéines"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : on en perd chaque jour (urine, transpiration, respiration) et il faut la renouveler.",
+      "Les lipides apportent beaucoup d'énergie.",
+      "Les glucides apportent de l'énergie.",
+      "Les protéines peuvent aussi apporter de l'énergie, et elles représentent bien moins de 60 % du corps."
+    ],
+    "explanation": "L'eau compose environ 60 % de notre corps. Elle n'apporte pas d'énergie, mais elle est indispensable : on doit boire chaque jour pour remplacer l'eau perdue."
+  },
+  {
+    "id": "c3-019",
+    "chapter": 3,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Lequel de ces repas de midi est le plus équilibré ?",
+    "choices": [
+      "Pâtes, frites et pain",
+      "Steak, saucisse et fromage",
+      "Carottes râpées, poisson avec riz et haricots verts, yaourt, pomme",
+      "Une salade verte seule"
+    ],
+    "answer": 2,
+    "why": [
+      "Trois féculents : il manque des protéines, des fruits et des légumes.",
+      "Beaucoup de protéines et de lipides, mais ni féculents ni fruits et légumes.",
+      "Oui : il associe des aliments de plusieurs groupes (légumes, protéines, féculents, produit laitier, fruit).",
+      "Elle apporte des vitamines et des fibres, mais pas assez d'énergie ni de protéines pour un corps en croissance."
+    ],
+    "explanation": "Un repas équilibré associe des aliments de groupes différents : féculents (énergie), aliments riches en protéines (construction), produits laitiers (calcium), fruits et légumes (vitamines, fibres)."
+  },
+  {
+    "id": "c3-020",
+    "chapter": 3,
+    "level": 3,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "On a placé deux échantillons du même lait, l'un à 4 °C (réfrigérateur) et l'autre à 30 °C. On a compté les bactéries dans 1 mL de lait. Que montre ce tableau ?",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Temps (heures)",
+        "Bactéries par mL à 4 °C",
+        "Bactéries par mL à 30 °C"
+      ],
+      "rows": [
+        [
+          "0",
+          "1 000",
+          "1 000"
+        ],
+        [
+          "4",
+          "1 200",
+          "16 000"
+        ],
+        [
+          "8",
+          "1 500",
+          "256 000"
+        ],
+        [
+          "12",
+          "1 800",
+          "4 000 000"
+        ]
+      ]
+    },
+    "choices": [
+      "À 4 °C, toutes les bactéries sont mortes",
+      "À 30 °C, les bactéries se multiplient beaucoup plus vite qu'à 4 °C",
+      "La température n'a aucun effet sur les bactéries",
+      "À 30 °C, le nombre de bactéries double toutes les 4 heures"
+    ],
+    "answer": 1,
+    "why": [
+      "Faux : à 4 °C, leur nombre augmente encore un peu (de 1 000 à 1 800).",
+      "Oui : en 12 h, on passe à 4 millions à 30 °C contre 1 800 à 4 °C.",
+      "Les résultats sont très différents selon la température.",
+      "En 4 heures, il est multiplié par 16, pas par 2 (il double en fait chaque heure)."
+    ],
+    "explanation": "La seule différence entre les deux échantillons est la température. À 30 °C, les bactéries se multiplient très vite ; à 4 °C, très lentement, mais elles ne meurent pas. C'est pourquoi on garde le lait ouvert au réfrigérateur."
+  },
+  {
+    "id": "c3-021",
+    "chapter": 3,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Les besoins énergétiques d'une personne dépendent de son âge, de son sexe et de son activité physique.",
+    "vrai": true,
+    "explanation": "Vrai. Une personne en pleine croissance ou très active dépense plus d'énergie. C'est pourquoi les besoins varient d'une personne à l'autre : il n'existe pas de quantité « idéale » valable pour tout le monde."
+  },
+  {
+    "id": "c3-022",
+    "chapter": 3,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Les vitamines apportent beaucoup d'énergie à l'organisme.",
+    "vrai": false,
+    "explanation": "Faux. Les vitamines n'apportent pas d'énergie. Elles sont nécessaires en très petites quantités au bon fonctionnement du corps. L'énergie vient surtout des glucides et des lipides."
+  },
+  {
+    "id": "c3-023",
+    "chapter": 3,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Les fibres, présentes dans les fruits, les légumes et les céréales complètes, facilitent le transit intestinal.",
+    "vrai": true,
+    "explanation": "Vrai. Les fibres ne sont pas digérées : elles passent dans l'intestin et aident les aliments à progresser. Elles favorisent un bon transit."
+  },
+  {
+    "id": "c3-024",
+    "chapter": 3,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Tous les micro-organismes présents dans les aliments sont dangereux pour la santé.",
+    "vrai": false,
+    "explanation": "Faux. Certains micro-organismes sont utiles : des bactéries servent à fabriquer le yaourt et le fromage, des levures à fabriquer le pain. D'autres peuvent provoquer des intoxications alimentaires."
+  },
+  {
+    "id": "c3-025",
+    "chapter": 3,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Un aliment surgelé qui a décongelé peut être recongelé tel quel, sans risque.",
+    "vrai": false,
+    "explanation": "Faux. Pendant la décongélation, les micro-organismes se remettent à se multiplier. Recongeler ne les tue pas : il ne faut pas recongeler un aliment décongelé (sauf s'il a été cuit entre-temps)."
+  },
+  {
+    "id": "c3-026",
+    "chapter": 3,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Pour une même masse, les lipides apportent plus d'énergie que les glucides.",
+    "vrai": true,
+    "explanation": "Vrai. 1 g de lipides apporte environ 9 kcal (38 kJ), alors que 1 g de glucides apporte environ 4 kcal (17 kJ). Les lipides sont aussi utiles : ils servent notamment à construire les cellules."
+  },
+  {
+    "id": "c3-027",
+    "chapter": 3,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Le fer, présent dans la viande et les lentilles, est une vitamine.",
+    "vrai": false,
+    "explanation": "Faux. Le fer est un sel minéral, comme le calcium. Il est nécessaire à la fabrication des globules rouges ; une carence en fer peut provoquer une grande fatigue (anémie)."
+  },
+  {
+    "id": "c3-028",
+    "chapter": 3,
+    "level": 3,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Sur une étiquette, 100 kcal correspondent à environ 420 kJ.",
+    "vrai": true,
+    "explanation": "Vrai. 1 kcal vaut environ 4,2 kJ, donc 100 kcal ≈ 420 kJ. C'est pourquoi la valeur en kJ est toujours environ quatre fois plus grande que celle en kcal."
+  },
+  {
+    "id": "c3-029",
+    "chapter": 3,
+    "level": 2,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Remets dans l'ordre les éléments de ce schéma fonctionnel : le devenir d'une tartine de pain.",
+    "steps": [
+      "Aliment : pain (riche en amidon)",
+      "Digestion dans le tube digestif",
+      "Nutriment obtenu : glucose",
+      "Passage dans le sang au niveau de l'intestin grêle",
+      "Utilisation par les organes, par exemple les muscles"
+    ],
+    "explanation": "Les aliments sont transformés en nutriments par la digestion. Les nutriments passent dans le sang au niveau de l'intestin grêle, puis le sang les apporte à tous les organes."
+  },
+  {
+    "id": "c3-030",
+    "chapter": 3,
+    "level": 2,
+    "type": "ordre",
+    "skill": "connaissance",
+    "prompt": "Range dans l'ordre les étapes de la fabrication d'un yaourt.",
+    "steps": [
+      "Chauffer le lait puis le laisser tiédir (vers 40 °C)",
+      "Ajouter des ferments : des bactéries lactiques",
+      "Laisser plusieurs heures au chaud (vers 40 °C)",
+      "Placer les yaourts au réfrigérateur"
+    ],
+    "explanation": "Les bactéries lactiques ajoutées au lait tiède fermentent le lactose pendant plusieurs heures au chaud. Le froid du réfrigérateur ralentit ensuite leur activité pour conserver le yaourt."
+  },
+  {
+    "id": "c3-031",
+    "chapter": 3,
+    "level": 2,
+    "type": "ordre",
+    "skill": "document",
+    "prompt": "À l'aide du tableau, classe ces aliments du plus énergétique au moins énergétique (pour 100 g).",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Aliment",
+        "Énergie pour 100 g"
+      ],
+      "rows": [
+        [
+          "Pomme",
+          "220 kJ"
+        ],
+        [
+          "Huile",
+          "3 700 kJ"
+        ],
+        [
+          "Concombre",
+          "60 kJ"
+        ],
+        [
+          "Pain",
+          "1 100 kJ"
+        ],
+        [
+          "Chocolat noir",
+          "2 300 kJ"
+        ]
+      ]
+    },
+    "steps": [
+      "Huile",
+      "Chocolat noir",
+      "Pain",
+      "Pomme",
+      "Concombre"
+    ],
+    "explanation": "On compare les valeurs pour 100 g : 3 700 > 2 300 > 1 100 > 220 > 60 kJ. Les aliments riches en lipides sont les plus énergétiques ; les fruits et légumes, riches en eau, le sont peu."
+  },
+  {
+    "id": "c3-032",
+    "chapter": 3,
+    "level": 3,
+    "type": "ordre",
+    "skill": "raisonnement",
+    "prompt": "Remets dans l'ordre les étapes de la démarche scientifique pour savoir si le froid ralentit l'apparition de moisissures sur le pain.",
+    "steps": [
+      "Observer : du pain oublié dans un sac a moisi",
+      "Formuler une hypothèse : le froid ralentit le développement des moisissures",
+      "Expérimenter : une tranche au réfrigérateur, une tranche identique à température ambiante",
+      "Observer et comparer les deux tranches après une semaine",
+      "Conclure : valider ou rejeter l'hypothèse"
+    ],
+    "explanation": "La démarche scientifique part d'une observation, propose une hypothèse, la teste par une expérience où un seul facteur change (ici, la température), puis compare les résultats pour conclure."
+  },
+  {
+    "id": "c3-033",
+    "chapter": 3,
+    "level": 1,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Complète le raisonnement avec la bonne conclusion.",
+    "vois": "les marins des longs voyages d'autrefois, privés de fruits et légumes frais pendant des mois, souffraient de fatigue et de gencives qui saignent",
+    "sais": "le scorbut est dû à un manque de vitamine C, présente surtout dans les fruits et légumes frais",
+    "choices": [
+      "ces marins manquaient de protéines",
+      "les fruits et légumes provoquent le scorbut",
+      "tous les marins attrapent le scorbut, quoi qu'ils mangent",
+      "ces marins souffraient probablement du scorbut, causé par une carence en vitamine C"
+    ],
+    "answer": 3,
+    "why": [
+      "Rien dans l'observation ne parle des protéines.",
+      "C'est l'inverse : les fruits et légumes frais protègent du scorbut.",
+      "Les marins qui mangeaient des agrumes n'étaient pas malades.",
+      "Oui : les symptômes et l'absence de fruits et légumes frais correspondent au scorbut."
+    ],
+    "explanation": "On relie l'observation (privation de fruits et légumes, symptômes) à la connaissance (le scorbut vient d'un manque de vitamine C) pour conclure : ces marins souffraient d'une carence en vitamine C."
+  },
+  {
+    "id": "c3-034",
+    "chapter": 3,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "graphique",
+    "prompt": "Pendant la fabrication d'un yaourt, on mesure la quantité d'acide lactique dans le lait ensemencé et placé à 42 °C. Complète le raisonnement.",
+    "figure": {
+      "kind": "line",
+      "title": "Acide lactique pendant la fabrication d'un yaourt",
+      "x": {
+        "label": "Temps",
+        "unit": "h"
+      },
+      "y": {
+        "label": "Acide lactique",
+        "unit": "g/L"
+      },
+      "points": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3.5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6.5
+        ],
+        [
+          5,
+          7.5
+        ],
+        [
+          6,
+          8
+        ]
+      ]
+    },
+    "vois": "la quantité d'acide lactique passe de 1,5 g/L à 8 g/L en 6 heures",
+    "sais": "les bactéries lactiques du yaourt transforment le lactose (le sucre du lait) en acide lactique",
+    "choices": [
+      "les bactéries lactiques ont été actives et ont transformé du lactose en acide lactique pendant ces 6 heures",
+      "le lait contient de plus en plus de sucre",
+      "l'acide lactique a tué toutes les bactéries dès la première heure",
+      "toutes les bactéries sont dangereuses pour la santé"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : l'acide lactique produit montre l'activité des bactéries.",
+      "C'est l'inverse : le lactose est consommé par les bactéries.",
+      "La production d'acide continue pendant 6 heures : les bactéries sont restées actives.",
+      "Ces bactéries sont utiles : elles fabriquent le yaourt."
+    ],
+    "explanation": "L'augmentation de l'acide lactique montre que les bactéries fermentent le lactose pendant toute la fabrication. C'est cette acidité qui fait épaissir le lait et donne son goût au yaourt."
+  },
+  {
+    "id": "c3-035",
+    "chapter": 3,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "Observe le tableau puis complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Pour 100 mL",
+        "Lait demi-écrémé",
+        "Jus d'orange"
+      ],
+      "rows": [
+        [
+          "Calcium",
+          "120 mg",
+          "10 mg"
+        ],
+        [
+          "Vitamine C",
+          "1 mg",
+          "40 mg"
+        ]
+      ]
+    },
+    "vois": "le lait contient 120 mg de calcium pour 100 mL, alors que le jus d'orange n'en contient que 10 mg",
+    "sais": "le calcium est un sel minéral nécessaire à la construction et à la solidité des os",
+    "choices": [
+      "le jus d'orange est inutile pour la santé",
+      "le lait apporte beaucoup de vitamine C",
+      "le lait est une meilleure source de calcium pour les os que le jus d'orange",
+      "il faut boire uniquement du lait"
+    ],
+    "answer": 2,
+    "why": [
+      "Le jus d'orange apporte beaucoup de vitamine C : il a un autre intérêt.",
+      "Le tableau montre l'inverse : 1 mg seulement.",
+      "Oui : c'est exactement ce que relient l'observation et la connaissance.",
+      "Généralisation abusive : une alimentation équilibrée est variée."
+    ],
+    "explanation": "On n'utilise que les informations utiles du tableau (la ligne « Calcium »). Le lait apporte 12 fois plus de calcium : c'est une bonne source pour les os. Chaque aliment a ses atouts, d'où l'intérêt de varier."
+  },
+  {
+    "id": "c3-036",
+    "chapter": 3,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "Deux tranches identiques du même pain sont placées l'une à 4 °C, l'autre à 22 °C. Complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Tranche",
+        "Après 4 jours",
+        "Après 7 jours"
+      ],
+      "rows": [
+        [
+          "À 4 °C (réfrigérateur)",
+          "Pas de moisissure",
+          "Pas de moisissure"
+        ],
+        [
+          "À 22 °C (cuisine)",
+          "Quelques moisissures",
+          "Couverte de moisissures"
+        ]
+      ]
+    },
+    "vois": "la tranche placée à 22 °C se couvre de moisissures, alors que la tranche identique placée à 4 °C n'en a pas après 7 jours",
+    "sais": "dans cette expérience, seule la température change entre les deux tranches",
+    "choices": [
+      "les moisissures ont besoin de lumière pour se développer",
+      "le pain placé au réfrigérateur se conserve indéfiniment",
+      "le froid tue les moisissures",
+      "le froid ralentit le développement des moisissures sur le pain"
+    ],
+    "answer": 3,
+    "why": [
+      "La lumière n'a pas été testée : on ne peut rien conclure sur elle.",
+      "L'expérience a duré 7 jours seulement : on ne peut pas parler de « indéfiniment ».",
+      "L'expérience montre un ralentissement, pas une destruction.",
+      "Oui : la seule différence est la température, et à 4 °C il n'y a pas de moisissure visible."
+    ],
+    "explanation": "Comme une seule variable change (la température), la différence de résultat lui est due. On conclut seulement ce que l'expérience montre : le froid ralentit les moisissures, sans les tuer."
+  },
+  {
+    "id": "c3-037",
+    "chapter": 3,
+    "level": 1,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Chloé fait de la natation. Complète le raisonnement.",
+    "vois": "Chloé a plus faim les jours où elle a entraînement de natation",
+    "sais": "les muscles en activité consomment davantage de nutriments pour produire de l'énergie",
+    "choices": [
+      "la natation fait diminuer les besoins en eau",
+      "Chloé a besoin d'un apport énergétique plus important les jours d'entraînement",
+      "seuls les glucides comptent pour une nageuse",
+      "les besoins énergétiques sont les mêmes pour tout le monde"
+    ],
+    "answer": 1,
+    "why": [
+      "L'effort augmente plutôt les besoins en eau.",
+      "Oui : plus d'activité, plus de dépense d'énergie, donc plus de besoins.",
+      "Tous les groupes d'aliments restent utiles, aussi pour une sportive.",
+      "Les besoins varient selon l'âge, le sexe et l'activité."
+    ],
+    "explanation": "L'activité physique augmente les dépenses d'énergie des muscles. Les besoins énergétiques sont donc plus élevés les jours d'entraînement : la faim est un signal utile du corps."
+  },
+  {
+    "id": "c3-038",
+    "chapter": 3,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Complète le raisonnement sur le devenir des aliments.",
+    "vois": "après un repas riche en féculents, la quantité de glucose dans le sang qui quitte l'intestin grêle augmente",
+    "sais": "la digestion transforme l'amidon en glucose, un nutriment qui passe dans le sang au niveau de l'intestin grêle",
+    "choices": [
+      "le glucose issu de la digestion des féculents est passé de l'intestin grêle dans le sang",
+      "le glucose est fabriqué par le sang",
+      "l'estomac absorbe tous les nutriments",
+      "le repas ne contenait que du sucre"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : c'est l'absorption intestinale des nutriments.",
+      "Le sang transporte le glucose mais ne le fabrique pas.",
+      "L'observation porte sur l'intestin grêle, pas sur l'estomac.",
+      "Les féculents contiennent de l'amidon, qui donne du glucose après digestion."
+    ],
+    "explanation": "Les féculents contiennent de l'amidon. La digestion le transforme en glucose, qui traverse la paroi de l'intestin grêle et passe dans le sang : c'est l'absorption."
+  },
+  {
+    "id": "c3-039",
+    "chapter": 3,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "On prépare deux pâtes à pain identiques, mais l'une sans levure. On les laisse 2 heures à 30 °C. Complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Pâte",
+        "Volume au départ",
+        "Volume après 2 h"
+      ],
+      "rows": [
+        [
+          "Avec levure",
+          "500 mL",
+          "1 050 mL"
+        ],
+        [
+          "Sans levure (témoin)",
+          "500 mL",
+          "520 mL"
+        ]
+      ]
+    },
+    "vois": "la pâte avec levure a plus que doublé de volume en 2 heures, alors que la pâte sans levure n'a presque pas changé",
+    "sais": "les levures sont des micro-organismes qui, en fermentant les sucres, produisent du dioxyde de carbone, un gaz",
+    "choices": [
+      "la pâte sans levure contient des bactéries dangereuses",
+      "toutes les pâtes gonflent avec le temps",
+      "les levures produisent du dioxygène",
+      "le gaz produit par les levures fait gonfler la pâte"
+    ],
+    "answer": 3,
+    "why": [
+      "Rien dans l'expérience ne parle de bactéries.",
+      "Le témoin sans levure n'a presque pas gonflé.",
+      "Le gaz produit par la fermentation est du dioxyde de carbone.",
+      "Oui : la seule différence est la levure, et elle produit un gaz."
+    ],
+    "explanation": "La pâte témoin montre que, sans levure, la pâte ne gonfle presque pas. Les levures fermentent les sucres et libèrent du dioxyde de carbone : les bulles de gaz font lever la pâte."
+  },
+  {
+    "id": "c3-040",
+    "chapter": 3,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Complète le raisonnement à partir de cette information sur les boissons sucrées.",
+    "vois": "une canette de 33 cL de soda contient environ 35 g de sucres, soit à peu près 7 morceaux de sucre",
+    "sais": "l'OMS conseille de limiter les sucres ajoutés, idéalement à environ 25 g par jour, car en consommer trop, régulièrement, augmente le risque de caries et de diabète de type 2",
+    "choices": [
+      "une seule canette suffit à provoquer le diabète",
+      "il faut supprimer tous les glucides de son alimentation",
+      "boire ce type de boisson tous les jours, à la place de l'eau, apporterait plus de sucres ajoutés que conseillé",
+      "les sucres des boissons n'apportent aucune énergie"
+    ],
+    "answer": 2,
+    "why": [
+      "Le risque vient d'une consommation importante et répétée, pas d'une canette.",
+      "Les glucides, comme ceux des féculents, sont indispensables : on parle ici des sucres ajoutés.",
+      "Oui : 35 g dépassent déjà les 25 g conseillés, et c'est l'habitude quotidienne qui compte.",
+      "Les sucres apportent de l'énergie."
+    ],
+    "explanation": "Une canette dépasse à elle seule la quantité de sucres ajoutés conseillée par jour. C'est la répétition qui compte : de temps en temps, ce n'est pas un problème, mais l'eau reste la boisson de tous les jours."
+  }
+]

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expédition SVT : un jeu de logique pour réviser les SVT en 5e</title>
+<meta name="description" content="Un jeu de logique et d’aventure pour réviser les SVT de 5e : nutrition, alimentation, effort physique, séismes et volcans. Sans pub, sans compte, sans collecte de données.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15181b" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Expédition SVT">
+<meta property="og:description" content="Un jeu de logique et d’aventure pour réviser les SVT de 5e.">
+<meta property="og:url" content="https://extracredit.games/expedition/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b3302b'/%3E%3Cpath d='M12 50 L32 14 L52 50 Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles/expedition.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#screen">Aller au jeu</a>
+<header class="top">
+  <a class="brand" href="./" id="brand">Expédition <span>SVT</span></a>
+  <nav aria-label="Menu">
+    <button type="button" id="nav-map">Carte</button>
+    <button type="button" id="nav-notebook">Carnet</button>
+    <button type="button" id="nav-help">Aide</button>
+    <button type="button" id="nav-about">À propos</button>
+  </nav>
+</header>
+<main id="screen" tabindex="-1"><p class="loading">Chargement…</p></main>
+<footer class="foot">Sans pub · Sans compte · Aucune donnée collectée · <a href="https://extracredit.games/">Plus de jeux</a></footer>
+<dialog id="question" aria-labelledby="q-title"></dialog>
+<dialog id="info" aria-labelledby="info-title"></dialog>
+<div id="live" class="sr-only" aria-live="assertive"></div>
+<noscript><p>Ce jeu a besoin de JavaScript.</p></noscript>
+</body>
+</html>

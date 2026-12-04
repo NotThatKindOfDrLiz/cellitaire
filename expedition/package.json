@@ -1,0 +1,22 @@
+{
+  "name": "expedition-svt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Expédition SVT: a block-pushing puzzle adventure with French 5e SVT questions. Part of Extra Credit.",
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test 'tests/unit/*.test.js'",
+    "validate": "node scripts/validate-questions.js",
+    "levels": "node scripts/generate-levels.js --trials 5000",
+    "build": "node scripts/build.js",
+    "e2e": "playwright test",
+    "check": "npm test && npm run build && npm run e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.0"
+  },
+  "engines": { "node": ">=22" },
+  "overrides": { "playwright-core": "1.65.0", "playwright": "1.65.0" }
+}

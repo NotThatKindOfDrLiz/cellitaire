@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "c4-001",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Au repos, la fréquence cardiaque d'une adolescente est d'environ :",
+    "choices": [
+      "70 battements par minute",
+      "10 battements par minute",
+      "200 battements par minute",
+      "1 000 battements par minute"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : au repos, elle se situe en général entre 60 et 90 battements par minute.",
+      "Beaucoup trop faible : le sang ne circulerait pas assez.",
+      "Cette valeur n'est atteinte que pendant un effort très intense, et pas au repos.",
+      "Impossible : le cœur ne peut pas battre aussi vite."
+    ],
+    "explanation": "La fréquence cardiaque est le nombre de battements du cœur par minute. Au repos, elle est d'environ 70 battements par minute ; elle augmente pendant un effort."
+  },
+  {
+    "id": "c4-002",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pendant un effort, les muscles consomment davantage :",
+    "choices": [
+      "De dioxyde de carbone",
+      "De vitamines",
+      "De dioxygène et de glucose",
+      "D'azote"
+    ],
+    "answer": 2,
+    "why": [
+      "Le dioxyde de carbone est un déchet que les muscles rejettent, ils ne le consomment pas.",
+      "Les vitamines ne sont pas la source d'énergie des muscles.",
+      "Oui : les muscles les utilisent pour produire l'énergie nécessaire au mouvement.",
+      "L'azote de l'air n'est pas utilisé par les muscles."
+    ],
+    "explanation": "Pour fonctionner, les muscles utilisent du dioxygène et des nutriments, comme le glucose, pour produire de l'énergie. Pendant un effort, ils en consomment beaucoup plus qu'au repos."
+  },
+  {
+    "id": "c4-003",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel déchet les muscles rejettent-ils en plus grande quantité pendant un effort ?",
+    "choices": [
+      "Le dioxygène",
+      "Le dioxyde de carbone",
+      "Le glucose",
+      "Le calcium"
+    ],
+    "answer": 1,
+    "why": [
+      "Le dioxygène est consommé par les muscles, pas rejeté.",
+      "Oui : il est transporté par le sang jusqu'aux poumons puis rejeté dans l'air expiré.",
+      "Le glucose est un nutriment consommé par les muscles.",
+      "Le calcium n'est pas un déchet de l'activité musculaire."
+    ],
+    "explanation": "En produisant de l'énergie, les muscles rejettent du dioxyde de carbone (CO2). Plus l'effort est intense, plus ils en rejettent ; le sang l'emporte vers les poumons."
+  },
+  {
+    "id": "c4-004",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel organe met le sang en mouvement dans tout le corps ?",
+    "choices": [
+      "Les poumons",
+      "Le foie",
+      "Le cerveau",
+      "Le cœur"
+    ],
+    "answer": 3,
+    "why": [
+      "Les poumons permettent les échanges de gaz, mais ne pompent pas le sang.",
+      "Le foie ne fait pas circuler le sang.",
+      "Le cerveau commande, mais ce n'est pas une pompe.",
+      "Oui : c'est un muscle creux qui se contracte et propulse le sang."
+    ],
+    "explanation": "Le cœur est un muscle qui fonctionne comme une pompe. À chaque contraction (battement), il envoie du sang dans les artères vers tous les organes."
+  },
+  {
+    "id": "c4-005",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Comment s'appellent les vaisseaux qui transportent le sang du cœur vers les organes ?",
+    "choices": [
+      "Les artères",
+      "Les veines",
+      "Les nerfs",
+      "Les bronches"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : les artères partent du cœur.",
+      "Les veines ramènent le sang des organes vers le cœur.",
+      "Les nerfs transportent des messages, pas du sang.",
+      "Les bronches conduisent l'air dans les poumons."
+    ],
+    "explanation": "Les artères partent du cœur et apportent le sang aux organes. Les veines ramènent le sang vers le cœur. Entre les deux, les capillaires irriguent les organes."
+  },
+  {
+    "id": "c4-006",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Tu réalises un dessin d'observation d'une coupe de muscle vue au microscope. Que faut-il obligatoirement ajouter à ton dessin ?",
+    "choices": [
+      "Des couleurs vives pour qu'il soit joli",
+      "Une photo du microscope",
+      "Des ombres pour donner du relief",
+      "Un titre, des légendes et le grossissement utilisé"
+    ],
+    "answer": 3,
+    "why": [
+      "Un dessin d'observation se fait au crayon, sans décoration.",
+      "Le dessin représente l'objet observé, pas l'instrument.",
+      "On trace des traits nets, sans ombres ni hachures.",
+      "Oui : ce sont les éléments indispensables d'un dessin scientifique."
+    ],
+    "explanation": "Un dessin d'observation se fait au crayon à papier, avec des traits nets. Il comporte un titre, des légendes reliées par des traits tirés à la règle, et le grossissement utilisé."
+  },
+  {
+    "id": "c4-007",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Comment s'appellent les vaisseaux très fins où se font les échanges entre le sang et les cellules des muscles ?",
+    "choices": [
+      "Les artères",
+      "Les capillaires",
+      "Les veines",
+      "Les bronches"
+    ],
+    "answer": 1,
+    "why": [
+      "Les artères sont de gros vaisseaux qui partent du cœur.",
+      "Oui : leur paroi très fine laisse passer le dioxygène, le glucose et le dioxyde de carbone.",
+      "Les veines ramènent le sang vers le cœur.",
+      "Les bronches transportent l'air, pas le sang."
+    ],
+    "explanation": "Les capillaires sont des vaisseaux très fins qui forment un réseau dans chaque organe. C'est à travers leur paroi que le sang donne dioxygène et glucose aux cellules et récupère le dioxyde de carbone."
+  },
+  {
+    "id": "c4-008",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Le cœur est une double pompe. Où la partie droite du cœur envoie-t-elle le sang ?",
+    "choices": [
+      "Vers les poumons",
+      "Vers les muscles des jambes",
+      "Vers le cerveau",
+      "Vers l'intestin"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : c'est la circulation pulmonaire, où le sang se recharge en dioxygène.",
+      "C'est la partie gauche qui envoie le sang vers les muscles.",
+      "C'est la partie gauche qui envoie le sang vers le cerveau.",
+      "C'est la partie gauche qui envoie le sang vers l'intestin."
+    ],
+    "explanation": "Le cœur droit envoie le sang pauvre en dioxygène vers les poumons (circulation pulmonaire). Le cœur gauche envoie le sang riche en dioxygène vers tous les autres organes (circulation générale)."
+  },
+  {
+    "id": "c4-009",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel est le rôle du système nerveux pendant un effort physique ?",
+    "choices": [
+      "Il apporte le glucose aux muscles",
+      "Il transporte le dioxygène",
+      "Il commande la contraction des muscles grâce à des messages qui circulent dans les nerfs",
+      "Il digère les aliments"
+    ],
+    "answer": 2,
+    "why": [
+      "C'est le sang qui apporte le glucose aux muscles.",
+      "C'est le sang qui transporte le dioxygène.",
+      "Oui : le cerveau envoie des messages nerveux qui commandent les muscles.",
+      "C'est le rôle de l'appareil digestif."
+    ],
+    "explanation": "Le cerveau élabore des messages nerveux qui circulent par les nerfs jusqu'aux muscles et commandent leur contraction. Le système nerveux contrôle aussi l'accélération du cœur et de la respiration."
+  },
+  {
+    "id": "c4-010",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "Le graphique montre la fréquence cardiaque de Jade. Elle court entre la 2e et la 10e minute. Quelle est sa fréquence cardiaque à 8 minutes ?",
+    "figure": {
+      "kind": "line",
+      "title": "Fréquence cardiaque de Jade avant, pendant et après une course",
+      "x": {
+        "label": "Temps",
+        "unit": "min"
+      },
+      "y": {
+        "label": "Fréquence cardiaque",
+        "unit": "battements/min"
+      },
+      "points": [
+        [
+          0,
+          70
+        ],
+        [
+          2,
+          70
+        ],
+        [
+          4,
+          130
+        ],
+        [
+          6,
+          150
+        ],
+        [
+          8,
+          155
+        ],
+        [
+          10,
+          155
+        ],
+        [
+          12,
+          120
+        ],
+        [
+          14,
+          90
+        ],
+        [
+          16,
+          75
+        ]
+      ]
+    },
+    "choices": [
+      "70 battements par minute",
+      "155 battements par minute",
+      "120 battements par minute",
+      "75 battements par minute"
+    ],
+    "answer": 1,
+    "why": [
+      "C'est la valeur au repos, avant la course.",
+      "Oui : à 8 min, la courbe est à 155.",
+      "C'est la valeur à 12 min, pendant la récupération.",
+      "C'est la valeur à 16 min, presque revenue au repos."
+    ],
+    "explanation": "Pour lire une valeur, on part de 8 min sur l'axe horizontal, on monte jusqu'à la courbe, puis on lit sur l'axe vertical : 155 battements par minute, plus du double de la valeur au repos."
+  },
+  {
+    "id": "c4-011",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "Sur ce même graphique, la course s'arrête à 10 minutes. Combien de temps faut-il ensuite pour que la fréquence cardiaque de Jade revienne presque à sa valeur de repos ?",
+    "figure": {
+      "kind": "line",
+      "title": "Fréquence cardiaque de Jade avant, pendant et après une course",
+      "x": {
+        "label": "Temps",
+        "unit": "min"
+      },
+      "y": {
+        "label": "Fréquence cardiaque",
+        "unit": "battements/min"
+      },
+      "points": [
+        [
+          0,
+          70
+        ],
+        [
+          2,
+          70
+        ],
+        [
+          4,
+          130
+        ],
+        [
+          6,
+          150
+        ],
+        [
+          8,
+          155
+        ],
+        [
+          10,
+          155
+        ],
+        [
+          12,
+          120
+        ],
+        [
+          14,
+          90
+        ],
+        [
+          16,
+          75
+        ]
+      ]
+    },
+    "choices": [
+      "Environ 2 minutes",
+      "Environ 6 minutes",
+      "Environ 16 minutes",
+      "Environ 30 minutes"
+    ],
+    "answer": 1,
+    "why": [
+      "À 12 min, elle est encore à 120 : ce n'est pas fini.",
+      "Oui : de 10 min à 16 min, elle revient de 155 à 75, proche des 70 du repos.",
+      "16 min, c'est le moment sur l'axe, pas la durée de la récupération.",
+      "Le graphique montre un retour au calme bien plus rapide."
+    ],
+    "explanation": "La récupération commence à la fin de l'effort (10 min). La fréquence revient vers 75 à 16 min : il a fallu environ 16 − 10 = 6 minutes."
+  },
+  {
+    "id": "c4-012",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "Le tableau indique la quantité de sang reçue par minute (débit sanguin) par quelques organes. Quel organe voit son débit augmenter le plus pendant un effort intense ?",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Organe",
+        "Au repos (L/min)",
+        "Effort intense (L/min)"
+      ],
+      "rows": [
+        [
+          "Muscles",
+          "1,2",
+          "20"
+        ],
+        [
+          "Cerveau",
+          "0,75",
+          "0,75"
+        ],
+        [
+          "Tube digestif",
+          "1,4",
+          "0,4"
+        ],
+        [
+          "Reins",
+          "1,1",
+          "0,5"
+        ]
+      ]
+    },
+    "choices": [
+      "Le cerveau",
+      "Le tube digestif",
+      "Les reins",
+      "Les muscles"
+    ],
+    "answer": 3,
+    "why": [
+      "Son débit reste le même (0,75 L/min).",
+      "Son débit diminue pendant l'effort (de 1,4 à 0,4 L/min).",
+      "Son débit diminue aussi (de 1,1 à 0,5 L/min).",
+      "Oui : leur débit passe de 1,2 à 20 L/min."
+    ],
+    "explanation": "Pendant l'effort, le débit sanguin vers les muscles est multiplié par plus de 15. Le sang leur apporte ainsi davantage de dioxygène et de glucose, tandis que certains organes en reçoivent moins."
+  },
+  {
+    "id": "c4-013",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Comment peut-on mesurer facilement sa fréquence cardiaque ?",
+    "choices": [
+      "En comptant ses respirations pendant une minute",
+      "En prenant sa température",
+      "En comptant les battements du pouls, au poignet ou au cou, pendant une minute",
+      "En mesurant sa taille"
+    ],
+    "answer": 2,
+    "why": [
+      "Cela mesure la fréquence respiratoire, pas la fréquence cardiaque.",
+      "La température ne donne pas le nombre de battements du cœur.",
+      "Oui : chaque battement du pouls correspond à un battement du cœur.",
+      "La taille n'a aucun rapport."
+    ],
+    "explanation": "Le pouls correspond au passage du sang propulsé par chaque battement du cœur. On le compte pendant une minute (ou 15 secondes × 4) pour obtenir la fréquence en battements par minute."
+  },
+  {
+    "id": "c4-014",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quand l'effort devient de plus en plus intense, la consommation de dioxygène augmente :",
+    "choices": [
+      "Jusqu'à une valeur maximale propre à chaque personne, appelée VO2max",
+      "Sans aucune limite",
+      "Puis tombe à zéro",
+      "Jusqu'à une valeur identique pour tout le monde"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : au-delà de cette valeur, l'organisme ne peut plus apporter davantage de dioxygène aux muscles.",
+      "L'organisme a des limites : le cœur et les poumons ne peuvent pas aller toujours plus vite.",
+      "Les muscles en activité consomment toujours du dioxygène.",
+      "La VO2max varie d'une personne à l'autre, selon l'âge et l'entraînement par exemple."
+    ],
+    "explanation": "La consommation de dioxygène augmente avec l'intensité de l'effort, puis atteint un plafond : la VO2max. Elle est différente pour chacun et peut s'améliorer avec l'entraînement."
+  },
+  {
+    "id": "c4-015",
+    "chapter": 4,
+    "level": 3,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "Un élève pédale sur un vélo d'appartement en augmentant la puissance de l'effort. Quelle est sa consommation maximale de dioxygène (VO2max) ?",
+    "figure": {
+      "kind": "line",
+      "title": "Consommation de dioxygène selon la puissance de l'effort",
+      "x": {
+        "label": "Puissance de l'effort",
+        "unit": "W"
+      },
+      "y": {
+        "label": "Consommation de dioxygène",
+        "unit": "L/min"
+      },
+      "points": [
+        [
+          0,
+          0.3
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          100,
+          1.6
+        ],
+        [
+          150,
+          2.2
+        ],
+        [
+          200,
+          2.7
+        ],
+        [
+          250,
+          2.9
+        ],
+        [
+          300,
+          2.9
+        ]
+      ]
+    },
+    "choices": [
+      "0,3 L/min",
+      "2,2 L/min",
+      "2,9 L/min",
+      "300 L/min"
+    ],
+    "answer": 2,
+    "why": [
+      "C'est la consommation au repos (puissance 0).",
+      "C'est la valeur à 150 W : elle augmente encore ensuite.",
+      "Oui : la courbe atteint un plateau à 2,9 L/min et ne monte plus.",
+      "300 est la puissance en watts, pas une consommation de dioxygène."
+    ],
+    "explanation": "La consommation de dioxygène augmente avec la puissance, puis forme un plateau : même si l'effort augmente, elle ne dépasse plus 2,9 L/min. Ce plateau correspond à la VO2max."
+  },
+  {
+    "id": "c4-016",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Au repos, une personne qui s'entraîne régulièrement en endurance a souvent une fréquence cardiaque :",
+    "choices": [
+      "Beaucoup plus élevée que les autres",
+      "Nulle",
+      "Identique à celle mesurée pendant un effort",
+      "Plus basse que celle d'une personne non entraînée"
+    ],
+    "answer": 3,
+    "why": [
+      "C'est l'inverse : l'entraînement la fait plutôt baisser.",
+      "Le cœur bat toujours, même au repos.",
+      "Au repos, la fréquence est toujours plus basse que pendant un effort.",
+      "Oui : son cœur, plus efficace, envoie plus de sang à chaque battement."
+    ],
+    "explanation": "L'entraînement rend le cœur plus efficace : il envoie plus de sang à chaque battement. Il a donc besoin de battre moins souvent au repos pour apporter la même quantité de sang."
+  },
+  {
+    "id": "c4-017",
+    "chapter": 4,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pourquoi faut-il s'échauffer avant un effort ?",
+    "choices": [
+      "Pour se fatiguer avant l'épreuve",
+      "Pour préparer progressivement le cœur, les poumons et les muscles, et limiter les blessures",
+      "Pour faire baisser la fréquence cardiaque",
+      "Pour ne pas avoir besoin de boire"
+    ],
+    "answer": 1,
+    "why": [
+      "L'échauffement doit être progressif et léger, pas épuisant.",
+      "Oui : l'organisme s'adapte progressivement à l'effort.",
+      "L'échauffement fait au contraire augmenter progressivement la fréquence cardiaque.",
+      "Il faut boire quand même : l'échauffement ne remplace pas l'hydratation."
+    ],
+    "explanation": "L'échauffement augmente progressivement la fréquence cardiaque, la respiration et la température des muscles. L'organisme est ainsi prêt pour l'effort, et le risque de blessure diminue."
+  },
+  {
+    "id": "c4-018",
+    "chapter": 4,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pourquoi le dopage est-il dangereux ?",
+    "choices": [
+      "Les produits dopants peuvent abîmer gravement des organes comme le cœur ; ils sont aussi interdits et faussent la compétition",
+      "Il rend aussitôt les muscles plus faibles",
+      "Il est sans risque s'il est pris par un adulte",
+      "Il remplace l'entraînement sans aucun effet sur la santé"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : le dopage met la santé en danger et c'est de la triche.",
+      "Les produits dopants cherchent à augmenter les performances : leur danger est ailleurs.",
+      "Le dopage est dangereux à tout âge.",
+      "Les produits dopants ont de nombreux effets graves sur la santé."
+    ],
+    "explanation": "Le dopage consiste à prendre des produits interdits pour améliorer ses performances. Ces produits peuvent provoquer de graves problèmes de santé (cœur, foie…), et c'est une forme de triche."
+  },
+  {
+    "id": "c4-019",
+    "chapter": 4,
+    "level": 3,
+    "type": "qcm",
+    "skill": "schema",
+    "prompt": "On construit un schéma fonctionnel de l'organisme pendant un effort. Quelle suite de flèches est correcte ?",
+    "choices": [
+      "Muscles → sang → poumons : transport du dioxygène",
+      "Intestin → sang → muscles : transport du dioxyde de carbone",
+      "Poumons → nerfs → muscles : transport du glucose",
+      "Poumons → sang → muscles : transport du dioxygène"
+    ],
+    "answer": 3,
+    "why": [
+      "Le sens est inversé : c'est le dioxyde de carbone qui va des muscles vers les poumons.",
+      "L'intestin fournit des nutriments comme le glucose, pas du dioxyde de carbone.",
+      "Les nerfs transportent des messages, pas du glucose.",
+      "Oui : le dioxygène entre dans le sang au niveau des poumons et le sang l'apporte aux muscles."
+    ],
+    "explanation": "Dans un schéma fonctionnel, chaque flèche montre le trajet d'une substance. Le dioxygène va des poumons aux muscles par le sang ; le glucose va de l'intestin aux muscles ; le dioxyde de carbone va des muscles aux poumons."
+  },
+  {
+    "id": "c4-020",
+    "chapter": 4,
+    "level": 3,
+    "type": "qcm",
+    "skill": "raisonnement",
+    "prompt": "Inès veut tester l'hypothèse : « La fréquence cardiaque augmente avec l'intensité de l'effort. » Quel protocole est correct ?",
+    "choices": [
+      "Mesurer la fréquence cardiaque d'Inès après une course et celle de son frère au repos",
+      "Mesurer la fréquence cardiaque d'Inès seulement après une course",
+      "Mesurer la fréquence cardiaque d'Inès au repos, puis après 3 minutes de marche, puis après 3 minutes de course",
+      "Demander aux élèves de la classe s'ils se sentent essoufflés"
+    ],
+    "answer": 2,
+    "why": [
+      "Deux variables changent (la personne et l'effort) : on ne peut pas conclure.",
+      "Sans mesure au repos ni effort plus léger, il n'y a rien à comparer.",
+      "Oui : même personne, même durée, seule l'intensité de l'effort change.",
+      "C'est une impression, pas une mesure de la fréquence cardiaque."
+    ],
+    "explanation": "Un bon protocole ne fait varier qu'un seul facteur : ici, l'intensité de l'effort. La mesure au repos sert de témoin, et on garde la même personne et la même durée."
+  },
+  {
+    "id": "c4-021",
+    "chapter": 4,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Pendant un effort, la fréquence respiratoire diminue pour économiser le dioxygène.",
+    "vrai": false,
+    "explanation": "Faux. Pendant un effort, on respire plus vite et plus profondément. Cela permet de faire entrer plus de dioxygène dans les poumons et de rejeter plus de dioxyde de carbone."
+  },
+  {
+    "id": "c4-022",
+    "chapter": 4,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Les veines transportent le sang du cœur vers les organes.",
+    "vrai": false,
+    "explanation": "Faux. Ce sont les artères qui transportent le sang du cœur vers les organes. Les veines ramènent le sang des organes vers le cœur."
+  },
+  {
+    "id": "c4-023",
+    "chapter": 4,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Pendant un effort, la transpiration fait perdre de l'eau ; il faut donc boire régulièrement.",
+    "vrai": true,
+    "explanation": "Vrai. La transpiration aide à évacuer la chaleur produite par les muscles, mais elle fait perdre de l'eau. Boire avant, pendant et après l'effort permet de compenser ces pertes."
+  },
+  {
+    "id": "c4-024",
+    "chapter": 4,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Les échanges de gaz entre l'air et le sang se font dans les alvéoles pulmonaires.",
+    "vrai": true,
+    "explanation": "Vrai. Les alvéoles sont de minuscules sacs à paroi très fine, entourés de capillaires. Le dioxygène passe de l'air au sang, et le dioxyde de carbone passe du sang à l'air."
+  },
+  {
+    "id": "c4-025",
+    "chapter": 4,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Dans un cœur en bonne santé, le sang riche en dioxygène et le sang pauvre en dioxygène se mélangent.",
+    "vrai": false,
+    "explanation": "Faux. Le cœur gauche et le cœur droit sont séparés par une cloison. Le sang riche en dioxygène (à gauche) ne se mélange pas avec le sang pauvre en dioxygène (à droite)."
+  },
+  {
+    "id": "c4-026",
+    "chapter": 4,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : La consommation de dioxygène peut augmenter sans limite si l'effort devient de plus en plus intense.",
+    "vrai": false,
+    "explanation": "Faux. La consommation de dioxygène atteint une valeur maximale, la VO2max. Au-delà, le cœur et les poumons ne peuvent plus apporter davantage de dioxygène aux muscles."
+  },
+  {
+    "id": "c4-027",
+    "chapter": 4,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Le sommeil participe à la récupération de l'organisme après des efforts.",
+    "vrai": true,
+    "explanation": "Vrai. Pendant le sommeil, l'organisme récupère et les muscles se réparent. Un sommeil suffisant fait partie d'une bonne hygiène de vie, surtout quand on fait du sport."
+  },
+  {
+    "id": "c4-028",
+    "chapter": 4,
+    "level": 3,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : Les oreillettes reçoivent le sang qui revient au cœur, et les ventricules l'envoient dans les artères.",
+    "vrai": true,
+    "explanation": "Vrai. Chaque moitié du cœur a une oreillette (en haut), qui reçoit le sang des veines, et un ventricule (en bas), qui se contracte pour l'envoyer dans les artères."
+  },
+  {
+    "id": "c4-029",
+    "chapter": 4,
+    "level": 2,
+    "type": "ordre",
+    "skill": "connaissance",
+    "prompt": "Remets dans l'ordre le trajet du dioxygène, de l'air jusqu'au muscle.",
+    "steps": [
+      "Nez ou bouche",
+      "Trachée",
+      "Bronches",
+      "Alvéoles pulmonaires",
+      "Sang, puis muscle"
+    ],
+    "explanation": "L'air entre par le nez ou la bouche, descend par la trachée et les bronches jusqu'aux alvéoles. Là, le dioxygène passe dans le sang, qui l'apporte aux muscles."
+  },
+  {
+    "id": "c4-030",
+    "chapter": 4,
+    "level": 3,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Remets dans l'ordre le trajet du sang dans la circulation générale, en partant du ventricule gauche.",
+    "steps": [
+      "Ventricule gauche",
+      "Artère aorte",
+      "Capillaires des muscles",
+      "Veine cave",
+      "Oreillette droite"
+    ],
+    "explanation": "Le ventricule gauche envoie le sang riche en dioxygène dans l'aorte, puis dans les artères jusqu'aux capillaires des organes. Le sang, appauvri en dioxygène, revient par les veines (veine cave) dans l'oreillette droite."
+  },
+  {
+    "id": "c4-031",
+    "chapter": 4,
+    "level": 1,
+    "type": "ordre",
+    "skill": "connaissance",
+    "prompt": "Remets dans l'ordre les étapes d'une séance de sport bien organisée.",
+    "steps": [
+      "S'échauffer progressivement",
+      "Réaliser l'effort principal",
+      "Ralentir progressivement : retour au calme",
+      "Récupérer : boire et se reposer"
+    ],
+    "explanation": "L'échauffement prépare l'organisme à l'effort. Après l'effort, un retour au calme progressif puis une récupération (boire, se reposer, bien dormir) aident le corps à revenir à son état de repos."
+  },
+  {
+    "id": "c4-032",
+    "chapter": 4,
+    "level": 2,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Remets dans l'ordre les étapes qui permettent de se mettre à courir.",
+    "steps": [
+      "Le cerveau élabore un message nerveux de commande",
+      "Le message circule dans la moelle épinière puis dans les nerfs",
+      "Le message arrive aux muscles",
+      "Les muscles se contractent et le corps se met en mouvement"
+    ],
+    "explanation": "Le mouvement volontaire est commandé par le cerveau. Le message nerveux passe par la moelle épinière et les nerfs jusqu'aux muscles, qui se contractent."
+  },
+  {
+    "id": "c4-033",
+    "chapter": 4,
+    "level": 1,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Complète le raisonnement.",
+    "vois": "ma fréquence cardiaque passe de 70 à 140 battements par minute quand je cours",
+    "sais": "à chaque battement, le cœur envoie du sang vers les organes",
+    "choices": [
+      "mon cœur est malade",
+      "pendant la course, mon cœur envoie chaque minute plus de sang vers les organes, notamment les muscles",
+      "le sang circule moins vite pendant la course",
+      "ma fréquence cardiaque va rester à 140 toute la journée"
+    ],
+    "answer": 1,
+    "why": [
+      "L'augmentation de la fréquence cardiaque pendant l'effort est normale.",
+      "Oui : plus de battements par minute, donc plus de sang envoyé chaque minute.",
+      "C'est l'inverse : le cœur bat plus vite.",
+      "Après l'effort, la fréquence redescend vers sa valeur de repos."
+    ],
+    "explanation": "Le cœur bat deux fois plus vite pendant la course : il envoie donc plus de sang chaque minute. Les muscles reçoivent ainsi plus de dioxygène et de glucose."
+  },
+  {
+    "id": "c4-034",
+    "chapter": 4,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "Observe le tableau des débits sanguins puis complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Organe",
+        "Au repos (L/min)",
+        "Effort intense (L/min)"
+      ],
+      "rows": [
+        [
+          "Muscles",
+          "1,2",
+          "20"
+        ],
+        [
+          "Cerveau",
+          "0,75",
+          "0,75"
+        ],
+        [
+          "Tube digestif",
+          "1,4",
+          "0,4"
+        ],
+        [
+          "Reins",
+          "1,1",
+          "0,5"
+        ]
+      ]
+    },
+    "vois": "le débit sanguin des muscles passe de 1,2 L/min au repos à 20 L/min pendant un effort intense",
+    "sais": "le sang apporte aux muscles le dioxygène et le glucose dont ils ont besoin",
+    "choices": [
+      "tous les organes reçoivent plus de sang pendant l'effort",
+      "les muscles fabriquent leur propre dioxygène",
+      "le cerveau ne reçoit plus de sang pendant l'effort",
+      "pendant l'effort, les muscles reçoivent beaucoup plus de dioxygène et de glucose"
+    ],
+    "answer": 3,
+    "why": [
+      "Le tableau montre que le tube digestif et les reins en reçoivent moins.",
+      "Le dioxygène vient de l'air, par les poumons et le sang.",
+      "Le tableau montre que le cerveau reçoit toujours 0,75 L/min.",
+      "Oui : plus de sang, donc plus de dioxygène et de glucose apportés."
+    ],
+    "explanation": "Le sang qui arrive aux muscles est bien plus abondant pendant l'effort. Comme il transporte le dioxygène et le glucose, les muscles en reçoivent beaucoup plus, ce qui couvre leurs besoins accrus."
+  },
+  {
+    "id": "c4-035",
+    "chapter": 4,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "graphique",
+    "prompt": "Le graphique montre la fréquence respiratoire de Tom, qui court entre la 2e et la 10e minute. Complète le raisonnement.",
+    "figure": {
+      "kind": "line",
+      "title": "Fréquence respiratoire de Tom avant, pendant et après une course",
+      "x": {
+        "label": "Temps",
+        "unit": "min"
+      },
+      "y": {
+        "label": "Fréquence respiratoire",
+        "unit": "mouvements/min"
+      },
+      "points": [
+        [
+          0,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          4,
+          30
+        ],
+        [
+          6,
+          38
+        ],
+        [
+          8,
+          40
+        ],
+        [
+          10,
+          40
+        ],
+        [
+          12,
+          25
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          16,
+          15
+        ]
+      ]
+    },
+    "vois": "la fréquence respiratoire passe de 15 à 40 mouvements par minute pendant la course",
+    "sais": "à chaque inspiration, de l'air riche en dioxygène entre dans les poumons",
+    "choices": [
+      "pendant la course, plus de dioxygène entre dans les poumons chaque minute",
+      "pendant la course, les poumons rejettent moins de dioxyde de carbone",
+      "la respiration de Tom s'arrête après la course",
+      "la fréquence respiratoire n'a aucun lien avec l'effort"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : plus d'inspirations par minute, donc plus d'air riche en dioxygène.",
+      "C'est l'inverse : on rejette plus de dioxyde de carbone pendant l'effort.",
+      "Le graphique montre qu'elle revient à 15 mouvements par minute, pas à zéro.",
+      "Le graphique montre qu'elle augmente exactement pendant la course."
+    ],
+    "explanation": "Pendant la course, Tom respire environ 2,5 fois plus vite. Il fait donc entrer plus d'air, et donc plus de dioxygène, dans ses poumons chaque minute, ce qui répond aux besoins de ses muscles."
+  },
+  {
+    "id": "c4-036",
+    "chapter": 4,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "graphique",
+    "prompt": "On a mesuré la VO2max d'une élève avant et après 3 mois d'entraînement régulier. Complète le raisonnement.",
+    "figure": {
+      "kind": "bar",
+      "title": "VO2max d'une élève avant et après entraînement",
+      "x": {
+        "label": "Moment de la mesure"
+      },
+      "y": {
+        "label": "VO2max",
+        "unit": "L/min"
+      },
+      "points": [
+        [
+          "Avant entraînement",
+          2.4
+        ],
+        [
+          "Après 3 mois d'entraînement",
+          2.8
+        ]
+      ]
+    },
+    "vois": "la VO2max de l'élève passe de 2,4 à 2,8 L/min après 3 mois d'entraînement",
+    "sais": "les muscles utilisent le dioxygène pour produire l'énergie nécessaire à l'effort",
+    "choices": [
+      "l'entraînement permet de consommer une quantité illimitée de dioxygène",
+      "l'entraînement diminue la consommation de dioxygène",
+      "après l'entraînement, ses muscles peuvent utiliser plus de dioxygène, donc elle peut fournir un effort plus intense",
+      "toutes les personnes ont la même VO2max"
+    ],
+    "answer": 2,
+    "why": [
+      "La VO2max augmente, mais reste une limite : 2,8 L/min.",
+      "Le graphique montre une augmentation.",
+      "Oui : une VO2max plus élevée permet de produire plus d'énergie pendant l'effort.",
+      "Le graphique ne compare pas plusieurs personnes ; et la VO2max varie d'une personne à l'autre."
+    ],
+    "explanation": "L'entraînement améliore le cœur, la respiration et les muscles : l'élève peut utiliser plus de dioxygène au maximum. Ses muscles produisent donc plus d'énergie et elle peut faire un effort plus intense."
+  },
+  {
+    "id": "c4-037",
+    "chapter": 4,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Léo souffle pendant 30 secondes dans de l'eau de chaux, au repos puis juste après une course. Complète le raisonnement.",
+    "vois": "l'eau de chaux se trouble davantage quand Léo souffle dedans juste après la course qu'au repos",
+    "sais": "l'eau de chaux se trouble en présence de dioxyde de carbone",
+    "choices": [
+      "au repos, Léo ne rejette pas de dioxyde de carbone",
+      "après la course, Léo rejette plus de dioxyde de carbone en 30 secondes qu'au repos",
+      "après la course, Léo rejette du dioxygène à la place du dioxyde de carbone",
+      "c'est l'eau de chaux qui fabrique le dioxyde de carbone"
+    ],
+    "answer": 1,
+    "why": [
+      "L'eau de chaux se trouble aussi au repos, mais moins : on rejette toujours du dioxyde de carbone.",
+      "Oui : un trouble plus important signifie plus de dioxyde de carbone.",
+      "Le test de l'eau de chaux détecte le dioxyde de carbone, pas le dioxygène.",
+      "L'eau de chaux sert seulement à détecter ce gaz."
+    ],
+    "explanation": "Le trouble de l'eau de chaux révèle le dioxyde de carbone. Il est plus fort après la course : les muscles en ont produit davantage, et le sang l'a transporté jusqu'aux poumons."
+  },
+  {
+    "id": "c4-038",
+    "chapter": 4,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "Lis le document sur l'EPO puis complète le raisonnement.",
+    "figure": {
+      "kind": "doc",
+      "text": "L'EPO est une substance fabriquée naturellement par les reins. Elle stimule la production de globules rouges. Certains sportifs tricheurs s'en injectent pour augmenter leur nombre de globules rouges : c'est du dopage, interdit dans toutes les compétitions. Avec trop de globules rouges, le sang devient épais et circule mal. Le cœur se fatigue et des caillots peuvent boucher des vaisseaux, ce qui peut provoquer un accident grave."
+    },
+    "vois": "l'EPO augmente le nombre de globules rouges dans le sang",
+    "sais": "les globules rouges transportent le dioxygène des poumons vers les muscles",
+    "choices": [
+      "l'EPO fournit directement du glucose aux muscles",
+      "l'EPO est sans danger puisqu'elle améliore les performances",
+      "l'EPO diminue la fréquence cardiaque pendant l'effort",
+      "l'EPO augmente la quantité de dioxygène transportée vers les muscles, c'est pourquoi des tricheurs l'utilisent"
+    ],
+    "answer": 3,
+    "why": [
+      "Les globules rouges transportent le dioxygène, pas le glucose.",
+      "Le document montre qu'elle rend le sang épais et peut provoquer un accident grave.",
+      "Rien dans le document ne parle de la fréquence cardiaque.",
+      "Oui : plus de globules rouges, donc plus de dioxygène transporté."
+    ],
+    "explanation": "Avec plus de globules rouges, le sang transporte plus de dioxygène vers les muscles, ce qui améliore les performances. Mais ce dopage rend le sang trop épais et peut causer de graves accidents."
+  },
+  {
+    "id": "c4-039",
+    "chapter": 4,
+    "level": 1,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Pendant un cross, Mia est essoufflée. Complète le raisonnement.",
+    "vois": "pendant le cross, Mia respire plus vite et plus profondément",
+    "sais": "les muscles consomment plus de dioxygène pendant un effort",
+    "choices": [
+      "sa respiration s'accélère pour apporter plus de dioxygène à ses muscles",
+      "Mia respire plus vite car ses poumons sont trop petits",
+      "Mia respire plus vite pour rejeter du dioxygène",
+      "les muscles n'ont plus besoin de dioxygène après l'effort"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : la respiration s'adapte aux besoins des muscles.",
+      "Être essoufflée pendant un effort est normal ; rien n'indique un problème de poumons.",
+      "On rejette du dioxyde de carbone, pas du dioxygène.",
+      "Faux : les muscles consomment du dioxygène en permanence, même au repos (mais en moindre quantité)."
+    ],
+    "explanation": "L'accélération de la respiration pendant l'effort fait entrer plus de dioxygène dans le sang. Elle répond aux besoins accrus des muscles et permet aussi de rejeter plus de dioxyde de carbone."
+  },
+  {
+    "id": "c4-040",
+    "chapter": 4,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "Sam fait le même effort avant et après 3 mois d'entraînement. On mesure le temps nécessaire pour que sa fréquence cardiaque revienne à sa valeur de repos. Complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": [
+        "Moment",
+        "Temps de retour au repos"
+      ],
+      "rows": [
+        [
+          "Avant entraînement",
+          "8 minutes"
+        ],
+        [
+          "Après 3 mois d'entraînement",
+          "4 minutes"
+        ]
+      ]
+    },
+    "vois": "après 3 mois d'entraînement, la fréquence cardiaque de Sam revient au repos en 4 minutes au lieu de 8",
+    "sais": "l'entraînement régulier rend le cœur plus efficace",
+    "choices": [
+      "Sam ne s'est pas fatigué du tout pendant le second effort",
+      "la récupération dépend seulement de l'âge",
+      "l'entraînement régulier a permis à Sam de récupérer plus vite après l'effort",
+      "Sam n'a plus besoin de s'échauffer"
+    ],
+    "answer": 2,
+    "why": [
+      "Le tableau mesure la récupération, pas la fatigue pendant l'effort.",
+      "Sam a le même âge à 3 mois près : c'est l'entraînement qui a changé.",
+      "Oui : même personne, même effort, seul l'entraînement a changé.",
+      "L'échauffement reste utile, entraîné ou non."
+    ],
+    "explanation": "Comme c'est la même personne et le même effort, la différence vient de l'entraînement. Un cœur entraîné est plus efficace : la récupération est plus rapide."
+  }
+]

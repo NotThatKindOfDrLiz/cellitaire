@@ -1,0 +1,709 @@
+[
+  {
+    "id": "c6-001", "chapter": 6, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Qu'est-ce que le magma ?",
+    "choices": [
+      "De la lave refroidie et durcie",
+      "De la roche fondue qui contient des gaz",
+      "La matière du noyau de la Terre qui remonte",
+      "De l'eau très chaude venue du sous-sol"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : la lave refroidie devient une roche volcanique, comme le basalte.",
+      "",
+      "Idée fausse fréquente : le magma se forme dans le manteau, à quelques dizaines de kilomètres de profondeur, pas dans le noyau.",
+      "Non : le magma est de la roche fondue, pas de l'eau."
+    ],
+    "explanation": "Le magma est un mélange de roche fondue et de gaz, formé en profondeur. Quand il sort à la surface et perd une partie de ses gaz, on l'appelle lave."
+  },
+  {
+    "id": "c6-002", "chapter": 6, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Où le magma s'accumule-t-il sous un volcan avant une éruption ?",
+    "choices": [
+      "Dans le cratère",
+      "Dans le noyau de la Terre",
+      "Dans la chambre magmatique",
+      "Dans le panache de cendres"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : le cratère est l'ouverture au sommet, par où sortent les produits de l'éruption.",
+      "Non : le noyau est beaucoup trop profond, à près de 3 000 km.",
+      "",
+      "Non : le panache se forme au-dessus du volcan pendant l'éruption."
+    ],
+    "explanation": "Le magma s'accumule dans une chambre magmatique, à quelques kilomètres sous le volcan. Lors d'une éruption, il monte par la cheminée jusqu'au cratère."
+  },
+  {
+    "id": "c6-003", "chapter": 6, "level": 1, "type": "qcm", "skill": "schema",
+    "prompt": "Sur un schéma de volcan, quelle structure relie la chambre magmatique au cratère ?",
+    "choices": [
+      "La cheminée",
+      "La coulée de lave",
+      "Le cône",
+      "Le foyer"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : la coulée s'écoule à l'extérieur, sur les pentes du volcan.",
+      "Non : le cône est le relief formé par l'empilement des laves et des cendres.",
+      "Non : le foyer est un mot qui concerne les séismes."
+    ],
+    "explanation": "La cheminée est le conduit par lequel le magma monte de la chambre magmatique jusqu'au cratère. Le cône, lui, est construit par l'accumulation des produits des éruptions successives."
+  },
+  {
+    "id": "c6-004", "chapter": 6, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Qu'observe-t-on surtout lors d'une éruption effusive ?",
+    "choices": [
+      "Des explosions violentes et des nuées ardentes",
+      "Une lave très épaisse qui bouche le cratère",
+      "Des coulées de lave fluide qui s'écoulent sur les pentes",
+      "Aucune sortie de lave"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : cela correspond à une éruption explosive.",
+      "Non : une lave épaisse (visqueuse) est typique des éruptions explosives.",
+      "",
+      "Non : une éruption effusive émet justement beaucoup de lave."
+    ],
+    "explanation": "Lors d'une éruption effusive, la lave est fluide : les gaz s'échappent facilement et la lave forme des coulées, parfois longues de plusieurs kilomètres. C'est le cas au Piton de la Fournaise ou à Hawaï."
+  },
+  {
+    "id": "c6-005", "chapter": 6, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Qu'observe-t-on surtout lors d'une éruption explosive ?",
+    "choices": [
+      "Une lave très fluide qui forme de longues coulées",
+      "Un écoulement tranquille d'eau chaude",
+      "Une éruption sans aucun gaz",
+      "Une lave visqueuse, des explosions, des cendres et parfois des nuées ardentes"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : c'est le cas d'une éruption effusive.",
+      "Non : un volcan émet de la lave et des gaz, pas de l'eau chaude.",
+      "Non : ce sont justement les gaz qui provoquent les explosions.",
+      ""
+    ],
+    "explanation": "Lors d'une éruption explosive, la lave est visqueuse : les gaz restent piégés puis s'échappent violemment. On observe des explosions, des panaches de cendres et parfois des nuées ardentes."
+  },
+  {
+    "id": "c6-006", "chapter": 6, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Qu'est-ce qu'une nuée ardente ?",
+    "choices": [
+      "Un nuage de pluie qui se forme au-dessus du volcan",
+      "Un nuage brûlant de gaz, de cendres et de blocs qui dévale les pentes à grande vitesse",
+      "Une coulée de lave fluide qui avance lentement",
+      "Un panache de vapeur d'eau sans danger"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : une nuée ardente n'a rien à voir avec la pluie.",
+      "",
+      "Non : une coulée de lave fluide est typique des éruptions effusives.",
+      "Non : une nuée ardente est extrêmement dangereuse."
+    ],
+    "explanation": "Une nuée ardente est un mélange très chaud de gaz, de cendres et de blocs qui descend les pentes à plusieurs centaines de km/h. C'est l'un des phénomènes volcaniques les plus meurtriers."
+  },
+  {
+    "id": "c6-007", "chapter": 6, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Quel volcan français connaît des éruptions effusives fréquentes ?",
+    "choices": [
+      "La montagne Pelée, en Martinique",
+      "Le puy de Dôme, en Auvergne",
+      "Le Piton de la Fournaise, à La Réunion",
+      "Le Vésuve"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : la montagne Pelée est connue pour ses éruptions explosives, comme en 1902.",
+      "Non : les volcans de la Chaîne des Puys ne sont pas entrés en éruption depuis des milliers d'années.",
+      "",
+      "Non : le Vésuve est en Italie."
+    ],
+    "explanation": "Le Piton de la Fournaise, à La Réunion, est l'un des volcans les plus actifs du monde. Ses éruptions, presque chaque année, produisent des coulées de lave fluide."
+  },
+  {
+    "id": "c6-008", "chapter": 6, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "En 1902, une éruption de la montagne Pelée a détruit la ville de Saint-Pierre, en Martinique. De quel type d'éruption s'agissait-il ?",
+    "choices": [
+      "Une éruption explosive, avec une nuée ardente",
+      "Une éruption effusive, avec des coulées de lave fluide",
+      "Un tsunami venu de l'océan",
+      "Une éruption sans aucune sortie de matière"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : des coulées de lave fluide avancent lentement et n'auraient pas détruit la ville en quelques minutes.",
+      "Non : un tsunami n'est pas une éruption.",
+      "Non : l'éruption a émis une énorme quantité de gaz et de cendres."
+    ],
+    "explanation": "Le 8 mai 1902, une nuée ardente a dévalé la montagne Pelée et détruit Saint-Pierre en quelques minutes. Environ 28 000 personnes sont mortes."
+  },
+  {
+    "id": "c6-009", "chapter": 6, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Qu'est-ce qui rend une éruption explosive ?",
+    "choices": [
+      "Un magma très fluide et pauvre en gaz",
+      "La hauteur du volcan",
+      "Le froid de l'air autour du sommet",
+      "Un magma visqueux qui retient ses gaz jusqu'à ce qu'ils s'échappent violemment"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : un magma fluide et pauvre en gaz donne plutôt une éruption effusive.",
+      "Non : ce n'est pas la hauteur qui décide du type d'éruption.",
+      "Non : la température de l'air ne cause pas les explosions.",
+      ""
+    ],
+    "explanation": "Dans un magma visqueux, les bulles de gaz ne peuvent pas s'échapper facilement. La pression monte jusqu'à ce que les gaz se libèrent d'un coup : c'est l'explosion."
+  },
+  {
+    "id": "c6-010", "chapter": 6, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Quelle roche sombre se forme quand une lave fluide refroidit, par exemple au Piton de la Fournaise ?",
+    "choices": [
+      "Le granite",
+      "Le basalte",
+      "Le calcaire",
+      "Le sable"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : le granite se forme lentement en profondeur, pas à partir d'une lave.",
+      "",
+      "Non : le calcaire n'est pas une roche volcanique.",
+      "Non : le sable n'est pas une roche formée par une lave."
+    ],
+    "explanation": "Le basalte est une roche volcanique sombre, formée par le refroidissement rapide d'une lave fluide. On y voit souvent de petits trous laissés par les bulles de gaz."
+  },
+  {
+    "id": "c6-011", "chapter": 6, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Où se trouvent la plupart des volcans actifs ?",
+    "choices": [
+      "Au hasard, un peu partout",
+      "Uniquement au centre des continents",
+      "Uniquement dans les régions froides",
+      "Le long des limites des plaques lithosphériques"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : sur une carte, les volcans forment des alignements.",
+      "Non : le centre des continents a peu de volcans.",
+      "Non : le climat n'a rien à voir avec la présence de volcans.",
+      ""
+    ],
+    "explanation": "La plupart des volcans actifs se trouvent le long des limites des plaques, comme autour de l'océan Pacifique (la « ceinture de feu »). Ce sont souvent les mêmes zones que les séismes."
+  },
+  {
+    "id": "c6-012", "chapter": 6, "level": 3, "type": "qcm", "skill": "connaissance",
+    "prompt": "Hawaï se trouve au milieu de la plaque Pacifique, loin de toute limite de plaques, mais ses volcans sont très actifs. Comment l'explique-t-on ?",
+    "choices": [
+      "Par un point chaud : de la roche très chaude remonte du manteau et fond en partie sous la plaque",
+      "Hawaï se trouve en réalité sur une limite de plaques",
+      "Le magma d'Hawaï vient directement du noyau de la Terre",
+      "Les séismes fabriquent du magma sous Hawaï"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : Hawaï est bien au milieu de la plaque Pacifique.",
+      "Non : le magma se forme dans le manteau, pas dans le noyau.",
+      "Non : les séismes ne produisent pas de magma."
+    ],
+    "explanation": "Certains volcans se forment au-dessus d'un point chaud, une zone où de la matière chaude remonte du manteau sous la plaque. C'est le cas d'Hawaï et de La Réunion."
+  },
+  {
+    "id": "c6-013", "chapter": 6, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Quel appareil permet de détecter que le sol d'un volcan gonfle avant une éruption ?",
+    "choices": [
+      "Un pluviomètre",
+      "Un baromètre",
+      "Un inclinomètre",
+      "Un microscope"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : un pluviomètre mesure la quantité de pluie.",
+      "Non : un baromètre mesure la pression de l'air.",
+      "",
+      "Non : un microscope observe de très petits objets."
+    ],
+    "explanation": "L'inclinomètre mesure de très petits changements de pente du sol. Quand le magma monte, le volcan gonfle légèrement, ce qui peut annoncer une éruption."
+  },
+  {
+    "id": "c6-014", "chapter": 6, "level": 3, "type": "qcm", "skill": "connaissance",
+    "prompt": "Pourquoi peut-on souvent prévoir une éruption quelques jours ou semaines à l'avance, alors qu'on ne sait pas prévoir un séisme ?",
+    "choices": [
+      "Parce que les volcans entrent en éruption à dates régulières",
+      "Parce que la montée du magma produit des signes mesurables : petits séismes, gonflement du sol, gaz",
+      "Parce qu'un volcan fait toujours du bruit avant d'entrer en éruption",
+      "Parce que les éruptions sont toujours moins dangereuses que les séismes"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : les éruptions ne suivent pas un calendrier.",
+      "",
+      "Non : les signes sont détectés par des appareils, pas à l'oreille.",
+      "Non : certaines éruptions sont très meurtrières, et ce n'est pas la raison."
+    ],
+    "explanation": "Avant une éruption, le magma qui monte fracture les roches (petits séismes), fait gonfler le volcan et libère des gaz. Les appareils de surveillance détectent ces signes, ce qui permet souvent d'alerter la population."
+  },
+  {
+    "id": "c6-015", "chapter": 6, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Lequel de ces éléments est un bénéfice des volcans pour les êtres humains ?",
+    "choices": [
+      "Ils empêchent les séismes",
+      "Ils protègent les côtes des tsunamis",
+      "Ils fabriquent du pétrole",
+      "Ils donnent des sols très fertiles pour l'agriculture"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : les volcans n'empêchent pas les séismes ; ils se trouvent souvent dans les mêmes zones.",
+      "Non : les volcans ne protègent pas des tsunamis.",
+      "Non : le pétrole ne vient pas des volcans.",
+      ""
+    ],
+    "explanation": "En se dégradant, les roches et les cendres volcaniques forment des sols riches en éléments minéraux. On trouve donc souvent beaucoup de cultures sur les pentes des volcans."
+  },
+  {
+    "id": "c6-016", "chapter": 6, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Dans quelle région de France métropolitaine se trouve la Chaîne des Puys ?",
+    "choices": [
+      "En Auvergne, dans le Massif central",
+      "En Bretagne",
+      "En Normandie",
+      "Dans les Vosges"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : la Bretagne n'a pas de volcans récents.",
+      "Non : la Normandie n'a pas de volcans récents.",
+      "Non : les Vosges ne sont pas une chaîne de volcans récents."
+    ],
+    "explanation": "La Chaîne des Puys, près de Clermont-Ferrand, compte environ 80 volcans. Leurs dernières éruptions datent de plusieurs milliers d'années : ils sont considérés comme endormis, pas éteints."
+  },
+  {
+    "id": "c6-017", "chapter": 6, "level": 2, "type": "qcm", "skill": "document",
+    "prompt": "Lis le document. Dans ce modèle, que représente la purée épaisse ?",
+    "figure": {
+      "kind": "doc",
+      "text": "Modèle de volcan : on pousse de la purée, à l'aide d'une seringue sans aiguille, à travers un trou percé au fond d'une boîte. Essai 1 : purée préparée avec beaucoup d'eau. Elle sort facilement et s'étale en une coulée large et plate. Essai 2 : purée préparée avec peu d'eau. Elle sort difficilement et forme un dôme bombé au-dessus du trou."
+    },
+    "choices": [
+      "Un magma fluide, comme celui des éruptions effusives",
+      "Les gaz du magma",
+      "Un magma visqueux, comme celui des éruptions explosives",
+      "La chambre magmatique"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : c'est la purée liquide de l'essai 1 qui représente un magma fluide.",
+      "Non : la purée représente le magma, pas les gaz.",
+      "",
+      "Non : la chambre magmatique serait plutôt représentée par la seringue."
+    ],
+    "explanation": "La purée épaisse, qui s'écoule mal et forme un dôme, représente un magma visqueux. La purée liquide, qui s'étale en coulée, représente un magma fluide."
+  },
+  {
+    "id": "c6-018", "chapter": 6, "level": 3, "type": "qcm", "skill": "raisonnement",
+    "prompt": "On modélise un volcan en poussant de la purée froide à travers un trou au fond d'une boîte. Quelle est une limite de ce modèle ?",
+    "choices": [
+      "La purée liquide s'étale plus loin que la purée épaisse",
+      "La purée n'est ni très chaude ni chargée de gaz : le modèle ne reproduit pas les explosions",
+      "Le modèle montre que la viscosité change la forme de l'édifice",
+      "La purée sort par un trou, comme le magma par la cheminée"
+    ],
+    "answer": 1,
+    "why": [
+      "C'est un résultat du modèle, pas une limite.",
+      "",
+      "C'est ce que le modèle montre bien, pas une limite.",
+      "C'est un point commun entre le modèle et la réalité, pas une limite."
+    ],
+    "explanation": "Une limite d'un modèle, c'est ce qu'il ne représente pas de la réalité. Ici, il manque la chaleur et les gaz, alors que ce sont les gaz qui provoquent les explosions."
+  },
+  {
+    "id": "c6-019", "chapter": 6, "level": 1, "type": "qcm", "skill": "graphique",
+    "prompt": "Le graphique montre le nombre de petits séismes enregistrés chaque jour sous un volcan fictif. Combien de séismes a-t-on enregistrés le jour 7 ?",
+    "figure": {
+      "kind": "bar",
+      "title": "Petits séismes enregistrés sous un volcan fictif",
+      "x": { "label": "Jour" },
+      "y": { "label": "Nombre de séismes par jour" },
+      "points": [["J1", 4], ["J2", 5], ["J3", 4], ["J4", 6], ["J5", 15], ["J6", 40], ["J7", 90], ["J8", 210]]
+    },
+    "choices": ["7", "40", "210", "90"],
+    "answer": 3,
+    "why": [
+      "Non : 7 est le numéro du jour, pas le nombre de séismes.",
+      "Non : 40, c'est le jour 6.",
+      "Non : 210, c'est le jour 8.",
+      ""
+    ],
+    "explanation": "On repère la barre « J7 » sur l'axe horizontal, puis on lit sa hauteur sur l'axe vertical : 90 séismes. Une telle augmentation peut signaler que du magma monte sous le volcan."
+  },
+  {
+    "id": "c6-020", "chapter": 6, "level": 2, "type": "qcm", "skill": "graphique",
+    "prompt": "Des appareils mesurent le gonflement du sommet d'un volcan fictif. Que montre ce graphique ?",
+    "figure": {
+      "kind": "line",
+      "title": "Gonflement du sommet d'un volcan fictif",
+      "x": { "label": "Temps", "unit": "semaines" },
+      "y": { "label": "Gonflement du sommet", "unit": "mm" },
+      "points": [[0, 0], [1, 2], [2, 3], [3, 5], [4, 9], [5, 16], [6, 25]]
+    },
+    "choices": [
+      "Le sommet gonfle de plus en plus vite",
+      "Le sommet se dégonfle",
+      "Le sommet reste au même niveau",
+      "Le sommet gonfle d'exactement 10 mm chaque semaine"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : les valeurs augmentent, le sommet gonfle.",
+      "Non : la courbe monte, le sommet change de niveau.",
+      "Non : il gonfle de 2 mm la première semaine mais de 9 mm la dernière."
+    ],
+    "explanation": "La courbe monte et devient de plus en plus raide : le gonflement s'accélère (2 mm la 1re semaine, 9 mm la 6e). Cela suggère que du magma s'accumule sous le volcan."
+  },
+  {
+    "id": "c6-021", "chapter": 6, "level": 1, "type": "qcm", "skill": "document",
+    "prompt": "D'après le tableau, quel point commun ont les volcans à éruptions explosives ?",
+    "figure": {
+      "kind": "table",
+      "headers": ["Volcan", "Lieu", "Type d'éruption", "Lave"],
+      "rows": [
+        ["Piton de la Fournaise", "La Réunion", "Effusive", "Fluide"],
+        ["Montagne Pelée", "Martinique", "Explosive", "Visqueuse"],
+        ["Kilauea", "Hawaï", "Effusive", "Fluide"],
+        ["Mont Saint Helens", "États-Unis", "Explosive", "Visqueuse"]
+      ]
+    },
+    "choices": [
+      "Ils sont tous en France",
+      "Ils sont tous sur des îles",
+      "Leur lave est visqueuse",
+      "Leur lave est fluide"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : le mont Saint Helens est aux États-Unis.",
+      "Non : le mont Saint Helens est sur un continent.",
+      "",
+      "Non : la lave fluide est le point commun des volcans effusifs."
+    ],
+    "explanation": "Dans le tableau, les deux volcans explosifs ont une lave visqueuse, et les deux volcans effusifs une lave fluide. La viscosité de la lave est liée au type d'éruption."
+  },
+  {
+    "id": "c6-022", "chapter": 6, "level": 3, "type": "qcm", "skill": "document",
+    "prompt": "Lis le document. Qu'est-ce qui a aggravé le bilan de la catastrophe ?",
+    "figure": {
+      "kind": "doc",
+      "text": "Martinique, 1902. Dès avril, la montagne Pelée se réveille : fumées, odeur de soufre, cendres qui tombent sur la ville de Saint-Pierre, à quelques kilomètres du sommet. Une commission conclut qu'il n'y a pas de danger pour la ville et la population n'est pas évacuée. Le 8 mai, vers 8 heures du matin, une nuée ardente dévale les pentes et atteint Saint-Pierre en quelques minutes. La ville est détruite et environ 28 000 personnes meurent."
+    },
+    "choices": [
+      "Une coulée de lave fluide a mis plusieurs jours à atteindre la ville",
+      "Le volcan est entré en éruption sans aucun signe annonciateur",
+      "Un séisme a fait s'effondrer les maisons",
+      "Les signes de réveil du volcan n'ont pas conduit à évacuer la ville"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : le document parle d'une nuée ardente arrivée en quelques minutes.",
+      "Non : le document décrit des signes dès le mois d'avril.",
+      "Non : le document n'évoque aucun séisme.",
+      ""
+    ],
+    "explanation": "Le volcan montait des signes depuis des semaines, mais la ville n'a pas été évacuée. Aujourd'hui, la surveillance et les plans d'évacuation visent à éviter ce genre de drame."
+  },
+  {
+    "id": "c6-023", "chapter": 6, "level": 1, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : le magma vient du noyau de la Terre.",
+    "vrai": false,
+    "explanation": "Faux : le magma se forme par la fusion partielle de roches du manteau, à quelques dizaines de kilomètres de profondeur. Le noyau est bien plus profond, à près de 3 000 km."
+  },
+  {
+    "id": "c6-024", "chapter": 6, "level": 1, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : la lave est du magma arrivé à la surface, qui a perdu une partie de ses gaz.",
+    "vrai": true,
+    "explanation": "Vrai : en profondeur, on parle de magma ; une fois sorti du volcan et dégazé en partie, on l'appelle lave. En refroidissant, la lave donne des roches volcaniques."
+  },
+  {
+    "id": "c6-025", "chapter": 6, "level": 1, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : les volcans de la Chaîne des Puys, en Auvergne, entrent en éruption chaque année.",
+    "vrai": false,
+    "explanation": "Faux : leurs dernières éruptions datent de plusieurs milliers d'années. Les volcans actifs français se trouvent outre-mer, comme le Piton de la Fournaise à La Réunion ou la montagne Pelée en Martinique."
+  },
+  {
+    "id": "c6-026", "chapter": 6, "level": 2, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : une lave visqueuse retient facilement les gaz, ce qui favorise les explosions.",
+    "vrai": true,
+    "explanation": "Vrai : dans une lave visqueuse, les bulles de gaz restent piégées et la pression augmente. Quand elle devient trop forte, les gaz se libèrent brutalement : l'éruption est explosive."
+  },
+  {
+    "id": "c6-027", "chapter": 6, "level": 1, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : la géothermie utilise la chaleur du sous-sol pour chauffer des bâtiments ou produire de l'électricité.",
+    "vrai": true,
+    "explanation": "Vrai : dans les régions volcaniques, le sous-sol est particulièrement chaud. En Guadeloupe, la centrale de Bouillante produit ainsi de l'électricité grâce à la géothermie."
+  },
+  {
+    "id": "c6-028", "chapter": 6, "level": 2, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : une éruption effusive ne présente aucun danger pour les habitants.",
+    "vrai": false,
+    "explanation": "Faux : les coulées de lave avancent assez lentement pour que les gens s'éloignent, mais elles détruisent maisons, routes et cultures. Les gaz peuvent aussi être dangereux."
+  },
+  {
+    "id": "c6-029", "chapter": 6, "level": 3, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : le Piton de la Fournaise, à La Réunion, se trouve sur une limite de plaques.",
+    "vrai": false,
+    "explanation": "Faux : La Réunion est au milieu d'une plaque. Son volcanisme s'explique par un point chaud, comme celui d'Hawaï."
+  },
+  {
+    "id": "c6-030", "chapter": 6, "level": 2, "type": "vf", "skill": "raisonnement",
+    "prompt": "Vrai ou faux : dans un modèle de volcan où l'on presse un tube de dentifrice percé, le dentifrice qui sort représente le magma qui monte par la cheminée.",
+    "vrai": true,
+    "explanation": "Vrai : le tube représente la chambre magmatique, la pression des doigts celle qui pousse le magma, et le dentifrice qui sort représente le magma. Comme tout modèle, il a des limites : pas de chaleur, pas de gaz."
+  },
+  {
+    "id": "c6-031", "chapter": 6, "level": 1, "type": "ordre", "skill": "schema",
+    "prompt": "Remets dans l'ordre le trajet du magma lors d'une éruption.",
+    "steps": [
+      "Des roches fondent en partie, en profondeur",
+      "Le magma s'accumule dans la chambre magmatique",
+      "Le magma monte par la cheminée",
+      "La lave sort par le cratère"
+    ],
+    "explanation": "Le magma se forme en profondeur, se stocke dans la chambre magmatique, puis monte par la cheminée et sort par le cratère : c'est l'éruption."
+  },
+  {
+    "id": "c6-032", "chapter": 6, "level": 2, "type": "ordre", "skill": "connaissance",
+    "prompt": "Remets dans l'ordre les étapes d'une éruption explosive.",
+    "steps": [
+      "Un magma visqueux monte et bouche la cheminée",
+      "Les gaz restent piégés et la pression augmente",
+      "Le bouchon cède brutalement : c'est l'explosion",
+      "Un panache de cendres ou une nuée ardente se forme"
+    ],
+    "explanation": "Un magma visqueux empêche les gaz de s'échapper. La pression monte jusqu'à l'explosion, qui projette des cendres et peut provoquer des nuées ardentes."
+  },
+  {
+    "id": "c6-033", "chapter": 6, "level": 2, "type": "ordre", "skill": "connaissance",
+    "prompt": "Remets dans l'ordre les étapes de la surveillance et de l'alerte autour d'un volcan.",
+    "steps": [
+      "Les appareils mesurent en continu les séismes, le gonflement et les gaz",
+      "Les scientifiques constatent que les mesures augmentent fortement",
+      "Les autorités déclenchent l'alerte",
+      "Les habitants des zones dangereuses sont évacués"
+    ],
+    "explanation": "La surveillance permanente permet de repérer les signes d'une éruption proche. Les scientifiques informent les autorités, qui alertent et font évacuer la population avant l'éruption."
+  },
+  {
+    "id": "c6-034", "chapter": 6, "level": 3, "type": "ordre", "skill": "raisonnement",
+    "prompt": "Remets dans l'ordre les étapes d'une démarche scientifique utilisant un modèle de volcan.",
+    "steps": [
+      "Observer que certains volcans font des coulées et d'autres explosent",
+      "Formuler une hypothèse : la viscosité du magma joue un rôle",
+      "Réaliser un modèle avec des purées plus ou moins épaisses",
+      "Comparer les résultats du modèle avec les vrais volcans",
+      "Conclure en tenant compte des limites du modèle"
+    ],
+    "explanation": "On part d'une observation, on propose une hypothèse, puis on la teste avec un modèle. Les résultats sont comparés à la réalité, et la conclusion doit tenir compte de ce que le modèle ne représente pas."
+  },
+  {
+    "id": "c6-035", "chapter": 6, "level": 1, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "On observe une éruption du Piton de la Fournaise. Complète le raisonnement.",
+    "vois": "la lave du Piton de la Fournaise forme de longues coulées qui descendent les pentes",
+    "sais": "une lave fluide s'écoule facilement et laisse s'échapper les gaz",
+    "choices": [
+      "le Piton de la Fournaise a surtout des éruptions explosives",
+      "les éruptions du Piton de la Fournaise ne présentent aucun danger",
+      "la lave du Piton de la Fournaise est visqueuse",
+      "les éruptions du Piton de la Fournaise sont plutôt effusives"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : des coulées de lave fluide indiquent plutôt une éruption effusive.",
+      "Trop fort : les coulées peuvent détruire routes et maisons.",
+      "Non : une lave visqueuse ne formerait pas de longues coulées.",
+      ""
+    ],
+    "explanation": "Je vois de longues coulées, or une lave fluide s'écoule facilement en libérant ses gaz, donc les éruptions de ce volcan sont plutôt effusives."
+  },
+  {
+    "id": "c6-036", "chapter": 6, "level": 2, "type": "raisonnement", "skill": "graphique",
+    "prompt": "Les volcanologues mesurent chaque jour les gaz émis par un volcan fictif. Complète le raisonnement.",
+    "figure": {
+      "kind": "line",
+      "title": "Dioxyde de soufre émis par un volcan fictif",
+      "x": { "label": "Jour" },
+      "y": { "label": "Gaz émis", "unit": "tonnes par jour" },
+      "points": [[1, 200], [2, 250], [3, 220], [4, 400], [5, 900], [6, 1800], [7, 3500]]
+    },
+    "vois": "la quantité de gaz émise passe d'environ 200 à 3 500 tonnes par jour en une semaine",
+    "sais": "quand du magma monte vers la surface, il libère de plus en plus de gaz",
+    "choices": [
+      "l'éruption aura lieu exactement le jour 8",
+      "du magma remonte sans doute : une éruption devient possible prochainement",
+      "le volcan est en train de s'endormir",
+      "la chambre magmatique est en train de se vider"
+    ],
+    "answer": 1,
+    "why": [
+      "Trop précis : les mesures annoncent une éruption possible, pas une date exacte.",
+      "",
+      "Non : un volcan qui s'endort émettrait de moins en moins de gaz.",
+      "Non : rien dans le graphique ne montre que la chambre se vide."
+    ],
+    "explanation": "Je vois que les émissions de gaz augmentent fortement, or la montée du magma libère des gaz, donc du magma remonte probablement : il faut renforcer la surveillance."
+  },
+  {
+    "id": "c6-037", "chapter": 6, "level": 2, "type": "raisonnement", "skill": "document",
+    "prompt": "Le tableau indique la position de quelques volcans actifs. Complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": ["Volcan", "Sur une limite de plaques ?"],
+      "rows": [
+        ["Etna (Italie)", "Oui"],
+        ["Fuji (Japon)", "Oui"],
+        ["Kilauea (Hawaï)", "Non"],
+        ["Piton de la Fournaise (La Réunion)", "Non"]
+      ]
+    },
+    "vois": "l'Etna et le Fuji sont sur des limites de plaques, mais pas le Kilauea ni le Piton de la Fournaise",
+    "sais": "des volcans peuvent se former au-dessus d'un point chaud, loin des limites de plaques",
+    "choices": [
+      "tous les volcans sont situés sur des limites de plaques",
+      "le Kilauea et le Piton de la Fournaise ne sont pas de vrais volcans",
+      "le Kilauea et le Piton de la Fournaise s'expliquent par des points chauds",
+      "les points chauds se trouvent toujours sur des limites de plaques"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : le tableau montre deux volcans qui ne le sont pas.",
+      "Non : ce sont des volcans parmi les plus actifs du monde.",
+      "",
+      "Non : un point chaud peut se trouver au milieu d'une plaque."
+    ],
+    "explanation": "Je vois que deux volcans actifs sont loin des limites de plaques, or un point chaud peut produire des volcans au milieu d'une plaque, donc ces deux volcans s'expliquent par des points chauds."
+  },
+  {
+    "id": "c6-038", "chapter": 6, "level": 2, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "Des géologues étudient les roches autour de la montagne Pelée, en Martinique. Complète le raisonnement.",
+    "vois": "les roches autour de la montagne Pelée sont des andésites, formées à partir d'une lave visqueuse",
+    "sais": "une lave visqueuse retient les gaz et donne des éruptions explosives",
+    "choices": [
+      "la montagne Pelée a connu des éruptions explosives",
+      "la montagne Pelée produit surtout de longues coulées de lave fluide",
+      "toutes les roches de Martinique sont des basaltes",
+      "l'andésite se forme dans le noyau de la Terre"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : une lave visqueuse ne forme pas de longues coulées.",
+      "Non : l'observation montre des andésites, pas des basaltes.",
+      "Non : l'andésite se forme quand une lave refroidit, à la surface."
+    ],
+    "explanation": "Je vois que la montagne Pelée est faite d'andésites issues d'une lave visqueuse, or une telle lave donne des éruptions explosives, donc ce volcan a connu des éruptions explosives, comme en 1902."
+  },
+  {
+    "id": "c6-039", "chapter": 6, "level": 3, "type": "raisonnement", "skill": "document",
+    "prompt": "Emma teste l'hypothèse « un magma visqueux rend l'éruption explosive » avec le modèle décrit. Complète le raisonnement.",
+    "figure": {
+      "kind": "doc",
+      "text": "Avec une paille, on souffle doucement de l'air au fond de deux verres. Verre 1 : de l'eau. Les bulles remontent et sortent calmement, sans projections. Verre 2 : de la purée épaisse. Les bulles restent bloquées, grossissent, puis éclatent d'un coup en projetant de la purée hors du verre."
+    },
+    "vois": "dans la purée épaisse, l'air reste piégé puis s'échappe brutalement avec des projections, alors que dans l'eau il s'échappe calmement",
+    "sais": "dans ce modèle, l'air représente les gaz du magma, l'eau un magma fluide et la purée un magma visqueux",
+    "choices": [
+      "les volcans explosifs contiennent de la purée",
+      "le modèle prouve à lui seul que tous les volcans finissent par exploser",
+      "l'eau représente un magma visqueux",
+      "un magma visqueux retient ses gaz, ce qui peut expliquer les éruptions explosives : l'hypothèse est confortée"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : la purée représente le magma, ce n'est qu'un modèle.",
+      "Trop général : le modèle montre un effet de la viscosité, pas que tout volcan explose.",
+      "Non : l'eau, très fluide, représente un magma fluide.",
+      ""
+    ],
+    "explanation": "Le modèle reproduit ce qu'annonçait l'hypothèse : le liquide visqueux retient les gaz, qui s'échappent violemment. L'hypothèse est donc confortée, en gardant en tête que la purée n'est ni chaude ni faite de roche."
+  },
+  {
+    "id": "c6-040", "chapter": 6, "level": 2, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "Le Piton de la Fournaise est très actif. Complète le raisonnement sur le risque volcanique.",
+    "vois": "le Piton de la Fournaise entre en éruption presque chaque année, mais ses coulées atteignent rarement des zones habitées",
+    "sais": "le risque volcanique dépend de l'aléa et des enjeux",
+    "choices": [
+      "l'aléa volcanique est nul au Piton de la Fournaise",
+      "le risque reste limité malgré des éruptions fréquentes, car peu d'enjeux sont exposés",
+      "il n'y a aucun risque volcanique à La Réunion",
+      "le Piton de la Fournaise est un volcan éteint"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : des éruptions presque chaque année, c'est un aléa élevé.",
+      "",
+      "Trop fort : les coulées atteignent parfois des routes ou des habitations.",
+      "Non : il entre en éruption presque chaque année."
+    ],
+    "explanation": "Je vois que l'aléa est fréquent mais que les coulées touchent rarement des habitations, or le risque dépend de l'aléa et des enjeux, donc le risque reste assez limité."
+  },
+  {
+    "id": "c6-041", "chapter": 6, "level": 1, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "On observe le paysage autour de certains volcans. Complète le raisonnement.",
+    "vois": "en Auvergne ou sur les pentes de l'Etna, on trouve de nombreux champs et vignes autour des volcans",
+    "sais": "les roches et les cendres volcaniques se dégradent et forment des sols riches en éléments minéraux",
+    "choices": [
+      "les volcans ne présentent aucun danger pour les agriculteurs",
+      "les cultures empêchent les éruptions",
+      "les sols volcaniques fertiles attirent les agriculteurs",
+      "c'est la chaleur de la lave qui fait pousser les plantes"
+    ],
+    "answer": 2,
+    "why": [
+      "Trop fort : l'Etna est un volcan actif, il présente des risques.",
+      "Non : les cultures n'ont aucun effet sur les éruptions.",
+      "",
+      "Non : la lave détruit les cultures ; c'est le sol formé ensuite qui est fertile."
+    ],
+    "explanation": "Je vois beaucoup de cultures près des volcans, or les roches volcaniques forment des sols riches, donc ces sols fertiles attirent les agriculteurs. C'est un des bénéfices des volcans."
+  },
+  {
+    "id": "c6-042", "chapter": 6, "level": 3, "type": "raisonnement", "skill": "document",
+    "prompt": "L'observatoire d'un volcan fictif a relevé ces mesures. Complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": ["Semaine", "Petits séismes", "Gonflement du sol (mm)"],
+      "rows": [
+        ["1", "3", "0"],
+        ["2", "4", "1"],
+        ["3", "20", "8"],
+        ["4", "85", "25"]
+      ]
+    },
+    "vois": "en 4 semaines, le nombre de petits séismes passe de 3 à 85 et le sol gonfle de 25 mm",
+    "sais": "la montée du magma fracture les roches et fait gonfler le volcan",
+    "choices": [
+      "on peut annoncer l'heure exacte de l'éruption",
+      "un séisme destructeur va forcément frapper la région",
+      "le volcan est en train de se refroidir",
+      "du magma monte sous le volcan : il faut renforcer la surveillance et préparer une éventuelle évacuation"
+    ],
+    "answer": 3,
+    "why": [
+      "Trop précis : ces signes annoncent une éruption possible, pas son heure exacte.",
+      "Non : ce sont de petits séismes liés à la montée du magma.",
+      "Non : les mesures montrent au contraire une activité croissante.",
+      ""
+    ],
+    "explanation": "Je vois que les séismes et le gonflement augmentent ensemble, or ce sont deux signes de la montée du magma, donc une éruption se prépare peut-être : c'est le rôle de la surveillance d'alerter à temps."
+  }
+]

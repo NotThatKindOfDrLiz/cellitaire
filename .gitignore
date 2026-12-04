@@ -10,3 +10,8 @@ chemsweeper/node_modules/
 chemsweeper/test-results/
 chemsweeper/playwright-report/
 .superpowers/
+
+# Teacher documents shared privately (never commit)
+extracredit/*.pdf
+expedition/test-results/
+expedition/playwright-report/

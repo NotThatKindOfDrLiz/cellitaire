@@ -1,0 +1,702 @@
+[
+  {
+    "id": "c5-001", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Qu'est-ce qu'un séisme ?",
+    "choices": [
+      "Une explosion de gaz sous la surface de la Terre",
+      "Une rupture brutale des roches en profondeur, qui fait vibrer le sol",
+      "Une remontée de magma vers la surface",
+      "Un glissement de terrain provoqué par de fortes pluies"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : aucun gaz n'explose, ce sont des roches qui cassent.",
+      "",
+      "Non : ça, c'est ce qui se passe lors d'une éruption volcanique.",
+      "Non : un glissement de terrain se produit en surface, sans rupture des roches en profondeur."
+    ],
+    "explanation": "Un séisme est une rupture brutale des roches en profondeur, le long d'une faille. Cette rupture libère de l'énergie sous forme de vibrations : le sol tremble."
+  },
+  {
+    "id": "c5-002", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Comment appelle-t-on le point, en profondeur, où les roches commencent à se rompre lors d'un séisme ?",
+    "choices": [
+      "L'épicentre",
+      "La faille",
+      "Le foyer (ou hypocentre)",
+      "Le cratère"
+    ],
+    "answer": 2,
+    "why": [
+      "Piège classique : l'épicentre est à la surface, juste au-dessus du foyer.",
+      "La faille est la cassure entière, pas le point précis où la rupture commence.",
+      "",
+      "Le cratère appartient aux volcans, pas aux séismes."
+    ],
+    "explanation": "Le foyer (ou hypocentre) est le point en profondeur où la rupture commence. Les ondes sismiques partent de ce point dans toutes les directions."
+  },
+  {
+    "id": "c5-003", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Où se trouve l'épicentre d'un séisme ?",
+    "choices": [
+      "À la surface, juste à la verticale du foyer",
+      "En profondeur, à l'endroit où les roches cassent",
+      "Au centre de la Terre",
+      "Dans toutes les villes où le séisme est ressenti"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : le point en profondeur où les roches cassent, c'est le foyer.",
+      "Non : les foyers des séismes se trouvent dans les premières centaines de kilomètres, jamais au centre de la Terre.",
+      "Non : un séisme peut être ressenti dans beaucoup de villes, mais il n'a qu'un seul épicentre."
+    ],
+    "explanation": "L'épicentre est le point de la surface situé juste au-dessus du foyer. C'est en général là que les secousses sont les plus fortes."
+  },
+  {
+    "id": "c5-004", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Quel appareil enregistre les vibrations du sol pendant un séisme ?",
+    "choices": [
+      "Un thermomètre",
+      "Un baromètre",
+      "Un anémomètre",
+      "Un sismographe"
+    ],
+    "answer": 3,
+    "why": [
+      "Un thermomètre mesure la température.",
+      "Un baromètre mesure la pression de l'air.",
+      "Un anémomètre mesure la vitesse du vent.",
+      ""
+    ],
+    "explanation": "Le sismographe enregistre les mouvements du sol. L'enregistrement obtenu s'appelle un sismogramme : plus les tracés sont grands, plus le sol a bougé."
+  },
+  {
+    "id": "c5-005", "chapter": 5, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Que mesure la magnitude d'un séisme ?",
+    "choices": [
+      "Les dégâts observés dans une ville",
+      "L'énergie libérée au foyer",
+      "La durée des secousses",
+      "La profondeur du foyer"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : les dégâts, c'est l'intensité, qui change d'un lieu à l'autre.",
+      "",
+      "Non : la durée des secousses n'est pas la magnitude.",
+      "Non : la profondeur du foyer est une autre donnée du séisme."
+    ],
+    "explanation": "La magnitude (échelle de Richter) mesure l'énergie libérée au foyer. Elle est calculée à partir des sismogrammes et un séisme n'a qu'une seule magnitude."
+  },
+  {
+    "id": "c5-006", "chapter": 5, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Que décrit l'intensité d'un séisme, mesurée avec l'échelle EMS (ou MSK) ?",
+    "choices": [
+      "L'énergie libérée au foyer",
+      "La longueur de la faille",
+      "Les effets du séisme en un lieu : ce que ressentent les gens et les dégâts",
+      "Le nombre de répliques après le séisme"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : l'énergie libérée, c'est la magnitude.",
+      "Non : la longueur de la faille n'est pas mesurée par l'intensité.",
+      "",
+      "Non : l'intensité ne compte pas les répliques."
+    ],
+    "explanation": "L'intensité décrit les effets observés en un lieu donné : objets qui tombent, fissures, bâtiments effondrés… Elle va de I à XII et elle varie d'un endroit à l'autre pour un même séisme."
+  },
+  {
+    "id": "c5-007", "chapter": 5, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Un séisme n'a qu'une seule magnitude, mais il a plusieurs intensités. Pourquoi ?",
+    "choices": [
+      "Parce que les sismographes se trompent souvent",
+      "Parce que la magnitude change au cours de la journée",
+      "Parce que plusieurs séismes se produisent en même temps",
+      "Parce que les effets du séisme changent d'un lieu à l'autre, en général ils diminuent loin de l'épicentre"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : les sismographes sont des appareils fiables.",
+      "Non : la magnitude est fixée par l'énergie libérée, elle ne change pas.",
+      "Non : il s'agit bien d'un seul séisme.",
+      ""
+    ],
+    "explanation": "La magnitude correspond à l'énergie libérée au foyer : il n'y en a qu'une. L'intensité décrit les effets en chaque lieu : elle est souvent forte près de l'épicentre et plus faible loin de lui."
+  },
+  {
+    "id": "c5-008", "chapter": 5, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Par rapport à un séisme de magnitude 6, un séisme de magnitude 7 libère…",
+    "choices": [
+      "environ 2 fois plus d'énergie",
+      "exactement la même énergie",
+      "environ 7 fois plus d'énergie",
+      "environ 30 fois plus d'énergie"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : l'échelle de magnitude n'augmente pas aussi doucement.",
+      "Non : une magnitude plus grande veut dire plus d'énergie.",
+      "Non : le chiffre de la magnitude n'est pas un multiplicateur.",
+      ""
+    ],
+    "explanation": "Quand la magnitude augmente de 1, l'énergie libérée est multipliée par environ 30. Un séisme de magnitude 7 est donc bien plus puissant qu'un séisme de magnitude 6."
+  },
+  {
+    "id": "c5-009", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Où se produisent la plupart des séismes à la surface du globe ?",
+    "choices": [
+      "Au hasard, un peu partout sur la Terre",
+      "Surtout au centre des continents",
+      "Surtout le long des limites des plaques lithosphériques",
+      "Uniquement près des pôles"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : sur une carte, les séismes forment des bandes étroites, pas un semis au hasard.",
+      "Non : le centre des continents connaît peu de séismes.",
+      "",
+      "Non : les pôles ne sont pas des zones particulièrement sismiques."
+    ],
+    "explanation": "Les séismes sont concentrés le long de bandes étroites qui correspondent aux limites des plaques lithosphériques. C'est là que les plaques bougent les unes par rapport aux autres."
+  },
+  {
+    "id": "c5-010", "chapter": 5, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Qu'est-ce que la lithosphère ?",
+    "choices": [
+      "Une couche de roches liquides située sous la croûte",
+      "L'enveloppe rigide de surface de la Terre, découpée en plaques",
+      "Le noyau de la Terre",
+      "La couche d'air qui entoure la Terre"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : sous la lithosphère, les roches restent presque entièrement solides.",
+      "",
+      "Non : le noyau est tout au centre de la Terre.",
+      "Non : la couche d'air, c'est l'atmosphère."
+    ],
+    "explanation": "La lithosphère est la couche rigide la plus externe de la Terre, épaisse d'environ 100 km. Elle est découpée en plaques lithosphériques qui se déplacent lentement."
+  },
+  {
+    "id": "c5-011", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "À quelle vitesse se déplacent les plaques lithosphériques ?",
+    "choices": [
+      "De quelques centimètres par an",
+      "De quelques mètres par jour",
+      "De quelques kilomètres par an",
+      "Elles ne bougent pas du tout"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : ce serait beaucoup trop rapide, on le verrait à l'œil nu.",
+      "Non : c'est environ 100 000 fois trop rapide.",
+      "Non : les mesures par satellite (GPS) montrent qu'elles bougent."
+    ],
+    "explanation": "Les plaques se déplacent de quelques centimètres par an, à peu près la vitesse à laquelle poussent les ongles. C'est lent, mais sur des millions d'années cela fait des milliers de kilomètres."
+  },
+  {
+    "id": "c5-012", "chapter": 5, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Le risque sismique dépend de l'aléa et des enjeux. Que sont les enjeux ?",
+    "choices": [
+      "La probabilité qu'un séisme se produise dans la région",
+      "La magnitude maximale possible dans la région",
+      "La profondeur moyenne des foyers",
+      "Les personnes, les bâtiments et les activités qui peuvent être touchés"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : la probabilité qu'un séisme se produise, c'est l'aléa.",
+      "Non : cela fait partie de l'aléa.",
+      "Non : la profondeur des foyers est une donnée sur l'aléa, pas sur les enjeux.",
+      ""
+    ],
+    "explanation": "Les enjeux sont tout ce qui peut subir des dommages : habitants, maisons, écoles, routes, usines. Sans enjeux, un séisme même fort ne représente pas de risque pour les humains."
+  },
+  {
+    "id": "c5-013", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Laquelle de ces mesures permet de réduire le risque sismique ?",
+    "choices": [
+      "Annoncer le jour exact du prochain séisme",
+      "Construire des bâtiments parasismiques",
+      "Empêcher les plaques de bouger",
+      "Construire les maisons juste au-dessus des failles actives"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : on ne sait pas prévoir la date d'un séisme.",
+      "",
+      "Non : personne ne peut arrêter le mouvement des plaques.",
+      "Non : cela augmenterait le risque au lieu de le réduire."
+    ],
+    "explanation": "On ne peut ni empêcher ni prévoir précisément un séisme, mais on peut s'y préparer. Les constructions parasismiques résistent mieux aux secousses et sauvent des vies."
+  },
+  {
+    "id": "c5-014", "chapter": 5, "level": 1, "type": "qcm", "skill": "connaissance",
+    "prompt": "Pendant un séisme, tu es en classe. Que dois-tu faire ?",
+    "choices": [
+      "Courir dans les escaliers pour sortir au plus vite",
+      "Prendre l'ascenseur",
+      "T'abriter sous une table solide en protégeant ta tête",
+      "Te placer près des fenêtres pour voir dehors"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : courir pendant les secousses expose aux chutes et aux objets qui tombent.",
+      "Non : l'ascenseur peut se bloquer ou tomber en panne.",
+      "",
+      "Non : les vitres peuvent se briser."
+    ],
+    "explanation": "Pendant les secousses, on s'abrite sous un meuble solide et on protège sa tête. On sort calmement seulement quand les secousses sont terminées."
+  },
+  {
+    "id": "c5-015", "chapter": 5, "level": 2, "type": "qcm", "skill": "connaissance",
+    "prompt": "Comment un séisme peut-il provoquer un tsunami ?",
+    "choices": [
+      "Le fond de la mer bouge brutalement et soulève toute l'eau située au-dessus",
+      "Le séisme fait chauffer l'eau de mer, qui gonfle",
+      "Le séisme crée un vent violent qui pousse les vagues",
+      "Les ondes sismiques font fondre la glace des pôles"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : le séisme ne réchauffe pas l'océan.",
+      "Non : un tsunami n'est pas une vague de vent.",
+      "Non : un séisme ne fait pas fondre la glace."
+    ],
+    "explanation": "Quand un séisme déplace brutalement le fond de l'océan, toute la colonne d'eau au-dessus est soulevée. Une série de vagues très longues se propage alors jusqu'aux côtes, parfois très loin."
+  },
+  {
+    "id": "c5-016", "chapter": 5, "level": 3, "type": "qcm", "skill": "connaissance",
+    "prompt": "Pourquoi ne sait-on pas prévoir la date d'un séisme ?",
+    "choices": [
+      "Parce que personne n'étudie les séismes",
+      "Parce qu'on ne connaît pas les régions où se produisent les séismes",
+      "Parce que les séismes n'ont aucune cause",
+      "Parce qu'on ne peut pas savoir à quel moment les roches, qui se déforment pendant des années, vont casser"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : de nombreux scientifiques étudient les séismes.",
+      "Non : on connaît bien les zones sismiques ; c'est la date qu'on ignore.",
+      "Non : ils sont causés par le mouvement des plaques.",
+      ""
+    ],
+    "explanation": "On sait où les séismes risquent de se produire, mais pas quand. Les roches accumulent des déformations pendant longtemps et on ne peut pas savoir le jour où elles vont céder. C'est pour cela qu'on mise sur la prévention."
+  },
+  {
+    "id": "c5-017", "chapter": 5, "level": 2, "type": "qcm", "skill": "graphique",
+    "prompt": "Ce graphique montre la force des vibrations du sol enregistrées par un sismographe lors d'un séisme fictif. Combien de temps après le début de l'enregistrement les vibrations sont-elles les plus fortes ?",
+    "figure": {
+      "kind": "line",
+      "title": "Vibrations du sol enregistrées par un sismographe (séisme fictif)",
+      "x": { "label": "Temps depuis le début de l'enregistrement", "unit": "s" },
+      "y": { "label": "Amplitude des vibrations", "unit": "mm" },
+      "points": [[0, 0], [5, 1], [10, 1], [15, 2], [20, 8], [25, 10], [30, 6], [35, 3], [40, 2], [45, 1], [50, 0]]
+    },
+    "choices": ["5 s", "10 s", "25 s", "50 s"],
+    "answer": 2,
+    "why": [
+      "À 5 s, l'amplitude n'est que de 1 mm.",
+      "À 10 s, l'amplitude n'est que de 1 mm.",
+      "",
+      "À 50 s, les vibrations se sont arrêtées."
+    ],
+    "explanation": "On cherche le point le plus haut de la courbe : 10 mm, atteint à 25 s. On lit ensuite la valeur correspondante sur l'axe horizontal."
+  },
+  {
+    "id": "c5-018", "chapter": 5, "level": 2, "type": "qcm", "skill": "graphique",
+    "prompt": "Ce graphique indique le nombre moyen de séismes par an dans le monde, selon leur magnitude. Que montre-t-il ?",
+    "figure": {
+      "kind": "bar",
+      "title": "Nombre moyen de séismes par an dans le monde",
+      "x": { "label": "Magnitude" },
+      "y": { "label": "Nombre de séismes par an" },
+      "points": [["5 à 5,9", 1300], ["6 à 6,9", 130], ["7 à 7,9", 15], ["8 et plus", 1]]
+    },
+    "choices": [
+      "Plus la magnitude est forte, plus les séismes sont fréquents",
+      "Plus la magnitude est forte, plus les séismes sont rares",
+      "Il y a autant de séismes pour chaque magnitude",
+      "Il n'y a jamais de séisme de magnitude 8 ou plus"
+    ],
+    "answer": 1,
+    "why": [
+      "C'est l'inverse : les barres diminuent quand la magnitude augmente.",
+      "",
+      "Non : les barres n'ont pas du tout la même hauteur.",
+      "Non : il y en a en moyenne environ un par an."
+    ],
+    "explanation": "On passe d'environ 1 300 séismes par an de magnitude 5 à environ 1 seul de magnitude 8 ou plus. Les séismes très puissants sont donc beaucoup plus rares que les séismes modérés."
+  },
+  {
+    "id": "c5-019", "chapter": 5, "level": 1, "type": "qcm", "skill": "document",
+    "prompt": "D'après le tableau, lequel de ces séismes a libéré le moins d'énergie ?",
+    "figure": {
+      "kind": "table",
+      "headers": ["Séisme", "Date", "Magnitude"],
+      "rows": [
+        ["Japon (Tohoku)", "11 mars 2011", "9,0"],
+        ["Haïti", "12 janvier 2010", "7,0"],
+        ["Turquie et Syrie", "6 février 2023", "7,8"],
+        ["Le Teil (Ardèche, France)", "11 novembre 2019", "4,9"]
+      ]
+    },
+    "choices": [
+      "Le séisme du Japon",
+      "Le séisme d'Haïti",
+      "Le séisme de Turquie et Syrie",
+      "Le séisme du Teil"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : c'est lui qui a la plus forte magnitude, donc le plus d'énergie.",
+      "Non : sa magnitude (7,0) est plus forte que celle du Teil.",
+      "Non : sa magnitude (7,8) est plus forte que celle du Teil.",
+      ""
+    ],
+    "explanation": "La magnitude mesure l'énergie libérée : la plus petite magnitude (4,9, au Teil) correspond au séisme le moins énergétique. Il a quand même causé des dégâts, car le foyer était très peu profond."
+  },
+  {
+    "id": "c5-020", "chapter": 5, "level": 3, "type": "qcm", "skill": "document",
+    "prompt": "Lis le document. Pourquoi la ville B a-t-elle subi beaucoup plus de dégâts que la ville A ?",
+    "figure": {
+      "kind": "doc",
+      "text": "Séisme fictif de magnitude 6,5. Les villes A et B sont toutes les deux à 20 km de l'épicentre et comptent chacune environ 50 000 habitants. Dans la ville A, la plupart des bâtiments respectent les normes parasismiques et les habitants font un exercice d'alerte chaque année. Dans la ville B, beaucoup de maisons sont en briques non renforcées et aucun exercice n'est organisé. Bilan : quelques fissures dans la ville A ; de nombreux immeubles effondrés dans la ville B."
+    },
+    "choices": [
+      "Parce que la magnitude était plus forte dans la ville B",
+      "Parce que la ville B était plus proche de l'épicentre",
+      "Parce que la ville B est plus vulnérable : ses bâtiments résistent mal et la population n'est pas préparée",
+      "Parce que la ville B a plus d'habitants que la ville A"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : un séisme n'a qu'une seule magnitude, la même pour les deux villes.",
+      "Non : le document indique que les deux villes sont à la même distance.",
+      "",
+      "Non : le document indique qu'elles ont environ le même nombre d'habitants."
+    ],
+    "explanation": "L'aléa et le nombre d'habitants sont les mêmes ; seule la vulnérabilité change. Des bâtiments non parasismiques et une population non préparée augmentent les dégâts : la prévention réduit donc le risque."
+  },
+  {
+    "id": "c5-021", "chapter": 5, "level": 2, "type": "qcm", "skill": "schema",
+    "prompt": "Dans un schéma fonctionnel du risque sismique, quelle relation fléchée est correcte ?",
+    "choices": [
+      "Aléa sismique + enjeux → risque sismique",
+      "Risque sismique → aléa sismique",
+      "Enjeux → séisme",
+      "Magnitude → nombre d'habitants"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : la flèche est dans le mauvais sens, c'est l'aléa qui contribue au risque.",
+      "Non : les habitants et les bâtiments ne provoquent pas les séismes.",
+      "Non : la magnitude ne change pas le nombre d'habitants."
+    ],
+    "explanation": "Le risque naît de la rencontre entre un aléa (la possibilité d'un séisme) et des enjeux (personnes, bâtiments). Dans un schéma fonctionnel, chaque flèche se lit « entraîne » ou « contribue à »."
+  },
+  {
+    "id": "c5-022", "chapter": 5, "level": 3, "type": "qcm", "skill": "raisonnement",
+    "prompt": "Pour modéliser un séisme, on tord lentement une planchette de bois jusqu'à ce qu'elle casse d'un coup, en faisant vibrer la table. Quelle est une limite de ce modèle ?",
+    "choices": [
+      "La planchette casse brutalement, comme les roches au foyer",
+      "Dans la réalité, les roches se déforment pendant des années, sous terre, et pas en quelques secondes",
+      "Les vibrations de la table représentent les ondes sismiques",
+      "Le modèle montre qu'une rupture libère de l'énergie"
+    ],
+    "answer": 1,
+    "why": [
+      "C'est un point commun entre le modèle et la réalité, pas une limite.",
+      "",
+      "C'est ce que le modèle représente bien, pas une limite.",
+      "C'est justement ce que le modèle permet de comprendre."
+    ],
+    "explanation": "Un modèle simplifie la réalité. Ici, les échelles de temps et de taille sont très différentes : les vraies roches se déforment pendant des années, en profondeur, sur des kilomètres de faille."
+  },
+  {
+    "id": "c5-023", "chapter": 5, "level": 1, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : l'épicentre d'un séisme se trouve en profondeur, à l'endroit où les roches cassent.",
+    "vrai": false,
+    "explanation": "Faux : l'endroit en profondeur où les roches cassent est le foyer. L'épicentre est le point de la surface situé juste au-dessus."
+  },
+  {
+    "id": "c5-024", "chapter": 5, "level": 1, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : lors d'un séisme, des ondes sismiques partent du foyer dans toutes les directions.",
+    "vrai": true,
+    "explanation": "Vrai : les vibrations se propagent dans toutes les directions à partir du foyer. Ce sont ces ondes sismiques qui font trembler le sol et que les sismographes enregistrent."
+  },
+  {
+    "id": "c5-025", "chapter": 5, "level": 2, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : aujourd'hui, les scientifiques savent prévoir le jour et l'heure d'un séisme.",
+    "vrai": false,
+    "explanation": "Faux : on connaît les régions à risque, mais on ne sait pas prévoir la date d'un séisme. C'est pourquoi on mise sur la prévention : constructions parasismiques et exercices."
+  },
+  {
+    "id": "c5-026", "chapter": 5, "level": 2, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : deux séismes de même magnitude peuvent provoquer des dégâts très différents.",
+    "vrai": true,
+    "explanation": "Vrai : les dégâts dépendent aussi de la profondeur du foyer, de la distance aux villes, du nombre d'habitants et de la qualité des constructions."
+  },
+  {
+    "id": "c5-027", "chapter": 5, "level": 1, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : il n'y a jamais de séisme en France métropolitaine.",
+    "vrai": false,
+    "explanation": "Faux : la France métropolitaine connaît des séismes, surtout dans les Alpes, les Pyrénées et la vallée du Rhône. En 2019, un séisme de magnitude 4,9 a endommagé le village du Teil, en Ardèche."
+  },
+  {
+    "id": "c5-028", "chapter": 5, "level": 2, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : un tsunami peut traverser un océan et frapper des côtes situées à des milliers de kilomètres de l'épicentre.",
+    "vrai": true,
+    "explanation": "Vrai : en 2004, le tsunami provoqué par le séisme de Sumatra a traversé l'océan Indien et touché jusqu'aux côtes de l'Afrique de l'Est."
+  },
+  {
+    "id": "c5-029", "chapter": 5, "level": 2, "type": "vf", "skill": "raisonnement",
+    "prompt": "Vrai ou faux : dans le modèle où l'on tord une planchette de bois jusqu'à ce qu'elle casse, la cassure représente la rupture des roches le long d'une faille.",
+    "vrai": true,
+    "explanation": "Vrai : la planchette représente les roches, la force des mains représente les forces exercées par le mouvement des plaques, et la cassure représente la rupture au foyer, le long d'une faille."
+  },
+  {
+    "id": "c5-030", "chapter": 5, "level": 3, "type": "vf", "skill": "connaissance",
+    "prompt": "Vrai ou faux : si la magnitude d'un séisme augmente de 2, l'énergie libérée est multipliée par 2.",
+    "vrai": false,
+    "explanation": "Faux : à chaque fois que la magnitude augmente de 1, l'énergie est multipliée par environ 30. Avec +2, elle est donc multipliée par environ 30 × 30, soit près de 1 000."
+  },
+  {
+    "id": "c5-031", "chapter": 5, "level": 1, "type": "ordre", "skill": "schema",
+    "prompt": "Remets dans l'ordre les étapes d'un séisme.",
+    "steps": [
+      "Les roches subissent des forces pendant de longues années",
+      "Les roches se déforment puis cassent brutalement au foyer",
+      "Des ondes sismiques partent du foyer dans toutes les directions",
+      "Les ondes arrivent à la surface et le sol tremble"
+    ],
+    "explanation": "Le mouvement des plaques déforme lentement les roches. Quand elles ne résistent plus, elles cassent d'un coup au foyer et l'énergie libérée se propage en ondes jusqu'à la surface."
+  },
+  {
+    "id": "c5-032", "chapter": 5, "level": 2, "type": "ordre", "skill": "connaissance",
+    "prompt": "Remets dans l'ordre : du séisme jusqu'au calcul de sa magnitude.",
+    "steps": [
+      "Les roches cassent au foyer",
+      "Les ondes sismiques se propagent à travers les roches",
+      "Le sismographe d'une station enregistre les vibrations",
+      "Les scientifiques étudient le sismogramme pour calculer la magnitude"
+    ],
+    "explanation": "Les ondes voyagent du foyer jusqu'aux stations sismiques. Le sismographe produit un sismogramme, que les scientifiques analysent pour calculer la magnitude."
+  },
+  {
+    "id": "c5-033", "chapter": 5, "level": 1, "type": "ordre", "skill": "connaissance",
+    "prompt": "Ton collège fait un exercice d'alerte séisme. Remets les consignes dans l'ordre.",
+    "steps": [
+      "S'abriter sous une table solide en protégeant sa tête",
+      "Attendre la fin des secousses",
+      "Sortir calmement, sans prendre l'ascenseur",
+      "Rejoindre la zone de rassemblement, loin des bâtiments"
+    ],
+    "explanation": "Pendant les secousses, on se protège sur place. Une fois les secousses terminées, on évacue calmement et on s'éloigne des bâtiments, qui pourraient s'effondrer lors d'une réplique."
+  },
+  {
+    "id": "c5-034", "chapter": 5, "level": 3, "type": "ordre", "skill": "connaissance",
+    "prompt": "Remets dans l'ordre les étapes de la formation d'un tsunami.",
+    "steps": [
+      "Un séisme se produit sous le fond de l'océan",
+      "Le fond marin se soulève brutalement",
+      "Toute l'eau située au-dessus est soulevée",
+      "Des vagues se propagent très vite à travers l'océan",
+      "Près des côtes, les vagues ralentissent et deviennent beaucoup plus hautes"
+    ],
+    "explanation": "Le mouvement brutal du fond soulève l'eau, qui forme des vagues très rapides au large. Quand la profondeur diminue près des côtes, elles ralentissent et leur hauteur augmente fortement."
+  },
+  {
+    "id": "c5-035", "chapter": 5, "level": 2, "type": "raisonnement", "skill": "graphique",
+    "prompt": "Le graphique montre l'intensité ressentie en différents lieux lors d'un séisme fictif. Complète le raisonnement.",
+    "figure": {
+      "kind": "line",
+      "title": "Intensité ressentie selon la distance à l'épicentre (séisme fictif)",
+      "x": { "label": "Distance à l'épicentre", "unit": "km" },
+      "y": { "label": "Intensité (échelle EMS)" },
+      "points": [[0, 8], [20, 7], [40, 6], [60, 5], [100, 4], [150, 3]]
+    },
+    "vois": "l'intensité passe de 8 à l'épicentre à 3 à 150 km de l'épicentre",
+    "sais": "l'intensité décrit les effets du séisme sur les personnes et les bâtiments",
+    "choices": [
+      "la magnitude du séisme diminue quand on s'éloigne de l'épicentre",
+      "à 150 km de l'épicentre, il n'y a pas eu de séisme",
+      "les effets du séisme sont plus forts près de l'épicentre et diminuent quand on s'en éloigne",
+      "le foyer de ce séisme se trouve à 150 km de profondeur"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : un séisme n'a qu'une magnitude ; c'est l'intensité qui varie selon le lieu.",
+      "Non : le séisme a été ressenti, avec une intensité de 3.",
+      "",
+      "Non : le graphique donne des distances en surface, pas la profondeur du foyer."
+    ],
+    "explanation": "Je vois que l'intensité diminue avec la distance, or l'intensité mesure les effets du séisme, donc ces effets s'atténuent en s'éloignant de l'épicentre. Attention à ne pas confondre avec la magnitude, qui est unique."
+  },
+  {
+    "id": "c5-036", "chapter": 5, "level": 2, "type": "raisonnement", "skill": "document",
+    "prompt": "Le tableau compare l'activité sismique de quatre régions. Complète le raisonnement.",
+    "figure": {
+      "kind": "table",
+      "headers": ["Région", "Sur une limite de plaques ?", "Séismes"],
+      "rows": [
+        ["Japon", "Oui", "Très nombreux"],
+        ["Chili", "Oui", "Très nombreux"],
+        ["Islande", "Oui", "Nombreux"],
+        ["Centre de l'Australie", "Non", "Rares"]
+      ]
+    },
+    "vois": "les régions situées sur une limite de plaques ont de nombreux séismes, alors qu'ils sont rares au centre de l'Australie",
+    "sais": "aux limites des plaques, les plaques bougent les unes par rapport aux autres, ce qui déforme et casse les roches",
+    "choices": [
+      "il n'y a jamais aucun séisme au milieu d'une plaque",
+      "les séismes sont surtout dus aux mouvements des plaques à leurs limites",
+      "les séismes fabriquent les limites des plaques",
+      "l'Australie ne se trouve sur aucune plaque"
+    ],
+    "answer": 1,
+    "why": [
+      "Trop général : le tableau dit « rares », pas « jamais ».",
+      "",
+      "Non : c'est l'inverse, le mouvement des plaques provoque les séismes.",
+      "Non : toute la surface de la Terre fait partie d'une plaque ; l'Australie est au milieu de la sienne."
+    ],
+    "explanation": "Je vois que les séismes sont nombreux aux limites de plaques, or c'est là que les plaques bougent les unes par rapport aux autres, donc les séismes s'expliquent surtout par ces mouvements."
+  },
+  {
+    "id": "c5-037", "chapter": 5, "level": 1, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "Un sismographe installé à Paris a enregistré un séisme. Complète le raisonnement.",
+    "vois": "un sismographe installé à Paris a enregistré un séisme qui s'est produit au Japon",
+    "sais": "les ondes sismiques se propagent dans toutes les directions à travers la Terre",
+    "choices": [
+      "un séisme s'est aussi produit à Paris",
+      "Paris se trouve sur une limite de plaques",
+      "les habitants de Paris ont fortement ressenti le séisme",
+      "les ondes d'un fort séisme peuvent parcourir des milliers de kilomètres"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : le sismographe a enregistré les ondes venues du Japon.",
+      "Non : ce n'est pas le cas, et ce n'est pas nécessaire pour enregistrer un séisme lointain.",
+      "Non : un sismographe détecte des vibrations bien trop faibles pour être senties.",
+      ""
+    ],
+    "explanation": "Je vois que Paris a enregistré un séisme japonais, or les ondes se propagent dans toute la Terre, donc elles peuvent voyager très loin. C'est grâce à ce réseau mondial de stations qu'on étudie tous les séismes."
+  },
+  {
+    "id": "c5-038", "chapter": 5, "level": 1, "type": "raisonnement", "skill": "document",
+    "prompt": "Lis le document sur deux zones touchées par le même séisme fictif. Complète le raisonnement.",
+    "figure": {
+      "kind": "doc",
+      "text": "Un même séisme fictif secoue deux zones avec la même intensité. Zone 1 : une région presque déserte, avec trois fermes isolées. Zone 2 : une grande ville d'un million d'habitants, avec des écoles, des hôpitaux et des usines."
+    },
+    "vois": "l'aléa est le même dans les deux zones, mais la zone 2 compte beaucoup plus d'habitants et de bâtiments",
+    "sais": "le risque sismique dépend de l'aléa et des enjeux",
+    "choices": [
+      "le risque sismique est plus élevé dans la zone 2",
+      "le risque sismique est le même dans les deux zones",
+      "la magnitude est plus forte dans la zone 2",
+      "il n'y a aucun risque dans la zone 1"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : l'aléa est le même, mais les enjeux sont très différents.",
+      "Non : il s'agit du même séisme, donc de la même magnitude.",
+      "Trop fort : il y a peu d'enjeux, mais les fermes et leurs habitants peuvent être touchés."
+    ],
+    "explanation": "Je vois que l'aléa est identique mais que les enjeux sont bien plus nombreux en zone 2, or le risque dépend de l'aléa et des enjeux, donc le risque y est plus élevé."
+  },
+  {
+    "id": "c5-039", "chapter": 5, "level": 3, "type": "raisonnement", "skill": "graphique",
+    "prompt": "Après un séisme fictif, on a compté la part des bâtiments endommagés selon leur type de construction. Complète le raisonnement.",
+    "figure": {
+      "kind": "bar",
+      "title": "Bâtiments endommagés selon le type de construction (séisme fictif)",
+      "x": { "label": "Type de construction" },
+      "y": { "label": "Bâtiments endommagés", "unit": "%" },
+      "points": [["Briques non renforcées", 60], ["Béton sans normes", 35], ["Béton parasismique", 5]]
+    },
+    "vois": "60 % des maisons en briques non renforcées sont endommagées, contre seulement 5 % des bâtiments parasismiques",
+    "sais": "la vulnérabilité d'un bâtiment dépend de sa capacité à résister aux secousses",
+    "choices": [
+      "les constructions parasismiques empêchent les séismes de se produire",
+      "les bâtiments parasismiques ne subissent jamais aucun dégât",
+      "le séisme a été moins fort sous les bâtiments parasismiques",
+      "les constructions parasismiques réduisent la vulnérabilité, donc le risque sismique"
+    ],
+    "answer": 3,
+    "why": [
+      "Non : aucune construction ne peut empêcher un séisme.",
+      "Trop général : 5 % d'entre eux ont quand même été endommagés.",
+      "Non : tous ces bâtiments ont subi le même séisme ; ils y ont résisté différemment.",
+      ""
+    ],
+    "explanation": "Je vois que les bâtiments parasismiques sont beaucoup moins endommagés, or la vulnérabilité dépend de la résistance des bâtiments, donc ces constructions réduisent la vulnérabilité et le risque."
+  },
+  {
+    "id": "c5-040", "chapter": 5, "level": 3, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "Lucie fait l'hypothèse que les séismes se produisent au hasard sur la Terre. Pour la tester, elle place sur une carte du monde tous les épicentres d'une année. Complète le raisonnement.",
+    "vois": "les épicentres forment des bandes étroites qui suivent les limites des plaques",
+    "sais": "si les séismes se produisaient au hasard, ils seraient répartis un peu partout sur la carte",
+    "choices": [
+      "l'hypothèse de Lucie est validée",
+      "les séismes ne se produisent que dans les océans",
+      "l'hypothèse de Lucie est réfutée : les séismes ne sont pas répartis au hasard",
+      "les séismes créent les limites des plaques"
+    ],
+    "answer": 2,
+    "why": [
+      "Non : la carte montre au contraire une répartition organisée.",
+      "Non : beaucoup de bandes de séismes traversent les continents, comme l'Himalaya ou les Andes.",
+      "",
+      "Non : c'est le mouvement des plaques qui provoque les séismes, pas l'inverse."
+    ],
+    "explanation": "Une hypothèse se teste en comparant ce qu'elle prévoit avec ce qu'on observe. Ici, la répartition observée ne correspond pas à du hasard : l'hypothèse est rejetée."
+  },
+  {
+    "id": "c5-041", "chapter": 5, "level": 2, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "Au Japon, une région où les séismes sont fréquents, on observe ce qui suit. Complète le raisonnement.",
+    "vois": "au Japon, les élèves font plusieurs exercices d'alerte séisme par an et les immeubles récents sont parasismiques",
+    "sais": "on ne peut pas prévoir la date d'un séisme",
+    "choices": [
+      "le Japon sait prévoir la date des séismes",
+      "le Japon mise sur la prévention pour réduire le risque sismique",
+      "les exercices empêchent les séismes de se produire",
+      "l'aléa sismique est faible au Japon"
+    ],
+    "answer": 1,
+    "why": [
+      "Non : personne ne sait prévoir la date d'un séisme.",
+      "",
+      "Non : les exercices préparent la population, ils n'agissent pas sur les séismes.",
+      "Non : au contraire, le Japon est une des régions les plus sismiques du monde."
+    ],
+    "explanation": "Je vois que le Japon prépare sa population et ses bâtiments, or on ne peut pas prévoir les séismes, donc il réduit le risque par la prévention : on agit sur la vulnérabilité, puisqu'on ne peut pas agir sur l'aléa."
+  },
+  {
+    "id": "c5-042", "chapter": 5, "level": 1, "type": "raisonnement", "skill": "raisonnement",
+    "prompt": "Un séisme de magnitude 8 vient de se produire sous l'océan, près d'une côte habitée. Complète le raisonnement.",
+    "vois": "un séisme de magnitude 8 s'est produit sous le fond de l'océan, près d'une côte",
+    "sais": "un séisme sous la mer peut soulever brutalement le fond et l'eau au-dessus, ce qui forme un tsunami",
+    "choices": [
+      "un tsunami risque d'atteindre la côte : il faut s'éloigner du rivage et monter en hauteur",
+      "la côte ne risque rien, puisque le séisme s'est produit en mer",
+      "il faut aller sur la plage pour observer les vagues",
+      "un tsunami va forcément frapper toutes les côtes du monde"
+    ],
+    "answer": 0,
+    "why": [
+      "",
+      "Non : c'est justement un séisme en mer qui peut provoquer un tsunami.",
+      "Dangereux : les vagues d'un tsunami arrivent vite et vont loin dans les terres.",
+      "Trop général : un tsunami touche surtout les côtes de l'océan concerné."
+    ],
+    "explanation": "Je vois qu'un fort séisme s'est produit sous la mer, or cela peut déclencher un tsunami, donc il faut s'éloigner du rivage et gagner des hauteurs sans attendre."
+  }
+]

@@ -1,0 +1,846 @@
+[
+  {
+    "id": "c1-001",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "De quoi les organes d'un animal ont-ils besoin en permanence pour fonctionner ?",
+    "choices": [
+      "De nutriments et de dioxygène",
+      "D'aliments non digérés et de dioxyde de carbone",
+      "D'eau et de dioxyde de carbone seulement",
+      "D'urine et de dioxygène"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : les cellules des organes utilisent les nutriments et le dioxygène.",
+      "Les aliments doivent d'abord être digérés, et le dioxyde de carbone est un déchet.",
+      "Le dioxyde de carbone est un déchet rejeté par les cellules, pas un besoin.",
+      "L'urine est un liquide de déchets fabriqué par les reins."
+    ],
+    "explanation": "Tous les organes ont besoin de nutriments (issus de la digestion) et de dioxygène (prélevé par les organes respiratoires). Le sang les leur apporte en permanence."
+  },
+  {
+    "id": "c1-002",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Où la digestion des aliments commence-t-elle ?",
+    "choices": [
+      "Dans l'estomac",
+      "Dans l'intestin grêle",
+      "Dans la bouche",
+      "Dans le gros intestin"
+    ],
+    "answer": 2,
+    "why": [
+      "L'estomac continue la digestion, mais elle a déjà commencé avant.",
+      "La digestion s'y termine, elle n'y commence pas.",
+      "Oui : les dents broient les aliments et la salive commence à les transformer.",
+      "Les aliments y arrivent quand la digestion est presque terminée."
+    ],
+    "explanation": "La digestion commence dans la bouche : les dents découpent les aliments et la salive commence à transformer l'amidon. Elle continue dans l'estomac puis se termine dans l'intestin grêle."
+  },
+  {
+    "id": "c1-003",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Dans quel organe les nutriments passent-ils du tube digestif vers le sang ?",
+    "choices": [
+      "L'estomac",
+      "L'œsophage",
+      "Le gros intestin",
+      "L'intestin grêle"
+    ],
+    "answer": 3,
+    "why": [
+      "Dans l'estomac, les aliments ne sont pas encore assez transformés en nutriments.",
+      "L'œsophage est un simple tuyau qui conduit les aliments vers l'estomac.",
+      "Il reçoit surtout les restes non digérés, qui formeront les selles.",
+      "Oui : c'est le lieu de l'absorption des nutriments."
+    ],
+    "explanation": "Le passage des nutriments dans le sang s'appelle l'absorption. Il se fait à travers la paroi de l'intestin grêle."
+  },
+  {
+    "id": "c1-004",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Qu'est-ce qu'un nutriment ?",
+    "choices": [
+      "Un aliment tel qu'on le mange, par exemple une pomme",
+      "Une petite molécule issue de la digestion, qui peut passer dans le sang",
+      "Un déchet rejeté dans les selles",
+      "Un gaz rejeté par les poumons"
+    ],
+    "answer": 1,
+    "why": [
+      "Un aliment est trop gros pour passer dans le sang : il doit d'abord être digéré.",
+      "Oui : la digestion transforme les aliments en nutriments.",
+      "Les selles contiennent ce qui n'a pas été digéré ni absorbé.",
+      "Les poumons rejettent du dioxyde de carbone, qui est un déchet."
+    ],
+    "explanation": "Les nutriments sont les petites molécules obtenues par la digestion des aliments, comme le glucose. Ils sont assez petits pour passer dans le sang."
+  },
+  {
+    "id": "c1-005",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel organe permet à un poisson de prélever le dioxygène dissous dans l'eau ?",
+    "choices": [
+      "Les poumons",
+      "Les trachées",
+      "Les branchies",
+      "L'estomac"
+    ],
+    "answer": 2,
+    "why": [
+      "Les poumons prélèvent le dioxygène de l'air, pas de l'eau.",
+      "Les trachées sont les organes respiratoires des insectes.",
+      "Oui : l'eau passe sur les branchies, qui prélèvent le dioxygène dissous.",
+      "L'estomac fait partie de l'appareil digestif."
+    ],
+    "explanation": "Les branchies sont adaptées à la respiration dans l'eau : elles prélèvent le dioxygène dissous et rejettent le dioxyde de carbone dans l'eau."
+  },
+  {
+    "id": "c1-006",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel est le rôle des reins ?",
+    "choices": [
+      "Filtrer le sang et en retirer des déchets, qui forment l'urine",
+      "Digérer les aliments avant l'intestin",
+      "Fabriquer le sang",
+      "Prélever le dioxygène de l'air"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : c'est l'excrétion.",
+      "Les reins ne font pas partie de l'appareil digestif.",
+      "Les reins nettoient le sang, ils ne le fabriquent pas.",
+      "C'est le rôle des poumons."
+    ],
+    "explanation": "Les cellules rejettent des déchets dans le sang. Les reins filtrent le sang, retirent une partie de ces déchets et les éliminent dans l'urine : c'est l'excrétion."
+  },
+  {
+    "id": "c1-007",
+    "chapter": 1,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel est le rôle des enzymes contenues dans les sucs digestifs ?",
+    "choices": [
+      "Elles poussent les aliments le long du tube digestif",
+      "Elles transportent les nutriments dans le sang",
+      "Elles fabriquent les aliments dans l'estomac",
+      "Elles découpent les grosses molécules des aliments en nutriments"
+    ],
+    "answer": 3,
+    "why": [
+      "Ce sont les muscles de la paroi du tube digestif qui font avancer les aliments.",
+      "C'est le sang qui transporte les nutriments.",
+      "Les aliments viennent de l'extérieur, le corps ne les fabrique pas.",
+      "Oui : c'est la transformation chimique des aliments."
+    ],
+    "explanation": "Les sucs digestifs (salive, suc gastrique, suc intestinal…) contiennent des enzymes. Elles transforment les grosses molécules des aliments en petites molécules : les nutriments."
+  },
+  {
+    "id": "c1-008",
+    "chapter": 1,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "La paroi de l'intestin grêle est couverte de villosités. À quoi servent-elles ?",
+    "choices": [
+      "À broyer les aliments",
+      "À augmenter la surface d'échange entre l'intestin et le sang",
+      "À fabriquer le suc gastrique",
+      "À empêcher les nutriments de passer dans le sang"
+    ],
+    "answer": 1,
+    "why": [
+      "Le broyage se fait surtout dans la bouche, grâce aux dents.",
+      "Oui : plus la surface est grande, plus l'absorption est efficace.",
+      "Le suc gastrique est fabriqué par l'estomac.",
+      "C'est l'inverse : elles facilitent le passage des nutriments."
+    ],
+    "explanation": "Les villosités intestinales sont de minuscules replis très nombreux. Elles donnent à l'intestin grêle une très grande surface d'échange, à paroi fine et riche en vaisseaux sanguins : l'absorption est donc très efficace."
+  },
+  {
+    "id": "c1-009",
+    "chapter": 1,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel est le rôle du cœur dans la circulation sanguine ?",
+    "choices": [
+      "Il fabrique le sang",
+      "Il est une pompe qui met le sang en mouvement dans les vaisseaux",
+      "Il transforme le dioxyde de carbone en dioxygène",
+      "Il filtre le sang pour fabriquer l'urine"
+    ],
+    "answer": 1,
+    "why": [
+      "Idée fausse fréquente : le cœur ne fabrique pas le sang, il le fait circuler.",
+      "Oui : en se contractant, il propulse le sang dans les vaisseaux.",
+      "Aucun organe ne fait cela chez l'animal ; les échanges gazeux ont lieu dans les poumons.",
+      "C'est le rôle des reins."
+    ],
+    "explanation": "Le cœur est un muscle creux qui se contracte régulièrement. Il agit comme une pompe et fait circuler le sang dans les vaisseaux jusqu'à tous les organes."
+  },
+  {
+    "id": "c1-010",
+    "chapter": 1,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Que se passe-t-il dans les alvéoles pulmonaires ?",
+    "choices": [
+      "Les aliments sont digérés",
+      "Le sang est fabriqué",
+      "L'air est transformé en nutriments",
+      "Le dioxygène passe de l'air dans le sang et le dioxyde de carbone passe du sang dans l'air"
+    ],
+    "answer": 3,
+    "why": [
+      "La digestion a lieu dans le tube digestif.",
+      "Les poumons ne fabriquent pas le sang.",
+      "Les nutriments viennent de la digestion des aliments, pas de l'air.",
+      "Oui : ce sont les échanges gazeux respiratoires."
+    ],
+    "explanation": "Les alvéoles pulmonaires sont de minuscules sacs à paroi très fine, entourés de vaisseaux sanguins. C'est là que se font les échanges gazeux : le sang s'enrichit en dioxygène et se débarrasse du dioxyde de carbone."
+  },
+  {
+    "id": "c1-011",
+    "chapter": 1,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Le criquet est un insecte qui vit dans l'air. Comment le dioxygène arrive-t-il jusqu'à ses organes ?",
+    "choices": [
+      "Par des trachées, des tubes qui s'ouvrent sur les côtés du corps",
+      "Par des branchies situées sous la tête",
+      "Par des poumons comme les nôtres",
+      "Par la bouche, avec la nourriture"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : l'air entre par de petits orifices et circule dans les trachées.",
+      "Les branchies servent à respirer dans l'eau.",
+      "Les insectes n'ont pas de poumons.",
+      "La bouche sert à se nourrir ; l'air entre par d'autres orifices."
+    ],
+    "explanation": "Les insectes respirent grâce à des trachées : un réseau de petits tubes ramifiés dans tout le corps, qui s'ouvrent à l'extérieur par des orifices sur les côtés du corps."
+  },
+  {
+    "id": "c1-012",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pour observer une coupe d'intestin grêle au microscope, tu utilises un oculaire ×10 et un objectif ×10. Quel est le grossissement ?",
+    "choices": [
+      "×20",
+      "×10",
+      "×100",
+      "×1 000"
+    ],
+    "answer": 2,
+    "why": [
+      "On ne fait pas une addition, mais une multiplication.",
+      "C'est seulement le grossissement de l'oculaire (ou de l'objectif).",
+      "Oui : 10 × 10 = 100.",
+      "Il faudrait un objectif ×100 pour obtenir ×1 000."
+    ],
+    "explanation": "Grossissement du microscope = grossissement de l'oculaire × grossissement de l'objectif. Ici 10 × 10 = ×100. On l'indique sur le dessin d'observation."
+  },
+  {
+    "id": "c1-013",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "On place de l'amidon avec de la salive dans un tube à 37 °C. D'après le graphique, quelle quantité d'amidon reste-t-il au bout de 10 minutes ?",
+    "choices": [
+      "4 g/L",
+      "10 g/L",
+      "7 g/L",
+      "2 g/L"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : on lit 4 g/L en face de 10 min.",
+      "C'est la quantité au départ (0 min).",
+      "C'est la quantité à 5 min.",
+      "C'est la quantité à 15 min."
+    ],
+    "figure": {
+      "kind": "line",
+      "title": "Quantité d'amidon dans un tube contenant de la salive (37 °C)",
+      "x": { "label": "Temps", "unit": "min" },
+      "y": { "label": "Amidon", "unit": "g/L" },
+      "points": [[0, 10], [5, 7], [10, 4], [15, 2], [20, 1], [25, 0]]
+    },
+    "explanation": "On repère 10 min sur l'axe horizontal, on monte jusqu'à la courbe puis on lit la valeur sur l'axe vertical : 4 g/L. La quantité d'amidon diminue car la salive le transforme."
+  },
+  {
+    "id": "c1-014",
+    "chapter": 1,
+    "level": 2,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "D'après le tableau, quel organe respiratoire possèdent les animaux qui vivent dans l'eau ?",
+    "choices": [
+      "Des poumons",
+      "Des trachées",
+      "Des branchies",
+      "La peau uniquement"
+    ],
+    "answer": 2,
+    "why": [
+      "Dans le tableau, les poumons appartiennent aux animaux qui vivent dans l'air.",
+      "Le criquet, qui a des trachées, vit dans l'air.",
+      "Oui : la truite et la moule, qui vivent dans l'eau, ont des branchies.",
+      "La peau n'apparaît pas dans ce tableau."
+    ],
+    "figure": {
+      "kind": "table",
+      "headers": ["Animal", "Milieu de vie", "Organe respiratoire"],
+      "rows": [
+        ["Truite", "Eau", "Branchies"],
+        ["Lapin", "Air", "Poumons"],
+        ["Criquet", "Air", "Trachées"],
+        ["Moule", "Eau", "Branchies"],
+        ["Pigeon", "Air", "Poumons"]
+      ]
+    },
+    "explanation": "On sélectionne seulement les lignes « Eau » : la truite et la moule ont des branchies. Les organes respiratoires sont adaptés au milieu de vie : branchies dans l'eau, poumons ou trachées dans l'air."
+  },
+  {
+    "id": "c1-015",
+    "chapter": 1,
+    "level": 2,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "On mesure le glucose dans le sang qui sort de l'intestin grêle, après un repas pris à 0 h. D'après le graphique, quand cette quantité est-elle la plus élevée ?",
+    "choices": [
+      "À 0 h, au moment du repas",
+      "4 h après le repas",
+      "2 h après le repas",
+      "1 h après le repas"
+    ],
+    "answer": 3,
+    "why": [
+      "À 0 h, la valeur est la plus basse : le repas n'est pas encore digéré.",
+      "À 4 h, la valeur est revenue à son niveau de départ.",
+      "À 2 h, la valeur a déjà commencé à baisser.",
+      "Oui : le sommet de la courbe est à 1 h (1,8 g/L)."
+    ],
+    "figure": {
+      "kind": "line",
+      "title": "Glucose dans le sang sortant de l'intestin grêle après un repas",
+      "x": { "label": "Temps après le repas", "unit": "h" },
+      "y": { "label": "Glucose", "unit": "g/L" },
+      "points": [[0, 1.0], [0.5, 1.4], [1, 1.8], [2, 1.4], [3, 1.1], [4, 1.0]]
+    },
+    "explanation": "Le point le plus haut de la courbe est à 1 h. Pendant ce temps, l'amidon du repas a été digéré en glucose, qui a été absorbé dans le sang au niveau de l'intestin grêle."
+  },
+  {
+    "id": "c1-016",
+    "chapter": 1,
+    "level": 3,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "D'après le document, quelles caractéristiques de l'intestin grêle facilitent le passage des nutriments dans le sang ?",
+    "choices": [
+      "Il contient des sucs digestifs qui transforment les aliments",
+      "Une très grande surface d'échange, une paroi très fine et de nombreux vaisseaux sanguins",
+      "Sa longueur seulement, car les aliments y restent longtemps",
+      "Ses muscles qui poussent les aliments vers le gros intestin"
+    ],
+    "answer": 1,
+    "why": [
+      "C'est vrai, mais cela concerne la digestion, pas le passage dans le sang, et ce n'est pas dans le document.",
+      "Oui : ce sont les trois informations utiles du document.",
+      "La longueur compte, mais le document insiste aussi sur les replis, les villosités, la paroi fine et les vaisseaux.",
+      "Le document ne parle pas des muscles."
+    ],
+    "figure": {
+      "kind": "doc",
+      "text": "L'intestin grêle mesure 6 à 7 mètres de long chez l'adulte. Sa paroi intérieure forme de nombreux replis, couverts de millions de petites saillies en forme de doigt : les villosités intestinales. Chaque villosité a une paroi très fine, formée d'une seule couche de cellules, et contient de nombreux petits vaisseaux sanguins. Grâce aux replis et aux villosités, la surface de contact entre le contenu de l'intestin et le sang est immense : elle est bien plus grande que la surface de la peau."
+    },
+    "explanation": "Il faut extraire du document seulement ce qui concerne le passage dans le sang : grande surface d'échange (replis, villosités), paroi très fine et nombreux vaisseaux sanguins. Ces trois caractéristiques rendent l'absorption efficace."
+  },
+  {
+    "id": "c1-017",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "D'après le tableau, quel gaz est beaucoup plus abondant dans l'air expiré que dans l'air inspiré ?",
+    "choices": [
+      "Le dioxygène",
+      "Le diazote",
+      "Aucune différence : les deux airs ont la même composition",
+      "Le dioxyde de carbone"
+    ],
+    "answer": 3,
+    "why": [
+      "Le dioxygène diminue : 21 % dans l'air inspiré, 16 % dans l'air expiré.",
+      "Le diazote reste à 78 % : il ne change pas.",
+      "Le tableau montre des différences pour deux des gaz.",
+      "Oui : il passe de 0,04 % à 4 %, soit 100 fois plus."
+    ],
+    "figure": {
+      "kind": "table",
+      "headers": ["Gaz", "Air inspiré (%)", "Air expiré (%)"],
+      "rows": [
+        ["Diazote", "78", "78"],
+        ["Dioxygène", "21", "16"],
+        ["Dioxyde de carbone", "0,04", "4"]
+      ]
+    },
+    "explanation": "L'air expiré contient moins de dioxygène et beaucoup plus de dioxyde de carbone que l'air inspiré. Dans les poumons, le sang a prélevé du dioxygène et rejeté du dioxyde de carbone."
+  },
+  {
+    "id": "c1-018",
+    "chapter": 1,
+    "level": 1,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "D'après le graphique, quelle est la partie la plus longue du tube digestif d'un adulte ?",
+    "choices": [
+      "L'œsophage",
+      "L'estomac",
+      "L'intestin grêle",
+      "Le gros intestin"
+    ],
+    "answer": 2,
+    "why": [
+      "L'œsophage mesure environ 0,25 m.",
+      "L'estomac mesure environ 0,25 m.",
+      "Oui : environ 6,5 m, la plus haute barre.",
+      "Le gros intestin mesure environ 1,5 m."
+    ],
+    "figure": {
+      "kind": "bar",
+      "title": "Longueur des parties du tube digestif d'un adulte",
+      "x": { "label": "Partie du tube digestif" },
+      "y": { "label": "Longueur", "unit": "m" },
+      "points": [["Œsophage", 0.25], ["Estomac", 0.25], ["Intestin grêle", 6.5], ["Gros intestin", 1.5]]
+    },
+    "explanation": "La barre la plus haute est celle de l'intestin grêle : environ 6,5 m. Cette grande longueur, avec les villosités, lui donne une très grande surface d'absorption."
+  },
+  {
+    "id": "c1-019",
+    "chapter": 1,
+    "level": 3,
+    "type": "qcm",
+    "skill": "raisonnement",
+    "prompt": "Pour montrer qu'un poisson consomme du dioxygène, on mesure le dioxygène dans un aquarium fermé contenant un poisson. Quel montage témoin faut-il préparer ?",
+    "choices": [
+      "Le même aquarium, dans les mêmes conditions, mais sans poisson",
+      "Le même aquarium avec deux poissons",
+      "Un aquarium sans poisson, avec une eau plus chaude",
+      "Le même aquarium avec le poisson, mais sans mesurer le dioxygène"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : une seule différence, la présence du poisson.",
+      "Le poisson est toujours là : on ne peut pas savoir ce qui se passe sans lui.",
+      "Deux choses changent (poisson et température) : on ne pourrait pas conclure.",
+      "Sans mesure, on n'a rien à comparer."
+    ],
+    "explanation": "Un témoin est identique à l'expérience sauf pour un seul facteur, ici la présence du poisson. Si le dioxygène baisse seulement quand le poisson est là, c'est bien lui qui le consomme."
+  },
+  {
+    "id": "c1-020",
+    "chapter": 1,
+    "level": 3,
+    "type": "qcm",
+    "skill": "raisonnement",
+    "prompt": "Léa se demande si la salive agit sur l'amidon du pain. Laquelle de ces phrases est une hypothèse qu'elle peut tester par une expérience ?",
+    "choices": [
+      "Est-ce que la salive agit sur l'amidon ?",
+      "La salive transforme l'amidon en molécules plus petites.",
+      "J'ai vu que le pain devient sucré quand je le mâche longtemps.",
+      "Il faut placer les tubes au bain-marie à 37 °C."
+    ],
+    "answer": 1,
+    "why": [
+      "C'est la question de départ, pas une hypothèse.",
+      "Oui : c'est une affirmation qu'une expérience peut valider ou invalider.",
+      "C'est une observation.",
+      "C'est une étape du protocole, pas une hypothèse."
+    ],
+    "explanation": "Une hypothèse est une réponse possible à la question, formulée comme une affirmation que l'on peut vérifier par une expérience. Ici, on la testera avec un tube amidon + salive et un tube témoin amidon + eau."
+  },
+  {
+    "id": "c1-021",
+    "chapter": 1,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : la digestion des aliments se fait uniquement dans l'estomac.",
+    "vrai": false,
+    "explanation": "Faux. La digestion commence dans la bouche (dents, salive), continue dans l'estomac et se termine dans l'intestin grêle, grâce à plusieurs sucs digestifs."
+  },
+  {
+    "id": "c1-022",
+    "chapter": 1,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : le sang transporte les nutriments et le dioxygène jusqu'à tous les organes.",
+    "vrai": true,
+    "explanation": "Vrai. Le sang circule dans tout le corps : il apporte nutriments et dioxygène aux organes, et emporte leurs déchets, comme le dioxyde de carbone."
+  },
+  {
+    "id": "c1-023",
+    "chapter": 1,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : le cœur fabrique le sang.",
+    "vrai": false,
+    "explanation": "Faux. Le cœur est une pompe musculaire qui fait circuler le sang. Le sang est fabriqué ailleurs, notamment dans la moelle des os."
+  },
+  {
+    "id": "c1-024",
+    "chapter": 1,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : dans les alvéoles pulmonaires, le dioxygène passe de l'air vers le sang.",
+    "vrai": true,
+    "explanation": "Vrai. L'air des alvéoles est riche en dioxygène : celui-ci traverse la paroi très fine des alvéoles et passe dans le sang. Le dioxyde de carbone fait le chemin inverse."
+  },
+  {
+    "id": "c1-025",
+    "chapter": 1,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : pendant la digestion, les aliments passent à l'intérieur du foie et du pancréas.",
+    "vrai": false,
+    "explanation": "Faux. Les aliments ne passent que dans le tube digestif. Le foie et le pancréas sont des glandes annexes : ils déversent leurs sucs dans l'intestin grêle, où les aliments les rencontrent."
+  },
+  {
+    "id": "c1-026",
+    "chapter": 1,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : un poisson et un criquet ont des organes respiratoires différents, mais tous les deux ont besoin de dioxygène.",
+    "vrai": true,
+    "explanation": "Vrai. Le poisson utilise des branchies et le criquet des trachées, mais tous deux prélèvent du dioxygène dans leur milieu et rejettent du dioxyde de carbone."
+  },
+  {
+    "id": "c1-027",
+    "chapter": 1,
+    "level": 2,
+    "type": "vf",
+    "skill": "schema",
+    "prompt": "Vrai ou faux : un dessin d'observation de villosités au microscope doit avoir un titre, des légendes alignées reliées par des traits tracés à la règle, et le grossissement.",
+    "vrai": true,
+    "explanation": "Vrai. Un dessin d'observation se fait au crayon, avec un titre, le grossissement utilisé et des légendes alignées, reliées par des traits à la règle qui ne se croisent pas."
+  },
+  {
+    "id": "c1-028",
+    "chapter": 1,
+    "level": 3,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : les restes d'aliments non digérés sont éliminés par les reins, dans l'urine.",
+    "vrai": false,
+    "explanation": "Faux. Les restes non digérés ne passent jamais dans le sang : ils traversent le gros intestin et sont rejetés dans les selles. Les reins, eux, retirent du sang les déchets produits par les cellules."
+  },
+  {
+    "id": "c1-029",
+    "chapter": 1,
+    "level": 1,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Range les organes dans l'ordre où les aliments les traversent.",
+    "steps": [
+      "Bouche",
+      "Œsophage",
+      "Estomac",
+      "Intestin grêle",
+      "Gros intestin"
+    ],
+    "explanation": "Les aliments passent par la bouche, l'œsophage, l'estomac, l'intestin grêle puis le gros intestin. Les restes non digérés sont rejetés par l'anus."
+  },
+  {
+    "id": "c1-030",
+    "chapter": 1,
+    "level": 2,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Range dans l'ordre le trajet du dioxygène, de l'air jusqu'au sang.",
+    "steps": [
+      "Entrée de l'air par le nez ou la bouche",
+      "Trachée",
+      "Bronches",
+      "Alvéoles pulmonaires",
+      "Passage dans le sang"
+    ],
+    "explanation": "L'air entre par le nez ou la bouche, descend par la trachée puis les bronches jusqu'aux alvéoles pulmonaires. Là, le dioxygène traverse la paroi et passe dans le sang."
+  },
+  {
+    "id": "c1-031",
+    "chapter": 1,
+    "level": 3,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Range dans l'ordre ce qui arrive à l'amidon d'un morceau de pain, jusqu'à son utilisation par un muscle.",
+    "steps": [
+      "Le pain est mâché dans la bouche",
+      "Les enzymes des sucs digestifs transforment l'amidon en glucose",
+      "Le glucose traverse la paroi de l'intestin grêle",
+      "Le sang transporte le glucose jusqu'au muscle",
+      "Les cellules du muscle utilisent le glucose avec du dioxygène"
+    ],
+    "explanation": "C'est le schéma fonctionnel de la nutrition : digestion (aliment → nutriment), absorption dans l'intestin grêle, transport par le sang, puis utilisation par les cellules avec du dioxygène."
+  },
+  {
+    "id": "c1-032",
+    "chapter": 1,
+    "level": 2,
+    "type": "ordre",
+    "skill": "raisonnement",
+    "prompt": "Range dans l'ordre les étapes de la démarche expérimentale utilisée pour étudier l'action de la salive.",
+    "steps": [
+      "Observer un fait et poser une question",
+      "Formuler une hypothèse",
+      "Réaliser une expérience avec un témoin",
+      "Interpréter les résultats et conclure"
+    ],
+    "explanation": "On part d'une observation et d'une question, on propose une hypothèse, on la teste par une expérience comparée à un témoin, puis on interprète les résultats pour valider ou non l'hypothèse."
+  },
+  {
+    "id": "c1-033",
+    "chapter": 1,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "On prépare deux tubes à 37 °C, puis on ajoute de l'eau iodée au bout de 20 minutes. Choisis la conclusion valide.",
+    "vois": "l'eau iodée devient bleu-noir dans le tube amidon + eau, mais pas dans le tube amidon + salive.",
+    "sais": "l'eau iodée devient bleu-noir en présence d'amidon.",
+    "choices": [
+      "la salive a fabriqué de l'amidon",
+      "toute la digestion se fait dans la bouche",
+      "la salive a transformé l'amidon",
+      "l'eau digère l'amidon"
+    ],
+    "answer": 2,
+    "why": [
+      "C'est l'inverse : il n'y a plus d'amidon dans le tube avec salive.",
+      "L'expérience ne parle que de la salive et de l'amidon ; la digestion continue dans l'estomac et l'intestin.",
+      "Oui : l'amidon a disparu seulement en présence de salive.",
+      "Dans le tube avec de l'eau, l'amidon est toujours là."
+    ],
+    "figure": {
+      "kind": "table",
+      "headers": ["Tube", "Contenu", "Couleur avec l'eau iodée"],
+      "rows": [
+        ["A", "Amidon + salive", "Orangé (pas de changement)"],
+        ["B (témoin)", "Amidon + eau", "Bleu-noir"]
+      ]
+    },
+    "explanation": "La seule différence entre les tubes est la salive. L'amidon a disparu seulement dans le tube A : la salive contient une enzyme qui transforme l'amidon."
+  },
+  {
+    "id": "c1-034",
+    "chapter": 1,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "graphique",
+    "prompt": "On mesure le dioxygène dissous dans un aquarium fermé contenant un poisson rouge. Choisis la conclusion valide.",
+    "vois": "la quantité de dioxygène dans l'eau diminue régulièrement, de 9 à 5,8 mg/L en 40 minutes.",
+    "sais": "les branchies prélèvent le dioxygène dissous dans l'eau.",
+    "choices": [
+      "le poisson prélève le dioxygène de l'eau grâce à ses branchies",
+      "le poisson rejette du dioxygène dans l'eau",
+      "tous les animaux respirent avec des branchies",
+      "le poisson n'a pas besoin de dioxygène"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : le dioxygène de l'eau diminue car le poisson le prélève.",
+      "Si c'était le cas, le dioxygène augmenterait.",
+      "Généralisation fausse : beaucoup d'animaux ont des poumons ou des trachées.",
+      "Le graphique montre au contraire qu'il en consomme."
+    ],
+    "figure": {
+      "kind": "line",
+      "title": "Dioxygène dans l'eau d'un aquarium fermé contenant un poisson",
+      "x": { "label": "Temps", "unit": "min" },
+      "y": { "label": "Dioxygène dissous", "unit": "mg/L" },
+      "points": [[0, 9.0], [10, 8.2], [20, 7.4], [30, 6.6], [40, 5.8]]
+    },
+    "explanation": "La courbe descend : le poisson consomme le dioxygène dissous dans l'eau grâce à ses branchies. Pour être tout à fait sûr, on compare avec un aquarium témoin sans poisson."
+  },
+  {
+    "id": "c1-035",
+    "chapter": 1,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "On compare le sang qui entre dans un muscle et le sang qui en sort. Choisis la conclusion valide.",
+    "vois": "le sang qui sort du muscle contient moins de dioxygène et de glucose, et plus de dioxyde de carbone, que le sang qui y entre.",
+    "sais": "les cellules consomment des nutriments et du dioxygène, et rejettent du dioxyde de carbone.",
+    "choices": [
+      "le muscle fabrique du dioxygène",
+      "le sang ne sert qu'à transporter le dioxygène",
+      "le muscle fabrique du glucose et le donne au sang",
+      "les cellules du muscle ont prélevé du dioxygène et du glucose dans le sang et y ont rejeté du dioxyde de carbone"
+    ],
+    "answer": 3,
+    "why": [
+      "Le dioxygène diminue : le muscle en consomme.",
+      "Le tableau montre que le sang transporte aussi du glucose et du dioxyde de carbone.",
+      "Le glucose diminue : le muscle en prélève.",
+      "Oui : les trois lignes du tableau vont dans ce sens."
+    ],
+    "figure": {
+      "kind": "table",
+      "headers": ["Dans 100 mL de sang", "Entrant dans le muscle", "Sortant du muscle"],
+      "rows": [
+        ["Dioxygène (mL)", "20", "15"],
+        ["Dioxyde de carbone (mL)", "49", "54"],
+        ["Glucose (mg)", "100", "90"]
+      ]
+    },
+    "explanation": "Les cellules du muscle prélèvent dans le sang le dioxygène et les nutriments (comme le glucose) dont elles ont besoin, et y rejettent leurs déchets, comme le dioxyde de carbone."
+  },
+  {
+    "id": "c1-036",
+    "chapter": 1,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Le ver de terre vit dans le sol humide. Choisis la conclusion valide.",
+    "vois": "le ver de terre n'a ni poumons, ni branchies, ni trachées, mais sa peau est fine, humide et parcourue de nombreux vaisseaux sanguins.",
+    "sais": "les échanges gazeux se font à travers des surfaces fines, humides et riches en vaisseaux sanguins.",
+    "choices": [
+      "le ver de terre ne respire pas",
+      "le ver de terre réalise ses échanges gazeux à travers sa peau",
+      "tous les animaux respirent par la peau",
+      "le ver de terre n'a pas besoin de dioxygène"
+    ],
+    "answer": 1,
+    "why": [
+      "Tous les animaux respirent ; il faut chercher par où.",
+      "Oui : sa peau a toutes les caractéristiques d'une surface d'échange.",
+      "Généralisation fausse : beaucoup d'animaux ont une peau épaisse et sèche.",
+      "Comme tout animal, il a besoin de dioxygène."
+    ],
+    "explanation": "La peau du ver de terre est fine, humide et très irriguée : elle joue le rôle d'organe respiratoire. Le dioxygène passe à travers elle dans le sang."
+  },
+  {
+    "id": "c1-037",
+    "chapter": 1,
+    "level": 1,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Le têtard de grenouille vit dans l'eau. Choisis la conclusion valide.",
+    "vois": "le têtard possède des branchies.",
+    "sais": "les branchies prélèvent le dioxygène dissous dans l'eau.",
+    "choices": [
+      "le têtard remonte à la surface pour respirer de l'air avec ses branchies",
+      "tous les amphibiens gardent des branchies toute leur vie",
+      "l'eau ne contient pas de dioxygène",
+      "le têtard prélève le dioxygène dissous dans l'eau grâce à ses branchies"
+    ],
+    "answer": 3,
+    "why": [
+      "Les branchies servent à respirer dans l'eau, pas dans l'air.",
+      "Généralisation fausse : la grenouille adulte respire avec des poumons et sa peau.",
+      "L'eau contient du dioxygène dissous.",
+      "Oui : la conclusion découle directement des deux phrases."
+    ],
+    "explanation": "Le têtard vit dans l'eau et respire avec des branchies, qui prélèvent le dioxygène dissous. En devenant adulte, la grenouille développe des poumons pour respirer dans l'air."
+  },
+  {
+    "id": "c1-038",
+    "chapter": 1,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "On analyse le sang de part et d'autre de l'intestin grêle, après un repas riche en pain. Choisis la conclusion valide.",
+    "vois": "le sang qui sort de l'intestin grêle contient beaucoup plus de glucose que le sang qui y entre.",
+    "sais": "le glucose est un nutriment issu de la digestion de l'amidon.",
+    "choices": [
+      "du glucose issu de la digestion est passé de l'intestin grêle dans le sang",
+      "l'intestin grêle fabrique du glucose sans avoir besoin d'aliments",
+      "le glucose passe dans le sang uniquement au niveau de l'estomac",
+      "le sang digère l'amidon"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : c'est l'absorption.",
+      "Le glucose vient de l'amidon du pain, digéré dans le tube digestif.",
+      "L'observation montre justement que ce passage a lieu dans l'intestin grêle.",
+      "La digestion a lieu dans le tube digestif, pas dans le sang."
+    ],
+    "explanation": "L'amidon du pain est digéré en glucose, qui traverse la paroi de l'intestin grêle et passe dans le sang : c'est l'absorption. Le sang qui sort de l'intestin est donc enrichi en glucose."
+  },
+  {
+    "id": "c1-039",
+    "chapter": 1,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "On observe au microscope la paroi des alvéoles pulmonaires. Choisis la conclusion valide.",
+    "vois": "la paroi des alvéoles pulmonaires est extrêmement fine et entourée de nombreux petits vaisseaux sanguins.",
+    "sais": "les échanges entre deux milieux sont facilités quand la paroi qui les sépare est fine et la surface grande.",
+    "choices": [
+      "les alvéoles fabriquent du dioxygène",
+      "le sang entre dans les alvéoles et se mélange à l'air",
+      "les gaz passent facilement entre l'air des alvéoles et le sang",
+      "les poumons servent à digérer l'air"
+    ],
+    "answer": 2,
+    "why": [
+      "Le dioxygène vient de l'air inspiré, il n'est pas fabriqué.",
+      "Le sang reste dans les vaisseaux : seuls les gaz traversent la paroi.",
+      "Oui : la structure des alvéoles facilite les échanges gazeux.",
+      "L'air n'est pas digéré : seuls les aliments le sont."
+    ],
+    "explanation": "La paroi des alvéoles est très fine et en contact avec de nombreux vaisseaux sanguins : le dioxygène et le dioxyde de carbone la traversent facilement. Le sang, lui, reste dans les vaisseaux."
+  },
+  {
+    "id": "c1-040",
+    "chapter": 1,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "On place deux tubes amidon + salive, l'un à 37 °C, l'autre à 0 °C. Au bout de 20 minutes, on teste la présence d'amidon. Choisis la conclusion valide.",
+    "vois": "l'amidon a disparu dans le tube à 37 °C, mais il est toujours présent dans le tube à 0 °C.",
+    "sais": "la seule différence entre les deux tubes est la température, et la salive contient une enzyme qui transforme l'amidon.",
+    "choices": [
+      "le froid fabrique de l'amidon",
+      "l'enzyme de la salive agit à 37 °C, mais pas (ou presque pas) à 0 °C",
+      "la salive ne contient pas d'enzyme",
+      "les enzymes agissent mieux quand il fait froid"
+    ],
+    "answer": 1,
+    "why": [
+      "On a mis la même quantité d'amidon : il n'a simplement pas été transformé.",
+      "Oui : seule la température change, et l'amidon n'est transformé qu'à 37 °C.",
+      "Le tube à 37 °C montre que la salive transforme bien l'amidon.",
+      "C'est l'inverse : à 0 °C, l'amidon n'a pas été transformé."
+    ],
+    "explanation": "Une seule variable change, la température : on peut donc lui attribuer la différence. L'enzyme de la salive agit bien à 37 °C, la température du corps, et presque pas à 0 °C."
+  }
+]

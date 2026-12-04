@@ -1,0 +1,842 @@
+[
+  {
+    "id": "c2-001",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "De quoi une plante verte a-t-elle besoin pour fabriquer sa matière organique ?",
+    "choices": [
+      "De terre, d'eau et de lumière",
+      "De lumière, d'eau, de sels minéraux et de dioxyde de carbone",
+      "De nutriments issus de la digestion",
+      "De sucre et de dioxygène absorbés par les racines"
+    ],
+    "answer": 1,
+    "why": [
+      "Idée fausse fréquente : la plante ne « mange » pas la terre, elle y prélève de l'eau et des sels minéraux.",
+      "Oui : ce sont les besoins des végétaux chlorophylliens.",
+      "Les plantes ne digèrent pas : elles fabriquent leur propre matière organique.",
+      "Les racines prélèvent de l'eau et des sels minéraux, pas du sucre."
+    ],
+    "explanation": "Un végétal chlorophyllien fabrique sa matière organique à partir de matière minérale : eau et sels minéraux du sol, dioxyde de carbone de l'air, à condition d'être éclairé."
+  },
+  {
+    "id": "c2-002",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Dans quelle partie de la plante la matière organique est-elle principalement fabriquée ?",
+    "choices": [
+      "Dans les feuilles",
+      "Dans les racines",
+      "Dans les fleurs",
+      "Dans la terre autour des racines"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : les feuilles vertes, riches en chlorophylle, reçoivent la lumière.",
+      "Les racines sont sous terre, sans lumière : elles absorbent l'eau et les sels minéraux.",
+      "Les fleurs servent à la reproduction.",
+      "La terre n'est pas une partie de la plante."
+    ],
+    "explanation": "La matière organique est fabriquée dans les parties vertes éclairées, surtout les feuilles, grâce à la chlorophylle. On appelle ce phénomène la photosynthèse."
+  },
+  {
+    "id": "c2-003",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "On dépose de l'eau iodée sur une feuille décolorée. Quelle couleur montre la présence d'amidon ?",
+    "choices": [
+      "Vert",
+      "Rouge",
+      "Jaune-orangé",
+      "Bleu-noir"
+    ],
+    "answer": 3,
+    "why": [
+      "La feuille a été décolorée : le vert de la chlorophylle a disparu.",
+      "L'eau iodée ne donne pas de rouge avec l'amidon.",
+      "C'est la couleur de l'eau iodée elle-même : pas d'amidon.",
+      "Oui : l'eau iodée devient bleu-noir au contact de l'amidon."
+    ],
+    "explanation": "L'eau iodée est jaune-orangé. Elle devient bleu-noir en présence d'amidon : c'est le test qui permet de repérer l'amidon fabriqué par une feuille."
+  },
+  {
+    "id": "c2-004",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Par quelles structures une plante absorbe-t-elle l'eau et les sels minéraux du sol ?",
+    "choices": [
+      "Par les stomates des feuilles",
+      "Par les fleurs",
+      "Par les poils absorbants des racines",
+      "Par l'écorce du tronc"
+    ],
+    "answer": 2,
+    "why": [
+      "Les stomates servent aux échanges de gaz et à la sortie de vapeur d'eau.",
+      "Les fleurs servent à la reproduction.",
+      "Oui : ils sont situés près de l'extrémité des racines.",
+      "L'écorce protège la tige, elle n'absorbe pas l'eau du sol."
+    ],
+    "explanation": "Les poils absorbants sont de très fins prolongements des cellules de la racine. Très nombreux, ils prélèvent l'eau et les sels minéraux du sol."
+  },
+  {
+    "id": "c2-005",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Que sont les stomates ?",
+    "choices": [
+      "De petits orifices des feuilles par lesquels les gaz entrent et sortent",
+      "Les poils des racines qui absorbent l'eau",
+      "Les réserves d'amidon de la pomme de terre",
+      "Les vaisseaux qui transportent la sève"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : ils permettent les échanges gazeux et la sortie de vapeur d'eau.",
+      "Ce sont les poils absorbants.",
+      "Ce sont les tubercules.",
+      "Ce sont les vaisseaux conducteurs de sève."
+    ],
+    "explanation": "Les stomates sont de minuscules orifices de l'épiderme des feuilles. Par eux entrent et sortent le dioxyde de carbone, le dioxygène et la vapeur d'eau."
+  },
+  {
+    "id": "c2-006",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel gaz une plante verte éclairée rejette-t-elle en fabriquant sa matière organique ?",
+    "choices": [
+      "Du dioxyde de carbone",
+      "Du diazote",
+      "De la fumée",
+      "Du dioxygène"
+    ],
+    "answer": 3,
+    "why": [
+      "Le dioxyde de carbone est au contraire absorbé pour fabriquer la matière organique.",
+      "Le diazote n'intervient pas dans la photosynthèse.",
+      "Une plante ne produit pas de fumée.",
+      "Oui : la photosynthèse libère du dioxygène."
+    ],
+    "explanation": "À la lumière, la plante absorbe du dioxyde de carbone et rejette du dioxygène en fabriquant sa matière organique. C'est la photosynthèse."
+  },
+  {
+    "id": "c2-007",
+    "chapter": 2,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Qu'est-ce que la sève brute ?",
+    "choices": [
+      "Le sucre fabriqué par les feuilles",
+      "De l'eau et des sels minéraux qui montent des racines vers les feuilles",
+      "La sève qui descend des feuilles vers les racines avec la matière organique",
+      "Le liquide qui sort des stomates"
+    ],
+    "answer": 1,
+    "why": [
+      "Le sucre est transporté par la sève élaborée.",
+      "Oui : elle est formée à partir de ce que prélèvent les poils absorbants.",
+      "C'est la sève élaborée.",
+      "Par les stomates sort de la vapeur d'eau, pas de la sève."
+    ],
+    "explanation": "La sève brute contient l'eau et les sels minéraux absorbés par les racines. Elle circule dans des vaisseaux et monte jusqu'aux feuilles."
+  },
+  {
+    "id": "c2-008",
+    "chapter": 2,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel est le rôle de la sève élaborée ?",
+    "choices": [
+      "Apporter l'eau du sol jusqu'aux feuilles",
+      "Rejeter le dioxygène dans l'air",
+      "Distribuer la matière organique fabriquée dans les feuilles à toute la plante",
+      "Absorber les sels minéraux du sol"
+    ],
+    "answer": 2,
+    "why": [
+      "C'est le rôle de la sève brute.",
+      "Le dioxygène sort par les stomates.",
+      "Oui : elle va vers les racines, les fruits, les graines, les tubercules…",
+      "Ce sont les poils absorbants qui absorbent les sels minéraux."
+    ],
+    "explanation": "La sève élaborée transporte la matière organique (sucres) produite dans les feuilles vers tous les organes de la plante, y compris ceux qui stockent des réserves."
+  },
+  {
+    "id": "c2-009",
+    "chapter": 2,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quel est le rôle de la chlorophylle ?",
+    "choices": [
+      "Elle capte la lumière, ce qui permet de fabriquer la matière organique",
+      "Elle donne simplement la couleur verte, sans autre rôle",
+      "Elle absorbe l'eau du sol",
+      "Elle stocke l'amidon dans les graines"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : sans chlorophylle, pas de photosynthèse.",
+      "La couleur verte est liée à un rôle essentiel : capter la lumière.",
+      "L'eau est absorbée par les poils absorbants des racines.",
+      "L'amidon des graines est stocké dans leurs cellules de réserve, pas dans la chlorophylle."
+    ],
+    "explanation": "La chlorophylle est le pigment vert des feuilles. Elle capte l'énergie de la lumière, indispensable à la fabrication de matière organique."
+  },
+  {
+    "id": "c2-010",
+    "chapter": 2,
+    "level": 2,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pourquoi dit-on que les végétaux chlorophylliens sont des « producteurs » dans les chaînes alimentaires ?",
+    "choices": [
+      "Parce qu'ils produisent des fleurs",
+      "Parce qu'ils mangent beaucoup d'animaux",
+      "Parce qu'ils produisent du dioxyde de carbone",
+      "Parce qu'ils fabriquent leur propre matière organique à partir de matière minérale"
+    ],
+    "answer": 3,
+    "why": [
+      "Toutes les plantes n'ont pas de fleurs ; ce n'est pas le sens de « producteur ».",
+      "Les végétaux chlorophylliens ne mangent pas d'autres êtres vivants.",
+      "Ils en rejettent en respirant, mais à la lumière ils en absorbent davantage ; ce n'est pas le sens de « producteur ».",
+      "Oui : ils sont au début de toutes les chaînes alimentaires."
+    ],
+    "explanation": "Les végétaux chlorophylliens produisent de la matière organique à partir d'eau, de sels minéraux et de dioxyde de carbone. Les animaux la consomment ensuite : les végétaux sont au début des chaînes alimentaires."
+  },
+  {
+    "id": "c2-011",
+    "chapter": 2,
+    "level": 3,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Un tubercule de pomme de terre contient beaucoup d'amidon. D'où vient cet amidon ?",
+    "choices": [
+      "Il est puisé directement dans la terre",
+      "Il vient de matière organique fabriquée dans les feuilles, puis transportée par la sève élaborée",
+      "Il est apporté par l'eau de pluie",
+      "Il est fabriqué par le tubercule à partir de la lumière qu'il reçoit sous terre"
+    ],
+    "answer": 1,
+    "why": [
+      "Le sol ne contient pas d'amidon utilisable par la plante : elle y prend eau et sels minéraux.",
+      "Oui : le tubercule est un organe de réserve.",
+      "L'eau de pluie ne contient pas d'amidon.",
+      "Sous terre, le tubercule ne reçoit pas de lumière."
+    ],
+    "explanation": "Les feuilles fabriquent de la matière organique à la lumière. La sève élaborée l'apporte jusqu'au tubercule, où elle est stockée sous forme d'amidon : c'est une réserve."
+  },
+  {
+    "id": "c2-012",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Quand une plante respire-t-elle ?",
+    "choices": [
+      "Seulement la nuit",
+      "Seulement le jour",
+      "Le jour et la nuit, en permanence",
+      "Jamais : les plantes ne respirent pas"
+    ],
+    "answer": 2,
+    "why": [
+      "Idée fausse fréquente : la respiration continue aussi le jour.",
+      "La respiration continue aussi la nuit.",
+      "Oui : comme tout être vivant, la plante respire sans arrêt.",
+      "Idée fausse fréquente : toutes les cellules vivantes respirent."
+    ],
+    "explanation": "Une plante respire jour et nuit : elle absorbe du dioxygène et rejette du dioxyde de carbone. Le jour, la photosynthèse s'ajoute et masque la respiration."
+  },
+  {
+    "id": "c2-013",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "Une plante aquatique, l'élodée, est éclairée dans un récipient d'eau. D'après le graphique, quelle est la quantité de dioxygène dans l'eau à 10 minutes ?",
+    "choices": [
+      "8,0 mg/L",
+      "10,4 mg/L",
+      "8,6 mg/L",
+      "9,2 mg/L"
+    ],
+    "answer": 3,
+    "why": [
+      "C'est la valeur au départ (0 min).",
+      "C'est la valeur à 20 min.",
+      "C'est la valeur à 5 min.",
+      "Oui : on lit 9,2 mg/L en face de 10 min."
+    ],
+    "figure": {
+      "kind": "line",
+      "title": "Dioxygène dans l'eau d'un récipient contenant une élodée éclairée",
+      "x": { "label": "Temps", "unit": "min" },
+      "y": { "label": "Dioxygène dissous", "unit": "mg/L" },
+      "points": [[0, 8.0], [5, 8.6], [10, 9.2], [15, 9.8], [20, 10.4]]
+    },
+    "explanation": "On lit 9,2 mg/L à 10 min. La courbe monte : l'élodée éclairée rejette du dioxygène dans l'eau grâce à la photosynthèse."
+  },
+  {
+    "id": "c2-014",
+    "chapter": 2,
+    "level": 2,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "Les feuilles de géranium panaché ont des zones vertes et des zones blanches, sans chlorophylle. Après une journée au soleil, on fait le test à l'eau iodée. Que montre ce résultat ?",
+    "choices": [
+      "La chlorophylle est nécessaire pour fabriquer de l'amidon",
+      "Les zones blanches fabriquent plus d'amidon que les vertes",
+      "La lumière n'est pas nécessaire à la fabrication d'amidon",
+      "L'amidon est puisé dans le sol par les racines"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : seules les zones vertes, avec chlorophylle, contiennent de l'amidon.",
+      "C'est l'inverse : les zones blanches ne contiennent pas d'amidon.",
+      "Toute la feuille était éclairée ; l'expérience ne teste pas la lumière.",
+      "Si l'amidon venait du sol, on le trouverait dans toute la feuille."
+    ],
+    "figure": {
+      "kind": "table",
+      "headers": ["Zone de la feuille", "Chlorophylle", "Couleur avec l'eau iodée"],
+      "rows": [
+        ["Zone verte", "Présente", "Bleu-noir"],
+        ["Zone blanche", "Absente", "Jaune-orangé"]
+      ]
+    },
+    "explanation": "Les deux zones sont éclairées de la même façon ; seule la chlorophylle change. L'amidon n'est présent que dans la zone verte : la chlorophylle est nécessaire à sa fabrication."
+  },
+  {
+    "id": "c2-015",
+    "chapter": 2,
+    "level": 2,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "D'après le document, qu'est-ce qui rend l'absorption de l'eau par les racines efficace ?",
+    "choices": [
+      "Les poils absorbants vivent très longtemps",
+      "Les racines sont toujours très profondes",
+      "Les poils absorbants sont très nombreux et ont une paroi fine, ce qui donne une grande surface de contact avec le sol",
+      "Les racines sont vertes et captent la lumière"
+    ],
+    "answer": 2,
+    "why": [
+      "Le document dit le contraire : ils vivent peu de temps.",
+      "Le document ne parle pas de la profondeur des racines.",
+      "Oui : ce sont les informations utiles du document.",
+      "Les racines sont sous terre et ne sont pas vertes."
+    ],
+    "figure": {
+      "kind": "doc",
+      "text": "Les poils absorbants sont de minuscules prolongements des cellules de la racine. On les trouve juste derrière l'extrémité des jeunes racines. Ils sont extrêmement nombreux : un seul plant peut en porter des millions. Leur paroi est très fine. Ensemble, ils augmentent énormément la surface de contact entre la racine et l'eau du sol. Ils vivent peu de temps : de nouveaux poils se forment sans cesse à mesure que la racine grandit."
+    },
+    "explanation": "Il faut extraire seulement les informations liées à l'absorption : nombreux poils, paroi fine, grande surface de contact. C'est la même idée que les villosités de l'intestin chez les animaux."
+  },
+  {
+    "id": "c2-016",
+    "chapter": 2,
+    "level": 3,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "On mesure l'eau perdue en 24 h par trois rameaux d'une même plante, placés dans les mêmes conditions. Quelle conclusion peut-on tirer du graphique ?",
+    "choices": [
+      "Les feuilles ne perdent pas d'eau",
+      "La plus grande partie de l'eau sort par la face inférieure des feuilles",
+      "La tige perd plus d'eau que les feuilles",
+      "La vaseline fait entrer de l'eau dans les feuilles"
+    ],
+    "answer": 1,
+    "why": [
+      "Le rameau avec feuilles perd 12 g, contre 1 g sans feuilles : les feuilles perdent de l'eau.",
+      "Oui : en bouchant la face inférieure, la perte passe de 12 g à 3 g.",
+      "Sans feuilles, le rameau ne perd que 1 g.",
+      "La vaseline bouche les orifices : elle empêche l'eau de sortir."
+    ],
+    "figure": {
+      "kind": "bar",
+      "title": "Eau perdue en 24 h par trois rameaux",
+      "x": { "label": "Rameau" },
+      "y": { "label": "Eau perdue", "unit": "g" },
+      "points": [["Avec feuilles", 12], ["Feuilles, face inférieure vaselinée", 3], ["Sans feuilles", 1]]
+    },
+    "explanation": "Quand on bouche la face inférieure des feuilles, la perte d'eau chute fortement. C'est là que se trouvent la plupart des stomates, par lesquels la vapeur d'eau sort : c'est la transpiration."
+  },
+  {
+    "id": "c2-017",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "document",
+    "prompt": "D'après le tableau, quel être vivant est le producteur de cette chaîne alimentaire ?",
+    "choices": [
+      "Le chêne",
+      "La chenille",
+      "La mésange",
+      "L'épervier"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : il fabrique lui-même sa matière organique.",
+      "La chenille mange des feuilles : c'est un consommateur.",
+      "La mésange mange des chenilles : c'est un consommateur.",
+      "L'épervier est au bout de la chaîne, mais il ne produit pas de matière organique à partir de matière minérale."
+    ],
+    "figure": {
+      "kind": "table",
+      "headers": ["Être vivant", "Source de matière organique"],
+      "rows": [
+        ["Chêne", "La fabrique lui-même grâce à la lumière"],
+        ["Chenille", "Mange des feuilles de chêne"],
+        ["Mésange", "Mange des chenilles"],
+        ["Épervier", "Mange des mésanges"]
+      ]
+    },
+    "explanation": "Le chêne, végétal chlorophyllien, fabrique sa matière organique : c'est le producteur. La chaîne s'écrit : chêne → chenille → mésange → épervier (la flèche signifie « est mangé par »)."
+  },
+  {
+    "id": "c2-018",
+    "chapter": 2,
+    "level": 2,
+    "type": "qcm",
+    "skill": "graphique",
+    "prompt": "Une plante est placée à la lumière dans une enceinte fermée. Comment évolue la quantité de dioxyde de carbone, et pourquoi ?",
+    "choices": [
+      "Elle augmente, car la plante rejette du dioxyde de carbone",
+      "Elle reste stable, car la plante n'échange pas de gaz",
+      "Elle diminue, car la plante respire seulement",
+      "Elle diminue, car la plante éclairée absorbe du dioxyde de carbone pour fabriquer sa matière organique"
+    ],
+    "answer": 3,
+    "why": [
+      "La courbe descend : la quantité diminue.",
+      "La courbe n'est pas plate : elle passe de 100 à 40.",
+      "La respiration rejette du dioxyde de carbone : elle ne peut pas le faire diminuer.",
+      "Oui : à la lumière, la photosynthèse l'emporte."
+    ],
+    "figure": {
+      "kind": "line",
+      "title": "Dioxyde de carbone dans une enceinte fermée contenant une plante éclairée",
+      "x": { "label": "Temps", "unit": "min" },
+      "y": { "label": "Dioxyde de carbone", "unit": "unités arbitraires" },
+      "points": [[0, 100], [10, 85], [20, 70], [30, 55], [40, 40]]
+    },
+    "explanation": "La quantité de dioxyde de carbone diminue régulièrement. À la lumière, la plante en absorbe pour fabriquer sa matière organique, plus qu'elle n'en rejette en respirant."
+  },
+  {
+    "id": "c2-019",
+    "chapter": 2,
+    "level": 1,
+    "type": "qcm",
+    "skill": "connaissance",
+    "prompt": "Pour observer les stomates d'une feuille au microscope, tu utilises un oculaire ×10 et un objectif ×40. Quel est le grossissement ?",
+    "choices": [
+      "×50",
+      "×40",
+      "×400",
+      "×4 000"
+    ],
+    "answer": 2,
+    "why": [
+      "On n'additionne pas : on multiplie.",
+      "C'est seulement le grossissement de l'objectif.",
+      "Oui : 10 × 40 = 400.",
+      "Il y a un zéro de trop : 10 × 40 = 400."
+    ],
+    "explanation": "Grossissement = grossissement de l'oculaire × grossissement de l'objectif, soit 10 × 40 = ×400. On le note sur le dessin d'observation."
+  },
+  {
+    "id": "c2-020",
+    "chapter": 2,
+    "level": 3,
+    "type": "qcm",
+    "skill": "raisonnement",
+    "prompt": "Pour montrer que c'est l'élodée qui produit du dioxygène à la lumière, on place une élodée éclairée dans un récipient d'eau. Quel montage témoin faut-il préparer ?",
+    "choices": [
+      "Une élodée à l'obscurité, dans une eau plus froide",
+      "Le même récipient éclairé, dans les mêmes conditions, mais sans élodée",
+      "Deux élodées éclairées dans le même récipient",
+      "Le même récipient avec l'élodée, mais sans mesurer le dioxygène"
+    ],
+    "answer": 1,
+    "why": [
+      "Deux facteurs changent (lumière et température) : on ne pourrait pas conclure.",
+      "Oui : une seule différence, la présence de l'élodée.",
+      "L'élodée est toujours présente : on ne sait pas ce qui se passe sans elle.",
+      "Sans mesure, il n'y a rien à comparer."
+    ],
+    "explanation": "Le témoin est identique à l'expérience sauf pour un seul facteur : ici l'élodée. Si le dioxygène n'augmente que lorsque l'élodée est présente, c'est bien elle qui le produit."
+  },
+  {
+    "id": "c2-021",
+    "chapter": 2,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : une plante grandit en mangeant la terre dans laquelle elle pousse.",
+    "vrai": false,
+    "explanation": "Faux. La plante prélève dans le sol de l'eau et des sels minéraux, mais sa matière organique est fabriquée dans les feuilles, surtout à partir du dioxyde de carbone de l'air et de l'eau."
+  },
+  {
+    "id": "c2-022",
+    "chapter": 2,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : les végétaux verts rejettent du dioxygène lorsqu'ils sont éclairés.",
+    "vrai": true,
+    "explanation": "Vrai. À la lumière, la photosynthèse produit de la matière organique et libère du dioxygène, qui sort par les stomates."
+  },
+  {
+    "id": "c2-023",
+    "chapter": 2,
+    "level": 1,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : les plantes respirent uniquement la nuit.",
+    "vrai": false,
+    "explanation": "Faux. Les plantes respirent en permanence, le jour comme la nuit. Le jour, la photosynthèse rejette davantage de dioxygène que la respiration n'en consomme, ce qui masque la respiration."
+  },
+  {
+    "id": "c2-024",
+    "chapter": 2,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : la sève élaborée transporte la matière organique fabriquée dans les feuilles vers les autres parties de la plante.",
+    "vrai": true,
+    "explanation": "Vrai. La sève élaborée distribue les sucres produits par les feuilles aux racines, aux tiges, aux fruits et aux organes de réserve."
+  },
+  {
+    "id": "c2-025",
+    "chapter": 2,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : chez la plupart des plantes, les stomates sont plus nombreux sur la face inférieure des feuilles.",
+    "vrai": true,
+    "explanation": "Vrai. Chez la plupart des plantes, la face inférieure des feuilles porte beaucoup plus de stomates que la face supérieure. C'est par là que se font l'essentiel des échanges gazeux et de la transpiration."
+  },
+  {
+    "id": "c2-026",
+    "chapter": 2,
+    "level": 2,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : une feuille placée plusieurs jours dans l'obscurité totale continue à fabriquer de l'amidon.",
+    "vrai": false,
+    "explanation": "Faux. Sans lumière, la feuille ne fabrique plus de matière organique. Le test à l'eau iodée d'une feuille restée à l'obscurité ne donne pas de couleur bleu-noir."
+  },
+  {
+    "id": "c2-027",
+    "chapter": 2,
+    "level": 1,
+    "type": "vf",
+    "skill": "schema",
+    "prompt": "Vrai ou faux : sur un dessin d'observation de cellules de feuille, les traits de légende sont tracés à la règle et ne se croisent pas.",
+    "vrai": true,
+    "explanation": "Vrai. Un dessin d'observation porte un titre, le grossissement, et des légendes alignées reliées par des traits tracés à la règle, qui ne se croisent pas."
+  },
+  {
+    "id": "c2-028",
+    "chapter": 2,
+    "level": 3,
+    "type": "vf",
+    "skill": "connaissance",
+    "prompt": "Vrai ou faux : les sels minéraux absorbés par les racines sont la principale source de la matière organique d'une plante.",
+    "vrai": false,
+    "explanation": "Faux. Les sels minéraux sont indispensables, mais en petite quantité. La matière organique est surtout fabriquée à partir du dioxyde de carbone de l'air et de l'eau, grâce à la lumière."
+  },
+  {
+    "id": "c2-029",
+    "chapter": 2,
+    "level": 1,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Range dans l'ordre le trajet de l'eau dans une plante, du sol jusqu'à l'air.",
+    "steps": [
+      "Eau du sol",
+      "Poils absorbants des racines",
+      "Sève brute dans la tige",
+      "Feuilles",
+      "Vapeur d'eau rejetée par les stomates"
+    ],
+    "explanation": "L'eau est absorbée par les poils absorbants, monte dans la sève brute jusqu'aux feuilles, puis une grande partie sort sous forme de vapeur par les stomates : c'est la transpiration."
+  },
+  {
+    "id": "c2-030",
+    "chapter": 2,
+    "level": 2,
+    "type": "ordre",
+    "skill": "connaissance",
+    "prompt": "Range dans l'ordre les étapes du test de recherche de l'amidon dans une feuille.",
+    "steps": [
+      "Plonger la feuille dans l'eau bouillante",
+      "Décolorer la feuille dans de l'alcool chaud",
+      "Rincer la feuille à l'eau",
+      "Déposer de l'eau iodée sur la feuille",
+      "Observer la couleur obtenue"
+    ],
+    "explanation": "On ramollit la feuille dans l'eau bouillante, on enlève la chlorophylle avec l'alcool chaud pour mieux voir les couleurs, on rince, puis on ajoute l'eau iodée : bleu-noir = amidon."
+  },
+  {
+    "id": "c2-031",
+    "chapter": 2,
+    "level": 3,
+    "type": "ordre",
+    "skill": "schema",
+    "prompt": "Range dans l'ordre les étapes qui mènent du dioxyde de carbone de l'air à l'amidon stocké dans une pomme de terre.",
+    "steps": [
+      "Le dioxyde de carbone entre dans la feuille par les stomates",
+      "La feuille éclairée fabrique de la matière organique",
+      "La sève élaborée transporte cette matière organique",
+      "La matière organique est stockée sous forme d'amidon dans le tubercule"
+    ],
+    "explanation": "La feuille éclairée absorbe le dioxyde de carbone par ses stomates et fabrique de la matière organique. La sève élaborée l'apporte au tubercule, qui la met en réserve sous forme d'amidon."
+  },
+  {
+    "id": "c2-032",
+    "chapter": 2,
+    "level": 2,
+    "type": "ordre",
+    "skill": "raisonnement",
+    "prompt": "Range dans l'ordre les étapes de la démarche pour savoir si la lumière est nécessaire à la croissance d'une plante.",
+    "steps": [
+      "Observer que les plantes à l'ombre sont plus petites",
+      "Formuler l'hypothèse : la lumière est nécessaire à la croissance",
+      "Préparer deux lots identiques, l'un éclairé, l'autre à l'obscurité",
+      "Comparer les plants après deux semaines",
+      "Conclure en validant ou non l'hypothèse"
+    ],
+    "explanation": "On observe, on formule une hypothèse, on réalise une expérience où une seule variable change (la lumière), on compare les résultats, puis on conclut."
+  },
+  {
+    "id": "c2-033",
+    "chapter": 2,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "document",
+    "prompt": "On teste à l'eau iodée deux feuilles d'une même plante. Choisis la conclusion valide.",
+    "vois": "la feuille restée éclairée devient bleu-noir, alors que la feuille gardée 48 h à l'obscurité reste jaune-orangé.",
+    "sais": "l'eau iodée devient bleu-noir en présence d'amidon.",
+    "choices": [
+      "l'obscurité fait fabriquer plus d'amidon",
+      "les feuilles prennent l'amidon dans le sol",
+      "toutes les plantes meurent à l'obscurité",
+      "la feuille ne fabrique de l'amidon que lorsqu'elle est éclairée"
+    ],
+    "answer": 3,
+    "why": [
+      "C'est l'inverse : la feuille à l'obscurité ne contient pas d'amidon.",
+      "Les deux feuilles ont les mêmes racines : la différence vient de la lumière.",
+      "Généralisation qui ne découle pas de l'expérience.",
+      "Oui : seule la lumière change entre les deux feuilles."
+    ],
+    "figure": {
+      "kind": "table",
+      "headers": ["Feuille", "Condition pendant 48 h", "Couleur avec l'eau iodée"],
+      "rows": [
+        ["A", "Éclairée", "Bleu-noir"],
+        ["B", "Obscurité", "Jaune-orangé"]
+      ]
+    },
+    "explanation": "La seule différence entre les deux feuilles est la lumière. L'amidon n'est présent que dans la feuille éclairée : la lumière est nécessaire à la fabrication de matière organique."
+  },
+  {
+    "id": "c2-034",
+    "chapter": 2,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "graphique",
+    "prompt": "Une élodée est éclairée pendant 10 minutes, puis on éteint la lumière. Choisis la conclusion valide.",
+    "vois": "le dioxygène augmente pendant les 10 premières minutes, puis diminue après l'extinction de la lumière.",
+    "sais": "à la lumière, la plante réalise la photosynthèse et respire ; à l'obscurité, elle ne fait que respirer.",
+    "choices": [
+      "l'élodée cesse de vivre quand on éteint la lumière",
+      "à l'obscurité, l'élodée consomme du dioxygène car elle respire mais ne fait plus de photosynthèse",
+      "l'élodée ne respire qu'à l'obscurité",
+      "à la lumière, l'élodée consomme du dioxygène"
+    ],
+    "answer": 1,
+    "why": [
+      "Elle consomme du dioxygène : elle est toujours vivante et respire.",
+      "Oui : sans lumière, il ne reste que la respiration.",
+      "Elle respire aussi à la lumière, mais la photosynthèse rejette plus de dioxygène.",
+      "À la lumière, le dioxygène augmente : la plante en rejette plus qu'elle n'en consomme."
+    ],
+    "figure": {
+      "kind": "line",
+      "title": "Dioxygène dans l'eau d'une élodée (lumière éteinte à 10 min)",
+      "x": { "label": "Temps", "unit": "min" },
+      "y": { "label": "Dioxygène dissous", "unit": "mg/L" },
+      "points": [[0, 8.0], [2, 8.2], [4, 8.4], [6, 8.6], [8, 8.8], [10, 9.0], [12, 8.9], [14, 8.8], [16, 8.7], [18, 8.6], [20, 8.5]]
+    },
+    "explanation": "À la lumière, la photosynthèse produit plus de dioxygène que la respiration n'en consomme : il augmente. À l'obscurité, seule la respiration continue : le dioxygène diminue."
+  },
+  {
+    "id": "c2-035",
+    "chapter": 2,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "graphique",
+    "prompt": "Deux lots de plants de blé identiques sont cultivés 4 semaines à la lumière, l'un arrosé d'eau distillée, l'autre d'eau contenant des sels minéraux. Choisis la conclusion valide.",
+    "vois": "les plants arrosés avec des sels minéraux ont une masse bien plus grande que ceux arrosés à l'eau distillée.",
+    "sais": "la seule différence entre les deux lots est la présence de sels minéraux dans l'eau.",
+    "choices": [
+      "les sels minéraux sont nécessaires à une bonne croissance de la plante",
+      "les plantes n'ont pas besoin d'eau",
+      "les sels minéraux remplacent la lumière",
+      "les plantes grandissent en mangeant la terre"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : c'est la seule variable qui change.",
+      "Les deux lots sont arrosés : l'expérience ne teste pas le besoin en eau.",
+      "Les deux lots étaient éclairés : la lumière n'est pas testée.",
+      "Il n'y a pas de terre dans cette expérience : seulement de l'eau, avec ou sans sels minéraux."
+    ],
+    "figure": {
+      "kind": "bar",
+      "title": "Masse de matière sèche de plants de blé après 4 semaines",
+      "x": { "label": "Lot" },
+      "y": { "label": "Masse", "unit": "g" },
+      "points": [["Eau distillée", 3], ["Eau + sels minéraux", 8]]
+    },
+    "explanation": "Une seule variable change, les sels minéraux, et les plants qui en reçoivent poussent beaucoup mieux. Les sels minéraux, prélevés dans le sol par les racines, font partie des besoins des végétaux."
+  },
+  {
+    "id": "c2-036",
+    "chapter": 2,
+    "level": 1,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Une plante verte a été oubliée plusieurs semaines dans un placard fermé. Choisis la conclusion valide.",
+    "vois": "la plante, pourtant arrosée, a jauni et dépérit.",
+    "sais": "les végétaux chlorophylliens ont besoin de lumière pour fabriquer leur matière organique.",
+    "choices": [
+      "la plante a manqué de terre",
+      "les plantes n'ont besoin que de lumière pour vivre",
+      "sans lumière, la plante n'a pas pu fabriquer sa matière organique",
+      "la plante a manqué d'eau"
+    ],
+    "answer": 2,
+    "why": [
+      "Rien n'indique que la terre manquait.",
+      "Généralisation fausse : elles ont aussi besoin d'eau, de sels minéraux et de dioxyde de carbone.",
+      "Oui : c'est le besoin qui manquait dans le placard.",
+      "L'énoncé dit qu'elle a été arrosée."
+    ],
+    "explanation": "Dans le placard, la plante était arrosée mais privée de lumière. Sans lumière, elle ne fabrique plus de matière organique et finit par dépérir."
+  },
+  {
+    "id": "c2-037",
+    "chapter": 2,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "On coupe l'extrémité des racines d'un plant de haricot, là où se trouvent les poils absorbants. Choisis la conclusion valide.",
+    "vois": "ce plant se fane en quelques jours, alors que son voisin intact reste bien droit.",
+    "sais": "les poils absorbants prélèvent l'eau et les sels minéraux du sol.",
+    "choices": [
+      "le plant se fane car il ne peut plus faire de photosynthèse dans ses racines",
+      "privé de ses poils absorbants, le plant n'absorbe plus assez d'eau",
+      "les racines ne servent à rien",
+      "le plant se fane car il ne respire plus par les feuilles"
+    ],
+    "answer": 1,
+    "why": [
+      "La photosynthèse a lieu dans les feuilles, pas dans les racines.",
+      "Oui : sans poils absorbants, l'eau n'entre plus assez.",
+      "Au contraire : couper les racines fait faner le plant.",
+      "Les feuilles n'ont pas été touchées."
+    ],
+    "explanation": "Les poils absorbants sont la porte d'entrée de l'eau dans la plante. Sans eux, la plante n'absorbe plus assez d'eau pour compenser ce qu'elle perd par transpiration : elle se fane."
+  },
+  {
+    "id": "c2-038",
+    "chapter": 2,
+    "level": 2,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "On observe au microscope les deux faces d'une feuille de laurier. Choisis la conclusion valide.",
+    "vois": "la face inférieure porte de nombreux stomates, alors que la face supérieure n'en a presque pas.",
+    "sais": "les stomates sont les orifices par lesquels les gaz entrent et sortent de la feuille.",
+    "choices": [
+      "la face supérieure ne contient pas de cellules",
+      "les stomates absorbent l'eau du sol",
+      "toutes les plantes ont leurs stomates uniquement sur la face inférieure",
+      "les échanges de gaz de cette feuille se font surtout par sa face inférieure"
+    ],
+    "answer": 3,
+    "why": [
+      "La face supérieure est aussi formée de cellules, simplement sans stomates.",
+      "L'eau du sol est absorbée par les poils absorbants des racines.",
+      "Généralisation abusive : on n'a observé qu'une seule plante.",
+      "Oui : c'est là que se trouvent les stomates."
+    ],
+    "explanation": "Chez le laurier, les stomates sont presque tous sur la face inférieure : c'est par là que les gaz entrent et sortent. On ne peut pas généraliser à toutes les plantes à partir d'une seule observation."
+  },
+  {
+    "id": "c2-039",
+    "chapter": 2,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "Dans une mare, on observe une chaîne alimentaire. Choisis la conclusion valide.",
+    "vois": "les têtards mangent des algues, les larves de libellule mangent les têtards et les poissons mangent les larves de libellule.",
+    "sais": "les algues sont des êtres vivants chlorophylliens qui fabriquent leur matière organique grâce à la lumière.",
+    "choices": [
+      "les algues sont les producteurs : la matière organique de toute la chaîne vient d'elles au départ",
+      "les poissons sont les producteurs car ils sont au bout de la chaîne",
+      "les têtards fabriquent leur matière organique grâce à la lumière",
+      "si les algues disparaissent, seuls les têtards seront touchés"
+    ],
+    "answer": 0,
+    "why": [
+      "Oui : ce sont elles qui produisent la matière organique.",
+      "Le bout de la chaîne est occupé par un consommateur, pas par un producteur.",
+      "Les têtards mangent des algues : ce sont des consommateurs.",
+      "Les larves et les poissons dépendent aussi, indirectement, des algues."
+    ],
+    "explanation": "Les algues fabriquent leur matière organique : ce sont les producteurs. Têtards, larves et poissons sont des consommateurs qui dépendent tous, directement ou non, de cette matière organique."
+  },
+  {
+    "id": "c2-040",
+    "chapter": 2,
+    "level": 3,
+    "type": "raisonnement",
+    "skill": "raisonnement",
+    "prompt": "On place des graines de blé en germination dans un bocal fermé à l'obscurité, avec un petit récipient d'eau de chaux. Un bocal témoin identique ne contient pas de graines. Choisis la conclusion valide.",
+    "vois": "l'eau de chaux se trouble dans le bocal avec les graines, mais pas dans le bocal témoin.",
+    "sais": "l'eau de chaux se trouble en présence de dioxyde de carbone.",
+    "choices": [
+      "les graines font de la photosynthèse à l'obscurité",
+      "les graines absorbent le dioxyde de carbone de l'air",
+      "les graines en germination rejettent du dioxyde de carbone : elles respirent",
+      "seuls les animaux rejettent du dioxyde de carbone"
+    ],
+    "answer": 2,
+    "why": [
+      "Il n'y a pas de lumière, et la photosynthèse absorbe du dioxyde de carbone au lieu d'en rejeter.",
+      "C'est l'inverse : l'eau de chaux se trouble, donc du dioxyde de carbone a été rejeté.",
+      "Oui : seules les graines diffèrent entre les deux bocaux.",
+      "L'expérience montre justement qu'un végétal en rejette aussi."
+    ],
+    "explanation": "Le dioxyde de carbone qui trouble l'eau de chaux vient des graines, puisque c'est la seule différence avec le témoin. Les graines vivantes respirent : elles consomment leurs réserves avec du dioxygène et rejettent du dioxyde de carbone."
+  }
+]
