@@ -60,9 +60,12 @@ export function setStatus(text) {
  * Fill a <dialog> with a retro window: title bar with close button, body, and action buttons.
  * Returns { body, actions }.
  */
-export function windowDialog(dialog, { title, titleId, paper = false, bodyClass = '', onClose }) {
-  const close = h('button', { type: 'button', class: 'close', 'aria-label': 'Close', text: '×' });
-  close.addEventListener('click', () => dialog.close());
+export function windowDialog(dialog, { title, titleId, paper = false, bodyClass = '', onClose, closable = true }) {
+  // closable: false = no × button and Escape does nothing (used for questions, which must be answered).
+  const close = closable ? h('button', { type: 'button', class: 'close', 'aria-label': 'Close', text: '×' }) : null;
+  close?.addEventListener('click', () => dialog.close());
+  dialog.oncancel = closable ? null : (e) => e.preventDefault();
+  dialog.onkeydown = closable ? null : (e) => { if (e.key === 'Escape') e.preventDefault(); };
   const body = h('div', { class: `dialog-body ${paper ? 'paper' : ''} ${bodyClass}`.trim() });
   const actions = h('div', { class: 'dialog-actions' });
   dialog.replaceChildren(

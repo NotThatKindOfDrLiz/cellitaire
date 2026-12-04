@@ -1,4 +1,5 @@
-// Renders one question in a dialog and resolves when the student continues or skips.
+// Renders one question in a dialog and resolves when the student continues. There is no skip (owner
+// decision); "skipped" is only returned if the dialog is closed by the app itself (e.g. progress reset).
 import { h, windowDialog, announce } from './dom.js';
 import { render as renderMarkup } from '../chem/notation.js';
 import { parseEquation } from '../chem/equation.js';
@@ -25,7 +26,7 @@ export function askQuestion(dialog, opts) {
     let done = false, settled = false, result = null;
     const finish = (value) => { if (settled) return; settled = true; dialog.close(); resolve(value); };
     const { body, actions } = windowDialog(dialog, {
-      title: contextLabel || 'Lab question', titleId: 'question-title', paper: false,
+      title: contextLabel || 'Lab question', titleId: 'question-title', paper: false, closable: false,
       onClose: () => { if (!settled) { settled = true; resolve(done ? { outcome: 'answered', correct: result?.correct } : { outcome: 'skipped' }); } },
     });
 
@@ -73,12 +74,10 @@ export function askQuestion(dialog, opts) {
     const report = buildReport(q, appVersion);
     body.append(feedback, report);
 
-    const skip = h('button', { type: 'button', text: 'Skip for now' });
     const submit = h('button', { type: 'button', class: 'primary', text: 'Check answer' });
     const cont = h('button', { type: 'button', class: 'primary', text: 'Back to the sample', hidden: true });
-    actions.append(skip, submit, cont);
+    actions.append(submit, cont);
 
-    skip.addEventListener('click', () => finish({ outcome: 'skipped' }));
     cont.addEventListener('click', () => finish({ outcome: 'answered', correct: result?.correct }));
     submit.addEventListener('click', () => {
       if (done) return;
@@ -92,7 +91,7 @@ export function askQuestion(dialog, opts) {
       input.lock(checked);
       const extra = onResult ? onResult(checked) : {};
       showFeedback(checked, extra || {});
-      submit.hidden = true; skip.hidden = true; cont.hidden = false;
+      submit.hidden = true; cont.hidden = false;
       cont.focus();
     });
     body.addEventListener('keydown', (e) => {

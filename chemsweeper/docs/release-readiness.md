@@ -104,4 +104,5 @@ check for "ChemSweeper" and the chemsweeper.com domain (not checked, not purchas
 Same repo and hosting path (extracredit.games/chemsweeper/); CC BY-NC-SA 4.0 licence; first seven
 modules; reward and cost values (config.js); question frequency defaults (Balanced); no-guess on by
 default; specimen collection as the "discovery" mechanic; removal of the non-functional sound toggle.
+Owner decisions after the preview: no skip button on questions (overrides the brief's "dismissible" requirement); stray "null" on the result screen fixed.
 The About text was set by the owner: Cellitaire was made for her daughter, then she got asked for more.

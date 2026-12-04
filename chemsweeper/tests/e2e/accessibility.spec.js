@@ -2,7 +2,7 @@
 // Passing these does not establish WCAG conformance; manual testing is still required.
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { fresh, startGame, setClassic, findQuestion, openQuestion } from './helpers.js';
+import { fresh, startGame, setClassic, findQuestion, openQuestion, answerAnything } from './helpers.js';
 
 const scan = async (page, include) => {
   let b = new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']);
@@ -29,8 +29,9 @@ test('question dialog has no automated a11y violations and restores focus', asyn
   await page.locator('#ask-question').focus();
   await openQuestion(page, q.id);
   expect(await scan(page, '#question')).toEqual([]);
-  await page.keyboard.press('Escape');
+  await answerAnything(page);
   await expect(page.locator('#question')).toBeHidden();
+  await expect(page.locator('#ask-question')).toBeFocused();
 });
 
 test('notebook, settings and periodic table pass automated checks', async ({ page }) => {

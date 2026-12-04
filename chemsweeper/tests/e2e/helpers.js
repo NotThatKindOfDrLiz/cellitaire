@@ -64,3 +64,14 @@ export async function openQuestion(page, id) {
   await page.evaluate((id) => { window.__q = window.chemsweeperDev.preview(id); }, id);
   await expect(page.locator('#question')).toBeVisible();
 }
+
+/** Give some answer to whatever question is open, check it, and continue. */
+export async function answerAnything(page) {
+  const d = page.locator('#question');
+  const first = d.locator('input[type="radio"], input[type="checkbox"]').first();
+  if (await first.count()) await first.check();
+  const num = d.locator('input[inputmode="decimal"]');
+  if (await num.count()) await num.fill('1');
+  await d.getByRole('button', { name: 'Check answer' }).click();
+  await d.getByRole('button', { name: 'Back to the sample' }).click();
+}

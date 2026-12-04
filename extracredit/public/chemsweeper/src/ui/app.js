@@ -624,15 +624,9 @@ function openStudy(preset = {}) {
       const r = await askNext({ contextLabel: `Lab Review · ${i + 1} of ${count}`, pool, study: session });
       if (!r) break;
       if (preset.keys) pool = pool.filter(p => !results.some(x => x.item.key === p.key));
-      if (r.outcome === 'skipped' && results.filter(x => x.outcome.outcome === 'skipped').length >= 3 && i < count - 1) {
-        // Three skips: offer to stop rather than pushing on.
-        if (!confirmStop()) break;
-      }
     }
     summary(results, modules);
   }
-
-  function confirmStop() { return true; }
 
   function weakest(pool) {
     const items = [...content.questions, ...TEMPLATES.map(t => ({ ...t, key: t.id }))];
@@ -789,7 +783,7 @@ function showHelp() {
       h('li', { text: 'Touch: tap reveals, long-press marks. Use the “Tap: reveal / mark” button to swap them. Drag to scroll big boards; +/− change tile size.' }),
       h('li', { text: 'Keyboard: Tab to the board, arrow keys to move, Enter or Space to reveal, F to mark, C to clear around a number.' })),
     h('h3', { text: 'Chemistry and energy' }),
-    p('Now and then a Lab question appears at a natural pause. Correct answers earn energy (kJ). Wrong answers and skips never cost you anything — missed questions come back later so you can check you’ve got them. You can also press “Lab question” any time.'),
+    p('Now and then a Lab question appears at a natural pause. Correct answers earn energy (kJ). Wrong answers never cost you anything — if you’re not sure, make your best guess and read the explanation. Missed questions come back later so you can check you’ve got them. You can also press “Lab question” any time.'),
     p('Spend energy on instruments: the Spectrometer proves one tile safe (and explains why), and the Probe tests a tile you choose. Using instruments marks a sample as assisted.'),
     h('h3', { text: 'No-guess samples' }),
     p('With no-guess on, every sample is checked by a solver before you play, so it can be finished by logic alone — no coin-flips needed.'),

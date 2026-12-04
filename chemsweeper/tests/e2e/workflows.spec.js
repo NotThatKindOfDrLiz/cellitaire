@@ -1,6 +1,6 @@
 // End-to-end student workflows (brief §26, workflows 1–15).
 import { test, expect } from '@playwright/test';
-import { fresh, tile, startGame, hiddenSafe, aHazard, revealAllSafe, setClassic, findQuestion, openQuestion } from './helpers.js';
+import { fresh, tile, startGame, hiddenSafe, aHazard, revealAllSafe, setClassic, findQuestion, openQuestion, answerAnything } from './helpers.js';
 
 const isMobile = (testInfo) => testInfo.project.name.startsWith('mobile');
 
@@ -103,16 +103,16 @@ test('5. spending energy on the Spectrometer marks the sample as assisted', asyn
   }
 });
 
-test('7. skipping a question returns to the game with no penalty', async ({ page }) => {
+test('7. questions have no skip: they must be answered, and answering returns to the game', async ({ page }) => {
   await fresh(page);
   const q = await findQuestion(page, 'mc');
   await openQuestion(page, q.id);
-  await page.getByRole('button', { name: 'Skip for now' }).click();
+  await expect(page.getByRole('button', { name: /skip/i })).toHaveCount(0);
+  await expect(page.locator('#question .close')).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#question')).toBeVisible();
+  await answerAnything(page);
   await expect(page.locator('#question')).toBeHidden();
-  const rec = await page.evaluate((id) => window.chemsweeperDev.save.learning.records[id], q.id);
-  expect(rec.wrong).toBe(0);
-  expect(rec.box).toBe(0);
-  expect(Number(await page.locator('#energy-value').textContent())).toBe(0);
 });
 
 test('8. completing a sample keeps progress and shows Analysis complete', async ({ page }) => {
@@ -161,7 +161,7 @@ test('11. choosing topics in Settings limits questions to those topics', async (
   for (let i = 0; i < 3; i++) {
     await page.locator('#ask-question').click();
     await expect(page.locator('#question .chip').first()).toHaveText('Chemical bonding');
-    await page.getByRole('button', { name: 'Skip for now' }).click();
+    await answerAnything(page);
   }
 });
 
@@ -172,7 +172,7 @@ test('12. a dedicated study session ends with a useful summary', async ({ page }
   await page.getByRole('button', { name: 'Start session' }).click();
   for (let i = 0; i < 5; i++) {
     await expect(page.locator('#question')).toBeVisible();
-    await page.getByRole('button', { name: 'Skip for now' }).click();
+    await answerAnything(page);
   }
   await expect(page.locator('#study-title')).toHaveText('Session summary');
   await page.getByRole('button', { name: 'Back to the game' }).click();
