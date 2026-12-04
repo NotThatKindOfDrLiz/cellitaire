@@ -1,0 +1,162 @@
+{
+  "module": "atomic-structure",
+  "topics": [
+    {
+      "id": "subatomic-particles",
+      "title": "Protons, neutrons and electrons",
+      "objectives": [
+        {
+          "id": "atom.particle-properties",
+          "text": "Students can state the relative mass, relative charge and location of protons, neutrons and electrons."
+        },
+        {
+          "id": "atom.atom-neutral",
+          "text": "Students can explain why atoms are electrically neutral and where most of an atom's mass is found."
+        }
+      ]
+    },
+    {
+      "id": "atomic-mass-number",
+      "title": "Atomic number and mass number",
+      "objectives": [
+        {
+          "id": "atom.atomic-number",
+          "text": "Students can explain that the atomic number (proton number) identifies an element."
+        },
+        {
+          "id": "atom.mass-number-neutrons",
+          "text": "Students can use atomic number and mass number to find the numbers of protons, neutrons and electrons in an atom."
+        },
+        {
+          "id": "atom.nuclide-notation",
+          "text": "Students can read and write nuclide notation such as [[^{39}_{19}K]] and distinguish mass number from relative atomic mass."
+        }
+      ]
+    },
+    {
+      "id": "isotopes",
+      "title": "Isotopes and relative atomic mass",
+      "objectives": [
+        {
+          "id": "atom.isotope-definition",
+          "text": "Students can define isotopes and identify isotopes of the same element."
+        },
+        {
+          "id": "atom.isotope-properties",
+          "text": "Students can explain why isotopes of an element have the same chemical properties but different physical properties."
+        },
+        {
+          "id": "atom.relative-atomic-mass",
+          "text": "Students can calculate relative atomic mass from isotopic masses and percentage abundances, and reason backwards from it."
+        }
+      ]
+    },
+    {
+      "id": "ions",
+      "title": "Ions",
+      "objectives": [
+        {
+          "id": "atom.ion-formation",
+          "text": "Students can explain that ions form when atoms gain or lose electrons, while the number of protons stays the same."
+        },
+        {
+          "id": "atom.ion-particle-count",
+          "text": "Students can work out the numbers of protons, neutrons and electrons in an ion from its symbol and charge."
+        }
+      ]
+    },
+    {
+      "id": "electron-arrangement",
+      "title": "Electron arrangement",
+      "objectives": [
+        {
+          "id": "atom.electron-configuration",
+          "text": "Students can write shell electron arrangements (for example 2,8,8,2) for atoms and simple ions with atomic numbers up to 20."
+        },
+        {
+          "id": "atom.valence-electrons",
+          "text": "Students can identify the number of valence (outer-shell) electrons from an electron arrangement."
+        },
+        {
+          "id": "atom.shell-model-limits",
+          "text": "Students can describe the shell diagram as a simplified model and state some of its limitations."
+        }
+      ]
+    },
+    {
+      "id": "atomic-models",
+      "title": "The development of atomic models",
+      "objectives": [
+        {
+          "id": "atom.model-history",
+          "text": "Students can outline the atomic models of Dalton, Thomson, Rutherford and Bohr in chronological order."
+        },
+        {
+          "id": "atom.gold-foil-evidence",
+          "text": "Students can explain how the results of the gold foil experiment led to the nuclear model of the atom."
+        },
+        {
+          "id": "atom.models-change-evidence",
+          "text": "Students can explain how scientific models are revised when new evidence appears, and why older models can still be useful."
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "isotopes-different-protons",
+      "text": "Isotopes of an element have different numbers of protons.",
+      "correction": "Isotopes have the same number of protons (so they are the same element) but different numbers of neutrons."
+    },
+    {
+      "id": "isotopes-radioactive",
+      "text": "All isotopes are radioactive.",
+      "correction": "Many isotopes are stable, for example carbon-12 and carbon-13. Only some isotopes, such as carbon-14, are radioactive."
+    },
+    {
+      "id": "mass-number-is-relative-atomic-mass",
+      "text": "The decimal number on the periodic table (such as 35.45 for chlorine) is the mass number of every atom of that element.",
+      "correction": "Mass number is a whole number for one particular atom. Relative atomic mass is a weighted average over all the naturally occurring isotopes, so it is often not a whole number."
+    },
+    {
+      "id": "ar-is-simple-average",
+      "text": "Relative atomic mass is the simple average of the isotopes' masses.",
+      "correction": "Relative atomic mass is a weighted average: each isotope's mass is multiplied by how common it is, so the result is closer to the mass of the most abundant isotope."
+    },
+    {
+      "id": "ions-change-protons",
+      "text": "Ions form when atoms gain or lose protons; a positive ion has gained protons.",
+      "correction": "In chemical reactions only electrons are gained or lost. A positive ion has lost electrons; a negative ion has gained electrons. The number of protons does not change."
+    },
+    {
+      "id": "electrons-significant-mass",
+      "text": "Electrons make up a significant part of an atom's mass.",
+      "correction": "An electron's mass is about 1/1836 of a proton's mass, so electrons contribute well under 0.1% of an atom's mass. Almost all the mass is in the nucleus."
+    },
+    {
+      "id": "neutrons-equal-protons",
+      "text": "An atom always has the same number of neutrons as protons.",
+      "correction": "The number of neutrons is often different from the number of protons, especially in heavier atoms, and it differs between isotopes of the same element."
+    },
+    {
+      "id": "atom-mostly-solid",
+      "text": "Atoms are solid balls with their mass spread evenly throughout.",
+      "correction": "Almost all of an atom's mass is in a tiny, dense nucleus; most of the atom's volume is occupied only by electrons and is otherwise empty space."
+    },
+    {
+      "id": "shells-are-orbits",
+      "text": "Electrons travel around the nucleus in fixed circular paths, exactly as drawn in shell diagrams.",
+      "correction": "Shells represent energy levels. Electrons do not follow fixed circular tracks; modern models describe where an electron is likely to be found. Shell diagrams are a useful simplification."
+    },
+    {
+      "id": "same-electrons-same-element",
+      "text": "Particles with the same electron arrangement are the same element.",
+      "correction": "The number of protons decides the element. [[Na^+]], [[Ne]] and [[F^-]] all have the arrangement 2,8 but are different species with different numbers of protons."
+    },
+    {
+      "id": "old-models-useless",
+      "text": "Because older atomic models have been replaced, they were simply wrong and useless.",
+      "correction": "Each model explained the evidence available at the time and was improved when new evidence appeared. Simpler models are still useful for explaining many ideas."
+    }
+  ]
+}

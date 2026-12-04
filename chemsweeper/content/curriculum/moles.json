@@ -1,0 +1,153 @@
+{
+  "module": "moles",
+  "topics": [
+    {
+      "id": "relative-mass",
+      "title": "Relative atomic and formula mass",
+      "objectives": [
+        {
+          "id": "mol.ar-definition",
+          "text": "Students can define relative atomic mass (Ar) as the weighted mean mass of an element's atoms compared with 1/12 of the mass of a carbon-12 atom."
+        },
+        {
+          "id": "mol.calculate-mr",
+          "text": "Students can calculate relative formula mass (Mr) from given Ar values, including formulas with brackets and water of crystallisation."
+        }
+      ]
+    },
+    {
+      "id": "the-mole",
+      "title": "The mole and the Avogadro constant",
+      "objectives": [
+        {
+          "id": "mol.mole-definition",
+          "text": "Students can describe the mole as an amount containing 6.022 × 10^{23} specified particles and explain why one mole of different substances has different masses."
+        },
+        {
+          "id": "mol.particles-moles",
+          "text": "Students can convert between amount (mol) and number of particles using the Avogadro constant."
+        },
+        {
+          "id": "mol.atoms-in-molecules",
+          "text": "Students can work out the amount or number of atoms or ions contained in a given amount of a compound."
+        }
+      ]
+    },
+    {
+      "id": "molar-mass",
+      "title": "Molar mass",
+      "objectives": [
+        {
+          "id": "mol.molar-mass-units",
+          "text": "Students can relate molar mass (g mol^{-1}) to Mr and use correct units."
+        },
+        {
+          "id": "mol.mass-moles",
+          "text": "Students can use n = m / M to convert between mass and amount in context."
+        }
+      ]
+    },
+    {
+      "id": "mole-ratios",
+      "title": "Mole ratios and reacting masses",
+      "objectives": [
+        {
+          "id": "mol.mole-ratio-from-equation",
+          "text": "Students can use the coefficients of a balanced equation as a mole ratio."
+        },
+        {
+          "id": "mol.reacting-masses",
+          "text": "Students can calculate the mass of a reactant or product from the mass of another, using a balanced equation."
+        }
+      ]
+    },
+    {
+      "id": "limiting-yield",
+      "title": "Limiting reactant and percentage yield",
+      "objectives": [
+        {
+          "id": "mol.limiting-reactant",
+          "text": "Students can identify the limiting reactant by comparing amounts in moles with the equation's ratio, and use it to calculate the maximum amount of product."
+        },
+        {
+          "id": "mol.excess-remaining",
+          "text": "Students can calculate how much of the excess reactant is left over."
+        },
+        {
+          "id": "mol.percentage-yield",
+          "text": "Students can calculate theoretical and percentage yield and suggest reasons why actual yield differs from theoretical yield."
+        }
+      ]
+    },
+    {
+      "id": "empirical-formula",
+      "title": "Empirical and molecular formulas",
+      "objectives": [
+        {
+          "id": "mol.empirical-from-mass",
+          "text": "Students can determine an empirical formula from the masses of elements in a compound."
+        },
+        {
+          "id": "mol.empirical-from-percent",
+          "text": "Students can determine an empirical formula from percentage composition by mass."
+        },
+        {
+          "id": "mol.molecular-from-empirical",
+          "text": "Students can find a molecular formula from an empirical formula and the relative molecular mass."
+        }
+      ]
+    },
+    {
+      "id": "concentration",
+      "title": "Concentration of solutions",
+      "objectives": [
+        {
+          "id": "mol.concentration",
+          "text": "Students can calculate the concentration of a solution in mol/dm^{3} from the amount of solute and the volume of solution, converting cm^{3} to dm^{3}."
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "mole-same-mass",
+      "text": "One mole of any substance has the same mass.",
+      "correction": "One mole of any substance contains the same number of particles (6.022 × 10^{23}), but particles of different substances have different masses, so their molar masses differ: 1 mol of Fe is 55.8 g while 1 mol of S is 32.1 g."
+    },
+    {
+      "id": "mole-is-mass",
+      "text": "The mole is a unit of mass, like the gram.",
+      "correction": "The mole is the SI unit of amount of substance, a way of counting particles. Mass is converted to amount using molar mass."
+    },
+    {
+      "id": "molecules-vs-atoms",
+      "text": "One mole of O2 contains 6.022 × 10^{23} oxygen atoms.",
+      "correction": "One mole of O2 contains 6.022 × 10^{23} molecules. Each molecule has two atoms, so there are 2 × 6.022 × 10^{23} oxygen atoms."
+    },
+    {
+      "id": "mass-ratio-equals-mole-ratio",
+      "text": "The coefficients in an equation give the ratio of masses that react.",
+      "correction": "Coefficients give the ratio of amounts in moles. Convert masses to moles before using the ratio, then convert back."
+    },
+    {
+      "id": "limiting-is-smaller-mass",
+      "text": "The limiting reactant is whichever reactant has the smaller mass.",
+      "correction": "The limiting reactant is the one that runs out first. You find it by converting to moles and comparing with the mole ratio in the equation."
+    },
+    {
+      "id": "high-yield-good",
+      "text": "A percentage yield above 100% means the experiment worked especially well.",
+      "correction": "You cannot make more product than the theoretical maximum. A yield above 100% points to an impure or wet product, or a measurement or calculation error."
+    },
+    {
+      "id": "empirical-from-mass-ratio",
+      "text": "The empirical formula is the ratio of the masses of the elements.",
+      "correction": "The empirical formula is the ratio of the numbers of atoms (moles). Divide each mass by the element's Ar before finding the ratio."
+    },
+    {
+      "id": "mr-has-units",
+      "text": "Relative formula mass Mr is measured in grams.",
+      "correction": "Mr is a ratio, so it has no units. Molar mass M has the same number but the unit g mol^{-1}."
+    }
+  ]
+}

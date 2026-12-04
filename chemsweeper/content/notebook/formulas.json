@@ -1,0 +1,211 @@
+{
+  "module": "formulas",
+  "title": "Formulas and naming",
+  "summary": "A chemical formula tells you which elements are in a substance and in what ratio. Ionic formulas are built by balancing ion charges; covalent names use prefixes to show how many atoms are present. Names and formulas must match exactly, because a small change in either means a different substance.",
+  "concepts": [
+    {
+      "topic": "symbols-formulas",
+      "title": "Symbols, formulas, subscripts and coefficients",
+      "body": [
+        "Each element has a symbol of one or two letters. The first letter is always a capital and the second is always lower case, so Co is cobalt while [[CO]] is carbon monoxide.",
+        "A formula shows the elements in a substance and the ratio of their atoms. A subscript applies to the symbol or bracket just before it: [[Ca(OH)2]] has one Ca, two O and two H.",
+        "A coefficient, written in front of a formula, counts whole formula units or molecules. [[3H2O]] means three water molecules (6 H and 3 O). Changing a coefficient changes the amount; changing a subscript changes the substance."
+      ]
+    },
+    {
+      "topic": "ion-charges",
+      "title": "Predicting ion charges",
+      "body": [
+        "Metals lose electrons and form positive ions. Group 1 forms 1+ ions, Group 2 forms 2+ ions and aluminium (Group 13) forms [[Al^3+]].",
+        "Non-metals in Groups 15-17 gain electrons and form negative ions. The charge is the group number minus 18: nitride [[N^3-]], oxide [[O^2-]], sulfide [[S^2-]], fluoride [[F^-]], chloride [[Cl^-]], bromide [[Br^-]], iodide [[I^-]].",
+        "Many transition metals can form more than one ion, for example [[Fe^2+]] and [[Fe^3+]], or [[Cu^+]] and [[Cu^2+]]. Their names include a Roman numeral. Silver usually forms [[Ag^+]] and zinc forms [[Zn^2+]]."
+      ]
+    },
+    {
+      "topic": "ion-charges",
+      "title": "Common polyatomic ions",
+      "body": [
+        "A polyatomic ion is a group of covalently bonded atoms that carries one overall charge. Keep it together as a unit; never change its subscripts.",
+        "Hydroxide [[OH^-]] · nitrate [[NO3^-]] · hydrogencarbonate [[HCO3^-]] (all 1-).",
+        "Sulfate [[SO4^2-]] · carbonate [[CO3^2-]] (both 2-).",
+        "Phosphate [[PO4^3-]] (3-).",
+        "Ammonium [[NH4^+]] (1+), the common positive polyatomic ion.",
+        "Endings: -ide usually means a single-element ion (sulfide [[S^2-]]); -ate means an oxygen-containing ion (sulfate [[SO4^2-]])."
+      ]
+    },
+    {
+      "topic": "ionic-formulas",
+      "title": "Writing ionic formulas",
+      "body": [
+        "An ionic compound has no overall charge, so the total positive charge must equal the total negative charge.",
+        "Method: write both ions with their charges, find the lowest common multiple of the charge sizes, and work out how many of each ion you need. Write the positive ion first. Example: [[Al^3+]] and [[O^2-]] give [[Al2O3]] (6+ and 6-).",
+        "If you need more than one of a polyatomic ion, put it in brackets: [[Ca(OH)2]], [[(NH4)2SO4]], [[Al2(SO4)3]]. Ionic formulas are always written in their simplest ratio: [[MgO]], not Mg2O2."
+      ]
+    },
+    {
+      "topic": "naming-ionic",
+      "title": "Naming ionic compounds",
+      "body": [
+        "Name the positive ion first, then the negative ion: [[NaCl]] is sodium chloride; [[K2CO3]] is potassium carbonate. Do not use prefixes for ionic compounds.",
+        "For metals with more than one possible charge, show the charge as a Roman numeral in brackets: [[FeCl2]] is iron(II) chloride and [[FeCl3]] is iron(III) chloride. Work out the metal's charge from the known charge of the negative ion.",
+        "The Roman numeral is a charge, not a count. Iron(III) oxide is [[Fe2O3]]: two [[Fe^3+]] ions balance three [[O^2-]] ions."
+      ]
+    },
+    {
+      "topic": "naming-covalent",
+      "title": "Naming binary covalent compounds",
+      "body": [
+        "Compounds of two non-metals are usually covalent. Their names use prefixes to show the number of each atom: mono- 1, di- 2, tri- 3, tetra- 4, penta- 5, hexa- 6.",
+        "Mono- is left off the first element: [[CO]] is carbon monoxide, [[CO2]] is carbon dioxide, [[SO3]] is sulfur trioxide, [[N2O4]] is dinitrogen tetroxide. The second element ends in -ide.",
+        "Textbooks differ on dropping a vowel: 'tetroxide' and 'tetraoxide' are both seen; IUPAC 2005 recommends keeping the 'a' (tetraoxide), except that 'monoxide' is always written that way."
+      ]
+    },
+    {
+      "topic": "oxidation-states",
+      "title": "Oxidation states (introduction)",
+      "body": [
+        "An oxidation state is a number that tracks electrons in a compound. Basic rules: an uncombined element is 0; a simple ion equals its charge; oxygen is usually -2; hydrogen is usually +1; the oxidation states add up to the overall charge (0 for a compound).",
+        "Example: in [[SO2]], 2 × (-2) = -4, so S is +4. In [[SO4^2-]], x + 4 × (-2) = -2, so S is +6.",
+        "The Roman numeral in a name such as iron(III) chloride is the metal's oxidation state."
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "title": "Formula from a name with a polyatomic ion",
+      "problem": "Write the formula of ammonium phosphate.",
+      "steps": [
+        "Ions: ammonium [[NH4^+]] and phosphate [[PO4^3-]].",
+        "To balance 3- you need three 1+ ions.",
+        "There is more than one ammonium ion, so it goes in brackets."
+      ],
+      "answer": "[[(NH4)3PO4]]"
+    },
+    {
+      "title": "Name from a formula with a transition metal",
+      "problem": "Name [[Fe(NO3)3]].",
+      "steps": [
+        "Nitrate is [[NO3^-]]; three of them give 3-.",
+        "One iron ion balances this, so it is [[Fe^3+]].",
+        "Iron has more than one common charge, so include the Roman numeral."
+      ],
+      "answer": "iron(III) nitrate"
+    },
+    {
+      "title": "Counting atoms with brackets and a coefficient",
+      "problem": "How many atoms of each element are shown in [[2Mg(NO3)2]]?",
+      "steps": [
+        "One [[Mg(NO3)2]] contains 1 Mg, 2 N and 6 O.",
+        "The coefficient 2 doubles everything."
+      ],
+      "answer": "2 Mg, 4 N and 12 O atoms (18 atoms in total)."
+    },
+    {
+      "title": "Naming a covalent compound",
+      "problem": "Name [[PCl5]] and write the formula of dinitrogen monoxide.",
+      "steps": [
+        "Both compounds contain only non-metals, so use prefixes.",
+        "[[PCl5]]: one P (no prefix), five Cl (penta-).",
+        "Dinitrogen monoxide: two N, one O."
+      ],
+      "answer": "[[PCl5]] is phosphorus pentachloride; dinitrogen monoxide is [[N2O]]."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Charge balance in an ionic compound",
+      "expression": "(number of cations × cation charge) + (number of anions × anion charge) = 0",
+      "meaning": "Total positive charge equals total negative charge, e.g. 2 × (+3) + 3 × (-2) = 0 for [[Al2O3]]."
+    },
+    {
+      "name": "Simple ion charge for non-metals",
+      "expression": "charge = group number - 18",
+      "meaning": "For Groups 15-17: N 15 - 18 = -3, O 16 - 18 = -2, Cl 17 - 18 = -1."
+    },
+    {
+      "name": "Oxidation state sum",
+      "expression": "sum of oxidation states = overall charge",
+      "meaning": "0 for a neutral compound; equal to the ion charge for an ion."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "symbol",
+      "definition": "One or two letters representing an element, e.g. Na for sodium. First letter capital, second lower case."
+    },
+    {
+      "term": "formula",
+      "definition": "A combination of symbols and subscripts showing the elements in a substance and the ratio of their atoms."
+    },
+    {
+      "term": "subscript",
+      "definition": "A small number written after a symbol or bracket, showing how many of that atom or group are in one formula unit."
+    },
+    {
+      "term": "coefficient",
+      "definition": "A number written in front of a formula in an equation, showing how many formula units or molecules there are."
+    },
+    {
+      "term": "ion",
+      "definition": "An atom or group of atoms with an overall electric charge because electrons have been lost or gained."
+    },
+    {
+      "term": "cation",
+      "definition": "A positively charged ion, such as [[Na^+]] or [[NH4^+]]."
+    },
+    {
+      "term": "anion",
+      "definition": "A negatively charged ion, such as [[Cl^-]] or [[SO4^2-]]."
+    },
+    {
+      "term": "polyatomic ion",
+      "definition": "An ion made of two or more covalently bonded atoms, such as nitrate [[NO3^-]]."
+    },
+    {
+      "term": "formula unit",
+      "definition": "The simplest ratio of ions in an ionic compound, e.g. one [[Ca^2+]] and two [[Cl^-]] in [[CaCl2]]."
+    },
+    {
+      "term": "ionic compound",
+      "definition": "A compound made of positive and negative ions held together by electrostatic attraction, typically a metal with a non-metal."
+    },
+    {
+      "term": "covalent compound",
+      "definition": "A compound made of atoms that share electrons, typically two or more non-metals."
+    },
+    {
+      "term": "Roman numeral (Stock notation)",
+      "definition": "A number in brackets after a metal's name giving its charge or oxidation state, e.g. copper(II)."
+    },
+    {
+      "term": "oxidation state",
+      "definition": "A number assigned to an atom to keep track of electrons; for a simple ion it equals the ion's charge."
+    },
+    {
+      "term": "-ide",
+      "definition": "Name ending for a simple negative ion of one element, e.g. oxide, chloride; also used for the second element in covalent binary names."
+    },
+    {
+      "term": "-ate",
+      "definition": "Name ending for a polyatomic negative ion containing oxygen, e.g. nitrate, sulfate, carbonate."
+    }
+  ],
+  "misconceptions": [
+    "subscript-coefficient-same",
+    "roman-numeral-is-count",
+    "prefixes-for-ionic",
+    "brackets-optional",
+    "polyatomic-ion-splits",
+    "formula-not-simplified",
+    "ide-ate-same",
+    "nonmetal-charge-equals-group",
+    "capitalisation-irrelevant"
+  ],
+  "sources": [
+    "openstax-chem2e-ch2",
+    "iupac-red-book-2005",
+    "openstax-chem2e-ch4",
+    "openstax-chem2e-ch7",
+    "iupac-periodic-table"
+  ]
+}

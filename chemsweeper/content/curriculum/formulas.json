@@ -1,0 +1,156 @@
+{
+  "module": "formulas",
+  "topics": [
+    {
+      "id": "symbols-formulas",
+      "title": "Symbols, formulas and counting atoms",
+      "objectives": [
+        {
+          "id": "nom.symbol-vs-formula",
+          "text": "Students can distinguish element symbols from chemical formulas and write symbols with correct capitalisation."
+        },
+        {
+          "id": "nom.count-atoms",
+          "text": "Students can count the atoms of each element shown in a formula, including formulas with brackets and coefficients."
+        },
+        {
+          "id": "nom.subscript-coefficient",
+          "text": "Students can explain the different meanings of subscripts and coefficients."
+        }
+      ]
+    },
+    {
+      "id": "ion-charges",
+      "title": "Ions and their charges",
+      "objectives": [
+        {
+          "id": "nom.charge-from-group",
+          "text": "Students can predict the charge on simple ions of main-group elements from their group in the periodic table."
+        },
+        {
+          "id": "nom.polyatomic-ions",
+          "text": "Students can recall the formulas and charges of common polyatomic ions (hydroxide, nitrate, sulfate, carbonate, hydrogencarbonate, ammonium, phosphate)."
+        },
+        {
+          "id": "nom.ion-naming",
+          "text": "Students can name simple ions, using the element name for cations and the -ide ending for simple anions."
+        }
+      ]
+    },
+    {
+      "id": "ionic-formulas",
+      "title": "Writing formulas of ionic compounds",
+      "objectives": [
+        {
+          "id": "nom.balance-charge",
+          "text": "Students can write the formula of an ionic compound by balancing the total positive and negative charge."
+        },
+        {
+          "id": "nom.brackets",
+          "text": "Students can use brackets correctly when a formula contains more than one of a polyatomic ion."
+        },
+        {
+          "id": "nom.formula-from-name",
+          "text": "Students can write the formula of an ionic compound from its name, including names with Roman numerals."
+        }
+      ]
+    },
+    {
+      "id": "naming-ionic",
+      "title": "Naming ionic compounds",
+      "objectives": [
+        {
+          "id": "nom.name-binary-ionic",
+          "text": "Students can name binary ionic compounds from their formulas."
+        },
+        {
+          "id": "nom.name-polyatomic-compound",
+          "text": "Students can name ionic compounds that contain polyatomic ions."
+        },
+        {
+          "id": "nom.roman-numerals",
+          "text": "Students can use Roman numerals to show the charge of a metal ion that can have more than one charge, such as iron(II)/iron(III) and copper(I)/copper(II)."
+        }
+      ]
+    },
+    {
+      "id": "naming-covalent",
+      "title": "Naming binary covalent compounds",
+      "objectives": [
+        {
+          "id": "nom.covalent-prefixes",
+          "text": "Students can name binary covalent compounds using the prefixes mono-, di-, tri-, tetra- and penta-."
+        },
+        {
+          "id": "nom.covalent-formula-from-name",
+          "text": "Students can write the formula of a binary covalent compound from its name."
+        },
+        {
+          "id": "nom.ionic-vs-covalent-naming",
+          "text": "Students can decide whether a compound should be named with charges (ionic) or with prefixes (covalent), and justify the choice."
+        }
+      ]
+    },
+    {
+      "id": "oxidation-states",
+      "title": "Introducing oxidation states",
+      "objectives": [
+        {
+          "id": "nom.assign-oxidation-state",
+          "text": "Students can assign oxidation states in simple compounds and ions using basic rules (elements are 0, oxygen is usually -2, hydrogen is usually +1, the sum equals the overall charge)."
+        },
+        {
+          "id": "nom.oxidation-state-roman",
+          "text": "Students can connect the Roman numeral in a name to the oxidation state of the metal."
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "subscript-coefficient-same",
+      "text": "A subscript and a coefficient do the same job, so changing either one just changes 'how much' of the substance there is.",
+      "correction": "A coefficient tells you how many formula units or molecules there are. A subscript is part of the formula itself; changing it describes a different substance (for example, H2O is water but H2O2 is hydrogen peroxide)."
+    },
+    {
+      "id": "roman-numeral-is-count",
+      "text": "The Roman numeral in a name such as iron(III) chloride tells you how many metal atoms are in the formula.",
+      "correction": "The Roman numeral gives the charge (oxidation state) of the metal ion. Iron(III) chloride contains Fe3+ ions, so its formula is FeCl3, with one iron per formula unit."
+    },
+    {
+      "id": "prefixes-for-ionic",
+      "text": "Ionic compounds should be named with prefixes, for example 'calcium dichloride'.",
+      "correction": "Prefixes are used for binary covalent compounds. In ionic compounds the ion charges fix the ratio, so the name does not need prefixes: CaCl2 is calcium chloride."
+    },
+    {
+      "id": "brackets-optional",
+      "text": "Brackets in formulas such as Ca(OH)2 are optional decoration; CaOH2 means the same thing.",
+      "correction": "A subscript after a bracket multiplies everything inside it. Ca(OH)2 has two O and two H; CaOH2 would show one O and two H, which is not calcium hydroxide."
+    },
+    {
+      "id": "polyatomic-ion-splits",
+      "text": "A polyatomic ion such as nitrate or sulfate can be split into separate ions or its subscripts changed to balance charge.",
+      "correction": "A polyatomic ion is a fixed group of covalently bonded atoms that carries one overall charge. To balance charge you change how many of the whole ion are present (using brackets), never the atoms inside it."
+    },
+    {
+      "id": "formula-not-simplified",
+      "text": "Ionic formulas should keep the 'crossed-over' numbers even when they share a factor, for example Mg2O2.",
+      "correction": "Ionic formulas show the simplest whole-number ratio of ions. Mg2+ and O2- combine 1:1, so the formula is MgO."
+    },
+    {
+      "id": "ide-ate-same",
+      "text": "Names ending in -ide and -ate mean the same thing (sulfide and sulfate are interchangeable).",
+      "correction": "-ide usually means a simple ion of one element (sulfide, S2-). -ate means a polyatomic ion that contains oxygen (sulfate, SO4 2-). They are different ions and give different compounds."
+    },
+    {
+      "id": "nonmetal-charge-equals-group",
+      "text": "Non-metals form positive ions whose charge equals their group number (for example O6+).",
+      "correction": "Non-metals in Groups 15-17 usually gain electrons to form negative ions. The charge is the group number minus 18 (for example oxygen, Group 16, forms O2-; chlorine, Group 17, forms Cl-)."
+    },
+    {
+      "id": "capitalisation-irrelevant",
+      "text": "Capital letters in symbols and formulas do not matter, so Co and CO mean the same thing.",
+      "correction": "A new capital letter starts a new element symbol. Co is the element cobalt; CO is carbon monoxide, a compound of carbon and oxygen."
+    }
+  ]
+}

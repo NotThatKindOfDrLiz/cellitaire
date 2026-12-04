@@ -1,0 +1,2034 @@
+{
+  "module": "bonding",
+  "questions": [
+    {
+      "id": "bond-001",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-formation",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Ionic bonding usually occurs between which kinds of elements?",
+      "choices": [
+        {
+          "text": "Two non-metals",
+          "why": "Two non-metals usually share electrons, forming covalent bonds."
+        },
+        {
+          "text": "A metal and a non-metal"
+        },
+        {
+          "text": "Two metals",
+          "why": "Metal atoms bond to each other by metallic bonding."
+        },
+        {
+          "text": "A noble gas and a metal",
+          "why": "Noble gases have a stable outer arrangement and do not form ionic compounds with metals."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Metal atoms lose electrons to form positive ions and non-metal atoms gain them to form negative ions; the ions then attract each other.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7",
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-002",
+      "v": 1,
+      "module": "bonding",
+      "topic": "covalent-bonding",
+      "objective": "bond.covalent-sharing",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is a single covalent bond?",
+      "choices": [
+        {
+          "text": "The transfer of an electron from a metal to a non-metal",
+          "why": "That describes how ions form in ionic bonding."
+        },
+        {
+          "text": "The attraction between positive ions and delocalised electrons",
+          "why": "That describes metallic bonding."
+        },
+        {
+          "text": "A weak attraction between neighbouring molecules",
+          "why": "That is an intermolecular force, which is much weaker than a covalent bond."
+        },
+        {
+          "text": "A pair of electrons shared between two atoms"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A single covalent bond is a shared pair of electrons, attracted to the nuclei of both atoms.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-003",
+      "v": 1,
+      "module": "bonding",
+      "topic": "metallic-bonding",
+      "objective": "bond.metallic-model",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which description best matches metallic bonding?",
+      "choices": [
+        {
+          "text": "Positive metal ions in a sea of delocalised electrons"
+        },
+        {
+          "text": "A lattice of negative metal ions held together by free protons",
+          "why": "Metal atoms lose electrons, so they form positive ions; protons stay in the nuclei."
+        },
+        {
+          "text": "Pairs of metal atoms each sharing one fixed pair of electrons",
+          "why": "In metals the outer electrons are not fixed between two atoms; they move throughout the structure."
+        },
+        {
+          "text": "Positive and negative ions held in a regular lattice",
+          "why": "That describes an ionic lattice, formed between metals and non-metals."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "In a metal, outer electrons are delocalised and shared across the whole structure. The attraction between the positive ions and these electrons is the metallic bond.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-004",
+      "v": 1,
+      "module": "bonding",
+      "topic": "covalent-bonding",
+      "objective": "bond.multiple-bonds",
+      "level": 1,
+      "type": "numeric",
+      "prompt": "How many electrons are shared in a triple covalent bond?",
+      "answer": 6,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": "electrons",
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Each covalent bond is one shared pair. A triple bond has three shared pairs, so 3 × 2 = 6 electrons, as in [[N2]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-005",
+      "v": 1,
+      "module": "bonding",
+      "topic": "molecular-shapes",
+      "objective": "bond.vsepr-shapes",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the shape of a methane molecule, [[CH4]]?",
+      "choices": [
+        {
+          "text": "Linear",
+          "why": "Linear shapes have two electron regions around the central atom; carbon here has four bonding pairs."
+        },
+        {
+          "text": "Bent",
+          "why": "Bent molecules have lone pairs on the central atom; methane has none."
+        },
+        {
+          "text": "Tetrahedral"
+        },
+        {
+          "text": "Trigonal pyramidal",
+          "why": "Trigonal pyramidal needs three bonding pairs and one lone pair, as in [[NH3]]."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Four bonding pairs repel each other equally and spread out to a tetrahedral arrangement, with H–C–H angles of about 109.5°.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-006",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-types",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the strongest type of intermolecular force between water molecules?",
+      "choices": [
+        {
+          "text": "Covalent bonds",
+          "why": "Covalent bonds hold the atoms together inside each water molecule; they are not forces between molecules."
+        },
+        {
+          "text": "Ionic bonds",
+          "why": "Water is made of molecules, not ions, so there are no ionic bonds."
+        },
+        {
+          "text": "Metallic bonds",
+          "why": "Metallic bonding occurs only in metals."
+        },
+        {
+          "text": "Hydrogen bonds"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Water molecules have H atoms bonded to O, so hydrogen bonding forms between them. They also have weaker London and dipole–dipole forces.",
+      "misconceptions": [
+        "hydrogen-bond-is-covalent"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-007",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.conductivity",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: solid ionic compounds conduct electricity.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. The ions in a solid ionic lattice are held in fixed positions. Ionic compounds conduct only when molten or dissolved in water, when the ions can move.",
+      "misconceptions": [
+        "solid-ionic-conducts"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-008",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-formation",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the charge on a magnesium ion in magnesium oxide?",
+      "choices": [
+        {
+          "text": "2−",
+          "why": "Metal atoms lose electrons, so they form positive ions."
+        },
+        {
+          "text": "1+",
+          "why": "Magnesium has two outer electrons, and it loses both."
+        },
+        {
+          "text": "2+"
+        },
+        {
+          "text": "6+",
+          "why": "Six is the number of outer electrons in oxygen, not the number magnesium loses."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Magnesium (2,8,2) loses its two outer electrons to form [[Mg^2+]], with the arrangement 2,8.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7",
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-009",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.giant-covalent",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What type of structure does graphite have?",
+      "choices": [
+        {
+          "text": "Simple molecular",
+          "why": "Graphite has no separate small molecules; its layers are huge networks of bonded carbon atoms."
+        },
+        {
+          "text": "Giant covalent"
+        },
+        {
+          "text": "Giant ionic",
+          "why": "Graphite contains only carbon atoms, so there are no oppositely charged ions."
+        },
+        {
+          "text": "Metallic",
+          "why": "Graphite conducts electricity, but carbon is a non-metal and graphite does not have metallic bonding."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Graphite is a giant covalent structure: each carbon atom is covalently bonded to three others in flat layers.",
+      "misconceptions": [
+        "only-metals-conduct"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-010",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-lattice",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What particles make up solid sodium chloride?",
+      "choices": [
+        {
+          "text": "[[NaCl]] molecules",
+          "why": "Sodium chloride contains no separate molecules; [[NaCl]] shows the 1 : 1 ratio of ions."
+        },
+        {
+          "text": "Neutral sodium atoms and chlorine atoms",
+          "why": "Electrons have transferred from sodium to chlorine, so the particles are charged ions."
+        },
+        {
+          "text": "[[Na^+]] and [[Cl^-]] ions in a lattice"
+        },
+        {
+          "text": "Delocalised electrons and positive ions",
+          "why": "That describes a metal, not an ionic compound."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Sodium chloride is a giant ionic lattice of [[Na^+]] and [[Cl^-]] ions, each ion surrounded by ions of the opposite charge.",
+      "misconceptions": [
+        "ionic-compounds-are-molecules"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-011",
+      "v": 1,
+      "module": "bonding",
+      "topic": "covalent-bonding",
+      "objective": "bond.covalent-sharing",
+      "level": 1,
+      "type": "numeric",
+      "prompt": "How many covalent bonds does a carbon atom usually form in its compounds?",
+      "answer": 4,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": "bonds",
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Carbon has 4 outer electrons and usually shares all four, forming four covalent bonds and reaching 8 outer electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-012",
+      "v": 1,
+      "module": "bonding",
+      "topic": "covalent-bonding",
+      "objective": "bond.lewis-interpretation",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is a pair of outer-shell electrons that is not involved in bonding called?",
+      "choices": [
+        {
+          "text": "A bonding pair",
+          "why": "A bonding pair is shared between two atoms."
+        },
+        {
+          "text": "A lone pair"
+        },
+        {
+          "text": "A delocalised pair",
+          "why": "Delocalised electrons are spread over many atoms, as in metals or graphite."
+        },
+        {
+          "text": "An ion pair",
+          "why": "An ion pair is a positive and a negative ion together, not a pair of electrons."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A lone pair (non-bonding pair) belongs to one atom only and is not shared. Lone pairs affect molecular shape.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-013",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-formation",
+      "level": 2,
+      "type": "mc",
+      "prompt": "When sodium reacts with chlorine, why does each sodium atom form an [[Na^+]] ion?",
+      "choices": [
+        {
+          "text": "It loses its one outer electron, leaving the arrangement 2,8."
+        },
+        {
+          "text": "It gains seven electrons to complete its outer shell.",
+          "why": "Gaining seven electrons would need far more energy than losing one."
+        },
+        {
+          "text": "It loses a proton from its nucleus.",
+          "why": "Chemical reactions do not change the nucleus; ions form by gaining or losing electrons."
+        },
+        {
+          "text": "It shares its outer electron with a chlorine atom to make a bond.",
+          "why": "Sharing electrons makes a covalent bond. Between sodium and chlorine the electron is transferred."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Sodium (2,8,1) loses its outer electron to chlorine. It still has 11 protons but only 10 electrons, so the charge is 1+.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-014",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-lattice",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What holds the ions together in an ionic compound?",
+      "choices": [
+        {
+          "text": "Shared pairs of electrons between neighbouring sodium and chlorine atoms",
+          "why": "Shared pairs are covalent bonds. In an ionic compound the electrons have been transferred."
+        },
+        {
+          "text": "Electrostatic attraction between oppositely charged ions"
+        },
+        {
+          "text": "The transfer of electrons itself",
+          "why": "The transfer is how the ions form. The bond is the attraction between the ions that results."
+        },
+        {
+          "text": "Weak forces between [[NaCl]] molecules",
+          "why": "There are no separate molecules in an ionic lattice, and the attractions are strong."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Positive and negative ions attract each other strongly. Each ion attracts all the oppositely charged ions around it, which builds a giant lattice.",
+      "misconceptions": [
+        "ionic-bond-is-the-transfer",
+        "ionic-compounds-are-molecules"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-015",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-formula",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Magnesium forms [[Mg^2+]] ions and chlorine forms [[Cl^-]] ions. What is the formula of magnesium chloride?",
+      "choices": [
+        {
+          "text": "[[MgCl]]",
+          "why": "This would have a total charge of 2+ − 1 = 1+, so it is not neutral."
+        },
+        {
+          "text": "[[Mg2Cl]]",
+          "why": "Two magnesium ions give 4+, and one chloride gives only 1−."
+        },
+        {
+          "text": "[[MgCl2]]"
+        },
+        {
+          "text": "[[MgCl7]]",
+          "why": "Seven is chlorine's number of outer electrons, not the number of ions needed."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "One [[Mg^2+]] needs two [[Cl^-]] ions so the charges balance: (+2) + 2 × (−1) = 0.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-016",
+      "v": 1,
+      "module": "bonding",
+      "topic": "covalent-bonding",
+      "objective": "bond.lewis-interpretation",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "In the dot-and-cross diagram of a water molecule, [[H2O]], how many lone pairs are on the oxygen atom?",
+      "answer": 2,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": "lone pairs",
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Oxygen has 6 outer electrons. Two are used in the two O–H bonds and the other four form two lone pairs.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-017",
+      "v": 1,
+      "module": "bonding",
+      "topic": "covalent-bonding",
+      "objective": "bond.lewis-interpretation",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "In the dot-and-cross diagram of ammonia, [[NH3]], how many lone pairs are on the nitrogen atom?",
+      "answer": 1,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": "lone pairs",
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Nitrogen has 5 outer electrons. Three are used in the N–H bonds and the remaining two form one lone pair.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-018",
+      "v": 1,
+      "module": "bonding",
+      "topic": "molecular-shapes",
+      "objective": "bond.vsepr-shapes",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the shape of a water molecule, and why?",
+      "choices": [
+        {
+          "text": "Linear, because only two atoms are bonded to oxygen",
+          "why": "Lone pairs on the oxygen also repel the bonding pairs, so the shape is not linear."
+        },
+        {
+          "text": "Bent, because the two lone pairs on oxygen repel the bonding pairs"
+        },
+        {
+          "text": "Tetrahedral, because there are four pairs of electrons around oxygen",
+          "why": "The four pairs point roughly to the corners of a tetrahedron, but the shape is named from the atom positions only: O and two H atoms make a bent shape."
+        },
+        {
+          "text": "Trigonal pyramidal, because oxygen has six outer electrons",
+          "why": "Trigonal pyramidal needs three bonded atoms and one lone pair, as in [[NH3]]."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The four electron pairs around oxygen spread out; the two lone pairs push the O–H bonds closer together, giving a bent shape with an angle of about 104.5°.",
+      "misconceptions": [
+        "lone-pairs-ignored-in-shape"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-019",
+      "v": 1,
+      "module": "bonding",
+      "topic": "molecular-shapes",
+      "objective": "bond.vsepr-shapes",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Ammonia, [[NH3]], has three bonding pairs and one lone pair around nitrogen. What is its shape?",
+      "choices": [
+        {
+          "text": "Trigonal pyramidal"
+        },
+        {
+          "text": "Trigonal planar",
+          "why": "A flat triangle would only form with no lone pair. The lone pair pushes the three N–H bonds down into a pyramid."
+        },
+        {
+          "text": "Tetrahedral",
+          "why": "The electron pairs are arranged roughly tetrahedrally, but one corner is a lone pair, so the atoms form a pyramid."
+        },
+        {
+          "text": "Bent",
+          "why": "Bent shapes have two bonded atoms; ammonia has three hydrogen atoms bonded to nitrogen."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Four electron pairs around N spread out roughly tetrahedrally. With one of them a lone pair, the N and three H atoms form a trigonal pyramid.",
+      "misconceptions": [
+        "lone-pairs-ignored-in-shape"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-020",
+      "v": 1,
+      "module": "bonding",
+      "topic": "molecular-shapes",
+      "objective": "bond.vsepr-shapes",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Carbon dioxide, [[CO2]], has two double bonds and no lone pairs on carbon. What is its shape?",
+      "choices": [
+        {
+          "text": "Bent",
+          "why": "Bending would need lone pairs on the central carbon; there are none."
+        },
+        {
+          "text": "Tetrahedral",
+          "why": "There are only two electron regions (the two double bonds) around carbon, not four."
+        },
+        {
+          "text": "Trigonal pyramidal",
+          "why": "There are only two atoms bonded to carbon, so a pyramid is not possible."
+        },
+        {
+          "text": "Linear"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Each double bond counts as one region of electrons. Two regions get as far apart as possible at 180°, so O=C=O is linear.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-021",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-vs-covalent",
+      "level": 2,
+      "type": "mc",
+      "prompt": "When water boils, what is overcome?",
+      "choices": [
+        {
+          "text": "The O–H covalent bonds inside the water molecules",
+          "why": "Steam is still made of [[H2O]] molecules. Breaking O–H bonds would need far more energy and would form new substances."
+        },
+        {
+          "text": "Ionic bonds between hydrogen and oxide ions",
+          "why": "Water is a molecular substance, not an ionic one."
+        },
+        {
+          "text": "Hydrogen bonds and other forces between water molecules"
+        },
+        {
+          "text": "Water splits into hydrogen and oxygen gases",
+          "why": "That is a chemical change (electrolysis), not boiling."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Boiling is a physical change. Energy separates the molecules by overcoming the intermolecular forces, mainly hydrogen bonds; the molecules themselves stay intact.",
+      "misconceptions": [
+        "boiling-breaks-covalent-bonds"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-022",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-vs-covalent",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: when solid iodine turns to vapour, the covalent bond between the two atoms in each [[I2]] molecule breaks.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. Sublimation overcomes the weak London forces between [[I2]] molecules. The vapour is still made of [[I2]] molecules, with their I–I bonds intact.",
+      "misconceptions": [
+        "boiling-breaks-covalent-bonds"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-023",
+      "v": 1,
+      "module": "bonding",
+      "topic": "metallic-bonding",
+      "objective": "bond.metal-properties",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why do solid metals conduct electricity?",
+      "choices": [
+        {
+          "text": "Their positive ions flow through the solid when a voltage is applied.",
+          "why": "The ions vibrate about fixed positions in the lattice; they do not flow through a solid metal."
+        },
+        {
+          "text": "Protons flow from atom to atom.",
+          "why": "Protons stay in the nuclei and do not move through the metal."
+        },
+        {
+          "text": "Delocalised electrons can move through the structure."
+        },
+        {
+          "text": "They contain both positive and negative ions.",
+          "why": "Metals contain positive ions and electrons, not negative ions."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The outer electrons in a metal are delocalised. When a voltage is applied, they drift through the lattice and carry the current.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-024",
+      "v": 1,
+      "module": "bonding",
+      "topic": "metallic-bonding",
+      "objective": "bond.metal-properties",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why can metals be hammered into shape without shattering?",
+      "choices": [
+        {
+          "text": "Layers of ions can slide while the delocalised electrons hold them together."
+        },
+        {
+          "text": "Metallic bonds are weak, so the atoms are only loosely held and easily pushed into new positions.",
+          "why": "Metallic bonding is usually strong. Malleability comes from layers sliding, not from weak bonds."
+        },
+        {
+          "text": "Hammering melts the metal, letting it flow.",
+          "why": "Metals are shaped as solids; hammering does not normally melt them."
+        },
+        {
+          "text": "The ions repel each other and push apart.",
+          "why": "If layers of like-charged ions were pushed together the solid would break. Delocalised electrons prevent this in metals."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Metallic bonding is non-directional. When layers of ions slide, the sea of electrons moves with them, so the bonding is not broken.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-025",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.conductivity",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Molten sodium chloride conducts electricity, but solid sodium chloride does not. Why?",
+      "choices": [
+        {
+          "text": "Melting releases free electrons from the ions.",
+          "why": "The current in a molten ionic compound is carried by ions, not free electrons."
+        },
+        {
+          "text": "When molten, the ions can move; in the solid they are fixed in place."
+        },
+        {
+          "text": "Ions only form when the solid melts.",
+          "why": "The ions are already present in the solid; they just cannot move."
+        },
+        {
+          "text": "Melting breaks covalent bonds, making the substance ionic.",
+          "why": "Sodium chloride is ionic in both states; there are no covalent bonds to break."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Ions are present in both states. Conduction needs charged particles that can move, which happens only when the lattice is broken down by melting or dissolving.",
+      "misconceptions": [
+        "solid-ionic-conducts",
+        "electrons-carry-current-in-ionic-melts"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-026",
+      "v": 1,
+      "module": "bonding",
+      "topic": "polarity",
+      "objective": "bond.bond-polarity",
+      "level": 2,
+      "type": "mc",
+      "prompt": "In a hydrogen chloride molecule, which atom carries a partial negative charge (δ−)?",
+      "choices": [
+        {
+          "text": "Hydrogen, because it is smaller",
+          "why": "Size alone does not decide this; what matters is which atom attracts the bonding pair more strongly."
+        },
+        {
+          "text": "Neither, because the electrons are shared",
+          "why": "Sharing does not have to be equal. When electronegativities differ, the pair is shared unequally."
+        },
+        {
+          "text": "Hydrogen, because it gives its electron to chlorine completely",
+          "why": "Complete transfer would make ions. In HCl the pair is shared, just unequally."
+        },
+        {
+          "text": "Chlorine, because it is more electronegative"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Chlorine (about 3.2) is more electronegative than hydrogen (about 2.2), so the bonding pair is pulled toward chlorine: H^{δ+}–Cl^{δ−}.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7",
+        "pubchem-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-027",
+      "v": 1,
+      "module": "bonding",
+      "topic": "polarity",
+      "objective": "bond.molecular-polarity",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Each C=O bond in carbon dioxide is polar. Why is the [[CO2]] molecule non-polar?",
+      "choices": [
+        {
+          "text": "Carbon and oxygen have the same electronegativity.",
+          "why": "Oxygen (about 3.4) is more electronegative than carbon (about 2.6), so each bond is polar."
+        },
+        {
+          "text": "Its linear, symmetrical shape makes the bond dipoles cancel."
+        },
+        {
+          "text": "Double bonds are never polar.",
+          "why": "Double bonds can be polar when the atoms have different electronegativities, as here."
+        },
+        {
+          "text": "Carbon dioxide is a gas.",
+          "why": "Being a gas does not decide polarity; water vapour is a polar gas."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The two bond dipoles point in opposite directions at 180°, so they cancel and there is no overall dipole.",
+      "misconceptions": [
+        "polar-bonds-mean-polar-molecule"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-028",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-types",
+      "level": 2,
+      "type": "multi",
+      "prompt": "Select every substance that forms hydrogen bonds between its molecules.",
+      "choices": [
+        {
+          "text": "Water, [[H2O]]"
+        },
+        {
+          "text": "Methane, [[CH4]]",
+          "why": "Carbon is not electronegative enough; methane molecules attract each other only by London forces."
+        },
+        {
+          "text": "Ammonia, [[NH3]]"
+        },
+        {
+          "text": "Hydrogen, [[H2]]",
+          "why": "The H–H bond is non-polar, so there is no δ+ hydrogen and no lone pair on N, O or F."
+        }
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Hydrogen bonding needs H bonded directly to N, O or F, and a lone pair on N, O or F in a neighbouring molecule. Water and ammonia meet both conditions.",
+      "misconceptions": [
+        "any-hydrogen-means-hydrogen-bonding"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-029",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.giant-covalent",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why does diamond have a very high melting point?",
+      "choices": [
+        {
+          "text": "Strong intermolecular forces hold diamond molecules together.",
+          "why": "Diamond has no separate molecules; the whole crystal is one giant network."
+        },
+        {
+          "text": "It contains ions that attract each other strongly.",
+          "why": "Diamond is pure carbon with no ions."
+        },
+        {
+          "text": "Many strong covalent bonds must be broken."
+        },
+        {
+          "text": "Its delocalised electrons hold the atoms in place.",
+          "why": "Diamond has no delocalised electrons; each carbon uses all four outer electrons in bonds."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Each carbon atom is covalently bonded to four others in a giant network. Melting would mean breaking a huge number of strong covalent bonds.",
+      "misconceptions": [
+        "all-covalent-low-melting"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-030",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.giant-covalent",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why does graphite conduct electricity when diamond does not?",
+      "choices": [
+        {
+          "text": "Graphite is a metal and diamond is a non-metal.",
+          "why": "Both are forms of carbon, which is a non-metal."
+        },
+        {
+          "text": "Graphite contains carbon ions that can move.",
+          "why": "Graphite contains carbon atoms, not ions."
+        },
+        {
+          "text": "The weak forces between graphite's layers let charge pass from layer to layer.",
+          "why": "Weak forces between layers explain why graphite is soft, not why it conducts."
+        },
+        {
+          "text": "Graphite has one delocalised electron per carbon atom that can move."
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "In graphite each carbon uses three electrons in covalent bonds; the fourth is delocalised along the layer. In diamond all four are in bonds, so no electrons are free to move.",
+      "misconceptions": [
+        "only-metals-conduct"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-031",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-types",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which statement about London (dispersion) forces is correct?",
+      "choices": [
+        {
+          "text": "They act only between non-polar molecules.",
+          "why": "Polar molecules also have London forces, in addition to dipole–dipole forces."
+        },
+        {
+          "text": "They act between all molecules and atoms."
+        },
+        {
+          "text": "They act only between ions.",
+          "why": "Forces between ions are ionic bonding, which is much stronger."
+        },
+        {
+          "text": "They are the covalent bonds within a molecule.",
+          "why": "London forces act between molecules; covalent bonds are within molecules."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Moving electrons create short-lived dipoles that induce dipoles in neighbours. This happens in all particles, and the forces get stronger with more electrons.",
+      "misconceptions": [
+        "dispersion-only-nonpolar"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-032",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-vs-covalent",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: covalent bonds within a molecule are much stronger than the intermolecular forces between molecules.",
+      "answer": true,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "True. This is why simple molecular substances have low melting and boiling points even though their covalent bonds are strong: only the weak forces between molecules are overcome.",
+      "misconceptions": [
+        "boiling-breaks-covalent-bonds"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-033",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.classify-structure",
+      "level": 2,
+      "type": "multi",
+      "prompt": "Select every substance that is made of simple molecules.",
+      "choices": [
+        {
+          "text": "Iodine, [[I2]]"
+        },
+        {
+          "text": "Silicon dioxide, [[SiO2]]",
+          "why": "Silicon dioxide is a giant covalent structure, which is why its melting point is so high."
+        },
+        {
+          "text": "Methane, [[CH4]]"
+        },
+        {
+          "text": "Magnesium oxide, [[MgO]]",
+          "why": "Magnesium oxide is a giant ionic lattice of [[Mg^2+]] and [[O^2-]] ions."
+        },
+        {
+          "text": "Copper, [[Cu]]",
+          "why": "Copper has a giant metallic structure."
+        }
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Iodine and methane are made of small, separate molecules held together by weak intermolecular forces.",
+      "misconceptions": [
+        "all-covalent-low-melting"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-034",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-formation",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Pauling electronegativities: potassium 0.82, fluorine 3.98. What type of bonding is expected in potassium fluoride?",
+      "choices": [
+        {
+          "text": "Non-polar covalent",
+          "why": "Non-polar covalent bonds form between atoms with equal or very similar electronegativities."
+        },
+        {
+          "text": "Polar covalent",
+          "why": "A difference of about 3.2 is too large for sharing; fluorine takes potassium's electron completely."
+        },
+        {
+          "text": "Ionic"
+        },
+        {
+          "text": "Metallic",
+          "why": "Metallic bonding is between metal atoms only; fluorine is a non-metal."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The electronegativity difference is 3.98 − 0.82 = 3.16, very large. Potassium (a metal) transfers its electron to fluorine, forming [[K^+]] and [[F^-]] ions.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7",
+        "pubchem-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-035",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-formula",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Aluminium forms [[Al^3+]] ions and oxygen forms [[O^2-]] ions. What is the formula of aluminium oxide?",
+      "choices": [
+        {
+          "text": "[[AlO]]",
+          "why": "The charges would be +3 and −2, which do not cancel."
+        },
+        {
+          "text": "[[Al2O3]]"
+        },
+        {
+          "text": "[[Al3O2]]",
+          "why": "This gives 3 × (+3) = +9 and 2 × (−2) = −4, which is not neutral. The numbers have been swapped."
+        },
+        {
+          "text": "[[AlO3]]",
+          "why": "This gives +3 and 3 × (−2) = −6, which is not neutral."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The lowest common multiple of 3 and 2 is 6: two [[Al^3+]] give +6 and three [[O^2-]] give −6, so the formula is [[Al2O3]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-036",
+      "v": 1,
+      "module": "bonding",
+      "topic": "polarity",
+      "objective": "bond.molecular-polarity",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select every polar molecule.",
+      "choices": [
+        {
+          "text": "Carbon dioxide, [[CO2]]",
+          "why": "Its bond dipoles cancel because the molecule is linear and symmetrical."
+        },
+        {
+          "text": "Hydrogen chloride, [[HCl]]"
+        },
+        {
+          "text": "Methane, [[CH4]]",
+          "why": "C–H bonds are only very slightly polar, and the symmetrical tetrahedral shape cancels any bond dipoles."
+        },
+        {
+          "text": "Ammonia, [[NH3]]"
+        }
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "[[HCl]] has one polar bond and nothing to cancel it. [[NH3]] is pyramidal, so its N–H bond dipoles do not cancel. [[CO2]] and [[CH4]] are symmetrical.",
+      "misconceptions": [
+        "polar-bonds-mean-polar-molecule"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-037",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-boiling-points",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these noble gases in order of boiling point, lowest first.",
+      "steps": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Krypton"
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Noble gas atoms are attracted only by London forces. Atoms with more electrons form larger temporary dipoles, so the forces and boiling points increase down the group.",
+      "misconceptions": [
+        "dispersion-only-nonpolar"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10",
+        "pubchem-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-038",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-vs-covalent",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these attractions in order of strength, weakest first.",
+      "steps": [
+        "London forces between two [[CH4]] molecules",
+        "A hydrogen bond between two [[H2O]] molecules",
+        "The O–H covalent bond inside one [[H2O]] molecule"
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "London forces between small molecules are very weak, hydrogen bonds are stronger, and covalent bonds within molecules are much stronger than either.",
+      "misconceptions": [
+        "hydrogen-bond-is-covalent",
+        "boiling-breaks-covalent-bonds"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-039",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.classify-structure",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A white solid melts at 801 °C. It does not conduct when solid but conducts when molten or dissolved in water. What is its structure most likely to be?",
+      "choices": [
+        {
+          "text": "Giant ionic"
+        },
+        {
+          "text": "Simple molecular",
+          "why": "Simple molecular substances have low melting points and do not conduct in any state."
+        },
+        {
+          "text": "Giant covalent",
+          "why": "Giant covalent substances (apart from graphite) do not conduct, even when molten."
+        },
+        {
+          "text": "Metallic",
+          "why": "Metals conduct when solid."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A high melting point plus conduction only when molten or dissolved is the signature of an ionic lattice. These data match sodium chloride.",
+      "misconceptions": [
+        "solid-ionic-conducts"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-040",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.classify-structure",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A substance melts at −95 °C and does not conduct electricity as a solid or as a liquid. What is its structure most likely to be?",
+      "choices": [
+        {
+          "text": "Giant covalent",
+          "why": "Giant covalent substances have very high melting points."
+        },
+        {
+          "text": "Giant ionic",
+          "why": "Ionic substances have high melting points and conduct when molten."
+        },
+        {
+          "text": "Simple molecular"
+        },
+        {
+          "text": "Metallic",
+          "why": "Metals conduct electricity as solids and liquids."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A very low melting point means only weak forces between particles, and no conduction means no mobile charged particles: a simple molecular substance.",
+      "misconceptions": [
+        "all-covalent-low-melting"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-041",
+      "v": 1,
+      "module": "bonding",
+      "topic": "covalent-bonding",
+      "objective": "bond.lewis-interpretation",
+      "level": 3,
+      "type": "mc",
+      "prompt": "In a dot-and-cross diagram of a nitrogen molecule, [[N2]], how many lone pairs does each nitrogen atom have?",
+      "choices": [
+        {
+          "text": "One"
+        },
+        {
+          "text": "None",
+          "why": "Each nitrogen has 5 outer electrons. Only 3 are used in the triple bond, so two remain as a lone pair."
+        },
+        {
+          "text": "Two",
+          "why": "With three electrons used in bonding, only two electrons (one pair) remain on each nitrogen."
+        },
+        {
+          "text": "Three",
+          "why": "Three is the number of shared pairs in the triple bond, not the number of lone pairs."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Each nitrogen shares 3 of its 5 outer electrons in the triple bond. The other 2 form one lone pair, giving each atom 8 outer electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-042",
+      "v": 1,
+      "module": "bonding",
+      "topic": "molecular-shapes",
+      "objective": "bond.bond-angles",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Methane has H–C–H angles of about 109.5°. What is the best estimate for the H–N–H angle in ammonia, [[NH3]]?",
+      "choices": [
+        {
+          "text": "180°",
+          "why": "180° is the angle in a linear molecule with two electron regions."
+        },
+        {
+          "text": "About 107°"
+        },
+        {
+          "text": "120°",
+          "why": "120° belongs to a flat trigonal planar molecule with no lone pair on the central atom."
+        },
+        {
+          "text": "109.5°",
+          "why": "That would be true if the lone pair repelled exactly like a bonding pair, but lone pairs repel more strongly."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Ammonia has four electron pairs, like methane, but one is a lone pair. Lone pairs repel more strongly than bonding pairs, squeezing the bond angle to about 107°.",
+      "misconceptions": [
+        "lone-pairs-ignored-in-shape"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-043",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.giant-covalent",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Carbon and silicon are both in group 14, yet carbon dioxide is a gas at room temperature and silicon dioxide melts at about 1700 °C. What explains the difference?",
+      "choices": [
+        {
+          "text": "Si–O bonds are much stronger than C=O bonds.",
+          "why": "Bond strength is not the main reason; C=O bonds are strong too. The difference is in structure."
+        },
+        {
+          "text": "Silicon dioxide is ionic and carbon dioxide is covalent.",
+          "why": "Both contain covalent bonds between non-metal atoms."
+        },
+        {
+          "text": "Silicon dioxide has stronger London forces because silicon is heavier.",
+          "why": "Silicon dioxide has no separate molecules, so melting is not about intermolecular forces."
+        },
+        {
+          "text": "[[CO2]] is simple molecular; [[SiO2]] is a giant covalent network."
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Melting [[CO2]] only overcomes weak intermolecular forces. Melting [[SiO2]] requires breaking strong Si–O covalent bonds throughout the giant structure.",
+      "misconceptions": [
+        "all-covalent-low-melting"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-044",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-boiling-points",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Hydrogen sulfide, [[H2S]], has more electrons than water, yet water has a much higher boiling point. Why?",
+      "choices": [
+        {
+          "text": "The O–H bonds are stronger than S–H bonds, so more energy is needed to break them.",
+          "why": "Boiling does not break covalent bonds; it separates molecules."
+        },
+        {
+          "text": "Only water forms significant hydrogen bonds between its molecules."
+        },
+        {
+          "text": "Water is ionic, while hydrogen sulfide is covalent.",
+          "why": "Both are simple molecular substances."
+        },
+        {
+          "text": "[[H2S]] has weaker London forces because sulfur is a larger atom.",
+          "why": "More electrons means stronger London forces, so this would make [[H2S]] boil higher, not lower."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Oxygen is far more electronegative than sulfur, so water forms strong hydrogen bonds between molecules. These need much more energy to overcome than the forces between [[H2S]] molecules.",
+      "misconceptions": [
+        "boiling-breaks-covalent-bonds",
+        "any-hydrogen-means-hydrogen-bonding"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-045",
+      "v": 1,
+      "module": "bonding",
+      "topic": "metallic-bonding",
+      "objective": "bond.metal-properties",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Sodium melts at about 98 °C, but magnesium melts at about 650 °C. Which explanation fits the metallic bonding model?",
+      "choices": [
+        {
+          "text": "[[Mg^2+]] ions and two delocalised electrons per atom give stronger metallic bonding."
+        },
+        {
+          "text": "Magnesium atoms are larger, so they hold together more strongly.",
+          "why": "Magnesium atoms are actually smaller than sodium atoms; smaller, more highly charged ions attract the electrons more strongly."
+        },
+        {
+          "text": "Sodium has covalent bonds, which are weaker than metallic bonds.",
+          "why": "Both are metals with metallic bonding."
+        },
+        {
+          "text": "Sodium has more delocalised electrons per atom, which weakens the bonding.",
+          "why": "Sodium contributes only one electron per atom; magnesium contributes two."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A greater ion charge and more delocalised electrons give a stronger attraction between the ions and the electron sea, so more energy is needed to melt magnesium.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-046",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.giant-covalent",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select every statement that is true for graphite.",
+      "choices": [
+        {
+          "text": "It conducts electricity."
+        },
+        {
+          "text": "Each carbon atom forms four covalent bonds.",
+          "why": "In graphite each carbon forms three covalent bonds; the fourth electron is delocalised. Four bonds is true of diamond."
+        },
+        {
+          "text": "It has a high melting point."
+        },
+        {
+          "text": "It is made of small, separate molecules.",
+          "why": "Each layer is a giant network of bonded carbon atoms, not small molecules."
+        },
+        {
+          "text": "Its layers can slide because the forces between layers are weak."
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Graphite conducts (delocalised electrons), has a high melting point (strong covalent bonds within layers), and is soft and slippery because the layers are held together only weakly.",
+      "misconceptions": [
+        "only-metals-conduct",
+        "all-covalent-low-melting"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-047",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-types",
+      "level": 3,
+      "type": "tf",
+      "prompt": "True or false: a hydrogen bond in water is the covalent bond between a hydrogen atom and the oxygen atom in the same molecule.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. A hydrogen bond is an attraction between a δ+ hydrogen atom in one molecule and a lone pair on an oxygen atom in a neighbouring molecule. It is much weaker than the O–H covalent bond.",
+      "misconceptions": [
+        "hydrogen-bond-is-covalent"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-048",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.classify-structure",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Four substances are tested. W: melts at about 1700 °C, does not conduct as a solid or when molten, insoluble in water. X: melts at 801 °C, conducts only when molten or dissolved. Y: melts at 1085 °C, conducts as a solid and when molten. Z: melts at −23 °C, never conducts. Which one is most likely a giant covalent substance?",
+      "choices": [
+        {
+          "text": "W"
+        },
+        {
+          "text": "X",
+          "why": "Conducting only when molten or dissolved shows mobile ions: X is ionic."
+        },
+        {
+          "text": "Y",
+          "why": "Conducting as a solid with a high melting point fits a metal."
+        },
+        {
+          "text": "Z",
+          "why": "A very low melting point means weak forces between particles: Z is simple molecular."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "W has a very high melting point but never conducts, so it has strong covalent bonds throughout and no mobile charged particles. Silicon dioxide behaves like this.",
+      "misconceptions": [
+        "all-covalent-low-melting"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-049",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-vs-covalent",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student writes: \"Methane boils at −162 °C because its C–H bonds are weak and break easily.\" Which evaluation is correct?",
+      "choices": [
+        {
+          "text": "Correct: C–H bonds are among the weakest covalent bonds.",
+          "why": "C–H bonds are strong, and they are not broken when methane boils anyway."
+        },
+        {
+          "text": "Incorrect: methane boils at a low temperature because it is ionic.",
+          "why": "Methane is a simple molecular substance, not ionic."
+        },
+        {
+          "text": "Incorrect: boiling only overcomes weak London forces between the molecules."
+        },
+        {
+          "text": "Partly correct: some C–H bonds break during boiling and the rest stay intact.",
+          "why": "Gaseous methane is still made of complete [[CH4]] molecules; no C–H bonds are broken."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Boiling separates [[CH4]] molecules from each other. Only weak London forces act between them, so little energy is needed. The covalent bonds stay intact.",
+      "misconceptions": [
+        "boiling-breaks-covalent-bonds"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-050",
+      "v": 1,
+      "module": "bonding",
+      "topic": "intermolecular-forces",
+      "objective": "bond.imf-boiling-points",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Approximate boiling points of group 16 hydrides: [[H2O]] 100 °C, [[H2S]] −60 °C, [[H2Se]] −41 °C, [[H2Te]] −2 °C. Which conclusion is best supported?",
+      "choices": [
+        {
+          "text": "Boiling point decreases steadily as the molecules get larger and heavier down the group.",
+          "why": "From [[H2S]] to [[H2Te]] boiling points rise; only water breaks the pattern."
+        },
+        {
+          "text": "Water is unusually high due to hydrogen bonding; the rest follow the London-force trend."
+        },
+        {
+          "text": "All four have hydrogen bonding of similar strength.",
+          "why": "If that were true, water would not stand out so far from the others."
+        },
+        {
+          "text": "Water's boiling point is high because O–H bonds must be broken.",
+          "why": "Boiling separates molecules; no O–H bonds break."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "[[H2S]], [[H2Se]] and [[H2Te]] follow the London-force trend. Water should boil far lower by that trend, so its high value is evidence of hydrogen bonding.",
+      "misconceptions": [
+        "boiling-breaks-covalent-bonds"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-051",
+      "v": 1,
+      "module": "bonding",
+      "topic": "ionic-bonding",
+      "objective": "bond.ionic-lattice",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Four students describe sodium chloride. Which statement contains a misconception?",
+      "choices": [
+        {
+          "text": "\"Each [[Na^+]] ion is surrounded by [[Cl^-]] ions.\"",
+          "why": "This is correct: in the lattice each ion is surrounded by ions of opposite charge."
+        },
+        {
+          "text": "\"It has a high melting point because of strong attractions between ions.\"",
+          "why": "This is correct: many strong electrostatic attractions must be overcome."
+        },
+        {
+          "text": "\"Solid sodium chloride is made of NaCl molecules.\""
+        },
+        {
+          "text": "\"Its solution conducts because the ions can move.\"",
+          "why": "This is correct: dissolved ions are free to move and carry charge."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Sodium chloride has no molecules. It is a giant lattice, and [[NaCl]] only tells you the ions are in a 1 : 1 ratio.",
+      "misconceptions": [
+        "ionic-compounds-are-molecules"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-052",
+      "v": 1,
+      "module": "bonding",
+      "topic": "structure-properties",
+      "objective": "bond.conductivity",
+      "level": 4,
+      "type": "tf",
+      "prompt": "True or false: any solid that conducts electricity must be a metal.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. Graphite is a non-metal that conducts because each carbon atom has one delocalised electron. Metalloids such as silicon also conduct a little.",
+      "misconceptions": [
+        "only-metals-conduct"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-053",
+      "v": 1,
+      "module": "bonding",
+      "topic": "molecular-shapes",
+      "objective": "bond.vsepr-shapes",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Phosphorus is directly below nitrogen in group 15 and forms phosphine, [[PH3]]. Predict the shape of a phosphine molecule.",
+      "choices": [
+        {
+          "text": "Trigonal planar, because phosphorus is larger than nitrogen",
+          "why": "Size does not remove the lone pair; phosphorus still has one lone pair that pushes the bonds down."
+        },
+        {
+          "text": "Tetrahedral, because there are four electron pairs",
+          "why": "The pairs are arranged roughly tetrahedrally, but the shape is named from atom positions; one corner is a lone pair."
+        },
+        {
+          "text": "Linear, because only hydrogen atoms are bonded",
+          "why": "There are three bonded atoms, so linear is impossible."
+        },
+        {
+          "text": "Trigonal pyramidal, like ammonia"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Phosphorus has 5 outer electrons, like nitrogen: three bonding pairs and one lone pair. So [[PH3]] is trigonal pyramidal, like [[NH3]].",
+      "misconceptions": [
+        "lone-pairs-ignored-in-shape"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "bond-054",
+      "v": 1,
+      "module": "bonding",
+      "topic": "polarity",
+      "objective": "bond.molecular-polarity",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Tetrachloromethane, [[CCl4]], has four polar C–Cl bonds arranged tetrahedrally. Predict whether the molecule is polar.",
+      "choices": [
+        {
+          "text": "Polar, because chlorine is more electronegative than carbon",
+          "why": "Each bond is polar, but molecular polarity also depends on shape."
+        },
+        {
+          "text": "Non-polar, because the bond dipoles cancel in a symmetrical shape"
+        },
+        {
+          "text": "Polar, because it has lone pairs on the chlorine atoms",
+          "why": "The lone pairs on the four chlorines are arranged symmetrically, so they do not create an overall dipole."
+        },
+        {
+          "text": "Non-polar, because C–Cl bonds are non-polar",
+          "why": "C–Cl bonds are polar (Cl about 3.2, C about 2.6). The molecule is non-polar for a different reason."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The four identical C–Cl dipoles point to the corners of a tetrahedron and cancel, so [[CCl4]] has no overall dipole.",
+      "misconceptions": [
+        "polar-bonds-mean-polar-molecule"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    }
+  ]
+}

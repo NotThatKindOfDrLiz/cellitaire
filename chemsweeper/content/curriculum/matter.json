@@ -1,0 +1,175 @@
+{
+  "module": "matter",
+  "topics": [
+    {
+      "id": "classifying-matter",
+      "title": "Elements, compounds and mixtures",
+      "objectives": [
+        {
+          "id": "mat.classify-matter",
+          "text": "Students can classify a substance as an element, a compound or a mixture from its description or a particle diagram."
+        },
+        {
+          "id": "mat.pure-substance",
+          "text": "Students can explain what 'pure' means in chemistry and use melting or boiling behaviour to judge purity."
+        },
+        {
+          "id": "mat.homogeneous-heterogeneous",
+          "text": "Students can distinguish homogeneous mixtures from heterogeneous mixtures using everyday examples."
+        },
+        {
+          "id": "mat.compound-vs-mixture",
+          "text": "Students can compare a compound with a mixture of the same elements in terms of composition and properties."
+        }
+      ]
+    },
+    {
+      "id": "properties-changes",
+      "title": "Physical and chemical properties and changes",
+      "objectives": [
+        {
+          "id": "mat.physical-chemical-properties",
+          "text": "Students can distinguish physical properties from chemical properties."
+        },
+        {
+          "id": "mat.physical-chemical-changes",
+          "text": "Students can classify changes as physical or chemical and justify the classification."
+        },
+        {
+          "id": "mat.evidence-chemical-change",
+          "text": "Students can evaluate observations as evidence for a chemical change, recognising that no single observation is conclusive."
+        }
+      ]
+    },
+    {
+      "id": "particle-theory",
+      "title": "States of matter and particle theory",
+      "objectives": [
+        {
+          "id": "mat.particle-model-states",
+          "text": "Students can describe the arrangement, spacing and motion of particles in solids, liquids and gases."
+        },
+        {
+          "id": "mat.state-changes",
+          "text": "Students can name changes of state and explain them, including constant temperature during melting and boiling, in terms of energy and particles."
+        },
+        {
+          "id": "mat.particle-explanations",
+          "text": "Students can use the particle model to explain expansion, compression, diffusion and gas pressure without claiming that particles change size."
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "title": "Density",
+      "objectives": [
+        {
+          "id": "mat.density-calculate",
+          "text": "Students can calculate density, mass or volume using density = mass ÷ volume with units of g/cm^{3}."
+        },
+        {
+          "id": "mat.density-reasoning",
+          "text": "Students can use density to predict floating and sinking, identify materials and design a method to measure density."
+        }
+      ]
+    },
+    {
+      "id": "separation-techniques",
+      "title": "Separating mixtures",
+      "objectives": [
+        {
+          "id": "mat.choose-separation",
+          "text": "Students can choose a suitable separation technique based on the properties of the components of a mixture."
+        },
+        {
+          "id": "mat.filtration-evaporation-crystallisation",
+          "text": "Students can describe filtration, evaporation and crystallisation and explain when each is appropriate."
+        },
+        {
+          "id": "mat.distillation",
+          "text": "Students can explain simple and fractional distillation in terms of boiling points and changes of state."
+        }
+      ]
+    },
+    {
+      "id": "chromatography",
+      "title": "Chromatography",
+      "objectives": [
+        {
+          "id": "mat.chromatography-method",
+          "text": "Students can describe and justify the steps of a paper chromatography experiment."
+        },
+        {
+          "id": "mat.rf-calculate",
+          "text": "Students can calculate and use R_{f} values."
+        },
+        {
+          "id": "mat.chromatography-interpret",
+          "text": "Students can interpret a chromatogram to identify components of a mixture and evaluate conclusions about purity."
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "particles-expand-when-heated",
+      "text": "When a substance is heated and expands, its particles themselves get bigger.",
+      "correction": "Particles keep the same size. Heating makes them move (or vibrate) more, so on average they take up more space and the substance expands."
+    },
+    {
+      "id": "space-between-particles-is-air",
+      "text": "The gaps between particles of a gas or liquid are filled with air.",
+      "correction": "Between particles there is empty space. Air is itself made of particles, so it cannot fill the gaps between particles."
+    },
+    {
+      "id": "dissolving-is-melting",
+      "text": "When sugar or salt dissolves in water, it melts.",
+      "correction": "Dissolving is the mixing of a solute's particles among solvent particles. Melting is a solid turning into a liquid when heated to its melting point; sugar in tea is far below its melting point."
+    },
+    {
+      "id": "dissolved-substance-disappears",
+      "text": "A substance that dissolves disappears, so the mass of the solution is less than the total mass of the solute and solvent.",
+      "correction": "The dissolved particles are still there, just spread out and too small to see. Mass is conserved: solution mass = solute mass + solvent mass."
+    },
+    {
+      "id": "boiling-breaks-molecules",
+      "text": "The bubbles in boiling water are hydrogen and oxygen (or air), so boiling is a chemical change.",
+      "correction": "The bubbles are water vapour. Boiling separates water molecules from each other but does not break them apart, so it is a physical change."
+    },
+    {
+      "id": "pure-means-natural",
+      "text": "'Pure' means natural or with nothing added, so products such as '100% pure juice' are pure substances.",
+      "correction": "In chemistry, a pure substance contains only one element or one compound. Juice, milk and spring water are mixtures, however natural they are."
+    },
+    {
+      "id": "clear-liquid-is-pure",
+      "text": "A clear, colourless liquid must be a pure substance.",
+      "correction": "Solutions are homogeneous, so they can look clear and colourless while containing dissolved substances. Tests such as boiling point or evaporating to see a residue are needed."
+    },
+    {
+      "id": "compound-keeps-element-properties",
+      "text": "A compound has the properties of the elements it is made from.",
+      "correction": "A compound is a new substance whose properties are usually very different from those of its elements (for example, water versus hydrogen and oxygen)."
+    },
+    {
+      "id": "heavy-objects-sink",
+      "text": "Heavy or large objects sink and light or small objects float.",
+      "correction": "Floating depends on density, not on mass or size alone. An object less dense than the liquid floats, whatever its mass."
+    },
+    {
+      "id": "colour-change-proves-reaction",
+      "text": "Any colour change or bubbling proves that a chemical reaction has happened.",
+      "correction": "These observations suggest a chemical change but do not prove it. Dissolving a coloured solid or boiling a liquid can produce colour changes or bubbles without forming a new substance."
+    },
+    {
+      "id": "one-spot-means-pure",
+      "text": "A single spot on a chromatogram proves the sample is pure.",
+      "correction": "Two substances can have the same R_{f} value in one solvent. A single spot in several different solvents is stronger evidence of purity."
+    },
+    {
+      "id": "solid-particles-still",
+      "text": "Particles in a solid do not move at all.",
+      "correction": "Particles in a solid vibrate about fixed positions; they do not move from place to place."
+    }
+  ]
+}

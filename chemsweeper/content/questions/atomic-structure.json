@@ -1,0 +1,1861 @@
+{
+  "module": "atomic-structure",
+  "questions": [
+    {
+      "id": "atom-001",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "subatomic-particles",
+      "objective": "atom.particle-properties",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the relative charge of a neutron?",
+      "choices": [
+        {
+          "text": "+1",
+          "why": "+1 is the relative charge of a proton."
+        },
+        {
+          "text": "−1",
+          "why": "−1 is the relative charge of an electron."
+        },
+        {
+          "text": "0"
+        },
+        {
+          "text": "+2",
+          "why": "No single subatomic particle in the atom has a charge of +2. The neutron is neutral, as its name suggests."
+        }
+      ],
+      "answer": 2,
+      "explanation": "A neutron has no electric charge, so its relative charge is 0. Protons are +1 and electrons are −1.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-002",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "subatomic-particles",
+      "objective": "atom.atom-neutral",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Where is almost all the mass of an atom found?",
+      "choices": [
+        {
+          "text": "In the nucleus"
+        },
+        {
+          "text": "In the electron shells",
+          "why": "Electrons are very light (about 1/1836 of the mass of a proton), so the shells hold almost none of the mass."
+        },
+        {
+          "text": "Spread evenly through the whole atom",
+          "why": "This was the idea behind older models. The gold foil experiment showed that the mass is concentrated in a tiny nucleus."
+        },
+        {
+          "text": "In the empty space between the nucleus and the electrons",
+          "why": "Empty space has no mass. The mass is in the particles, mostly in the nucleus."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Protons and neutrons are each about 1836 times heavier than an electron, and they are all in the nucleus, so almost all of an atom's mass is in the nucleus.",
+      "misconceptions": [
+        "atom-mostly-solid",
+        "electrons-significant-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-003",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "subatomic-particles",
+      "objective": "atom.atom-neutral",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why does an atom have no overall electric charge?",
+      "choices": [
+        {
+          "text": "It contains neutrons, which cancel out the charges",
+          "why": "Neutrons have no charge, so they cannot cancel anything. The balance is between protons and electrons."
+        },
+        {
+          "text": "The nucleus has no charge",
+          "why": "The nucleus is positively charged because it contains protons."
+        },
+        {
+          "text": "It has equal numbers of protons and electrons"
+        },
+        {
+          "text": "It has equal numbers of protons and neutrons",
+          "why": "Neutrons are uncharged, so the number of neutrons does not affect the overall charge."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Each proton has a charge of +1 and each electron a charge of −1. A neutral atom has equal numbers of protons and electrons, so the charges cancel.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-004",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "subatomic-particles",
+      "objective": "atom.particle-properties",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: electrons make up about one-third of the mass of an atom, because they are one of the three types of particle in it.",
+      "answer": false,
+      "explanation": "False. An electron has only about 1/1836 of the mass of a proton, so electrons make up well under 0.1% of an atom's mass. Almost all the mass is in the protons and neutrons in the nucleus.",
+      "misconceptions": [
+        "electrons-significant-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-005",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "subatomic-particles",
+      "objective": "atom.particle-properties",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Taking the mass of a proton as 1, what is the approximate relative mass of an electron?",
+      "choices": [
+        {
+          "text": "1",
+          "why": "1 is the relative mass of a proton or a neutron. The electron is much lighter."
+        },
+        {
+          "text": "1/1836"
+        },
+        {
+          "text": "0",
+          "why": "The electron's mass is very small, but it is not zero. 'Negligible' means small enough to ignore in many calculations."
+        },
+        {
+          "text": "−1",
+          "why": "−1 is the electron's relative charge, not its mass. Mass cannot be negative."
+        }
+      ],
+      "answer": 1,
+      "explanation": "An electron's mass is about 1/1836 of a proton's mass (roughly 0.0005). Many textbooks call this 'negligible', but it is not zero.",
+      "misconceptions": [
+        "electrons-significant-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-006",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "subatomic-particles",
+      "objective": "atom.particle-properties",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select all the statements that are true for both protons and neutrons.",
+      "choices": [
+        {
+          "text": "They are found in the nucleus"
+        },
+        {
+          "text": "They carry a positive charge",
+          "why": "Only protons are positive. Neutrons have no charge."
+        },
+        {
+          "text": "They have a relative mass of about 1"
+        },
+        {
+          "text": "Their number decides which element the atom is",
+          "why": "Only the number of protons (the atomic number) decides the element. Atoms of the same element can have different numbers of neutrons."
+        }
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Protons and neutrons are both found in the nucleus and both have a relative mass of about 1. Only protons are charged, and only the number of protons decides which element an atom is.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-007",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.atomic-number",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What does the atomic number of an element tell you?",
+      "choices": [
+        {
+          "text": "The number of neutrons in each atom",
+          "why": "Neutron numbers can vary between atoms of the same element. The atomic number counts protons."
+        },
+        {
+          "text": "The number of protons plus neutrons",
+          "why": "That is the mass number."
+        },
+        {
+          "text": "The relative atomic mass of the element",
+          "why": "Relative atomic mass is a weighted average mass, not a count of particles."
+        },
+        {
+          "text": "The number of protons in each atom"
+        }
+      ],
+      "answer": 3,
+      "explanation": "The atomic number (proton number) is the number of protons in the nucleus of each atom of the element. It is what makes the element that element.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-008",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.mass-number-neutrons",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the mass number of an atom?",
+      "choices": [
+        {
+          "text": "The number of protons only",
+          "why": "That is the atomic number."
+        },
+        {
+          "text": "The number of protons plus neutrons"
+        },
+        {
+          "text": "The number of protons plus electrons",
+          "why": "Electrons are so light that they are not counted. The mass number counts the particles in the nucleus."
+        },
+        {
+          "text": "The mass of the atom in grams",
+          "why": "An atom's mass in grams is tiny (about 10^{-23} g or less). The mass number is a count of particles and has no units."
+        }
+      ],
+      "answer": 1,
+      "explanation": "The mass number is the total number of protons and neutrons (nucleons) in the nucleus of an atom.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-009",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.mass-number-neutrons",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "How many neutrons are in an atom of [[^{56}_{26}Fe]]?",
+      "answer": 30,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "Number of neutrons = mass number − atomic number = 56 − 26 = 30.",
+      "misconceptions": [
+        "neutrons-equal-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-010",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.mass-number-neutrons",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "An atom contains 17 protons, 20 neutrons and 17 electrons. What is its mass number?",
+      "answer": 37,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "Mass number = protons + neutrons = 17 + 20 = 37. Electrons are not counted. (This is an atom of chlorine-37.)",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-011",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.nuclide-notation",
+      "level": 3,
+      "type": "mc",
+      "prompt": "An atom has 19 protons, 20 neutrons and 19 electrons. Which nuclide symbol represents it?",
+      "choices": [
+        {
+          "text": "[[^{19}_{39}K]]",
+          "why": "The numbers are swapped. The mass number (the larger number) goes at the top and the atomic number at the bottom."
+        },
+        {
+          "text": "[[^{20}_{19}K]]",
+          "why": "20 is the number of neutrons, not the mass number. The mass number is protons + neutrons = 39."
+        },
+        {
+          "text": "[[^{39}_{19}K]]"
+        },
+        {
+          "text": "[[^{39}_{20}Ca]]",
+          "why": "Calcium has 20 protons. The element is decided by the number of protons, 19, which is potassium."
+        }
+      ],
+      "answer": 2,
+      "periodicTable": "allowed",
+      "explanation": "19 protons means atomic number 19, which is potassium. Mass number = 19 + 20 = 39. In nuclide notation the mass number goes at the top left and the atomic number at the bottom left: [[^{39}_{19}K]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-012",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.mass-number-neutrons",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Which of these atoms has more neutrons than protons?",
+      "choices": [
+        {
+          "text": "[[^{12}_{6}C]]",
+          "why": "This atom has 6 protons and 12 − 6 = 6 neutrons: equal numbers."
+        },
+        {
+          "text": "[[^{23}_{11}Na]]"
+        },
+        {
+          "text": "[[^{16}_{8}O]]",
+          "why": "This atom has 8 protons and 16 − 8 = 8 neutrons: equal numbers."
+        },
+        {
+          "text": "[[^{4}_{2}He]]",
+          "why": "This atom has 2 protons and 4 − 2 = 2 neutrons: equal numbers."
+        }
+      ],
+      "answer": 1,
+      "explanation": "[[^{23}_{11}Na]] has 11 protons and 23 − 11 = 12 neutrons. Each of the other atoms has equal numbers of protons and neutrons.",
+      "misconceptions": [
+        "neutrons-equal-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-013",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.atomic-number",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: atoms of the same element can have different atomic numbers.",
+      "answer": false,
+      "explanation": "False. The atomic number is the number of protons, and it defines the element. Every atom with 6 protons is carbon; atoms of the same element can differ only in their number of neutrons (or, in ions, electrons).",
+      "misconceptions": [
+        "isotopes-different-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-014",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-mass-number",
+      "objective": "atom.nuclide-notation",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student reads '35.45' for chlorine on the periodic table and concludes: 'A chlorine atom has 35.45 − 17 = 18.45 neutrons.' Which is the best response?",
+      "choices": [
+        {
+          "text": "Correct: the extra 0.45 is the mass of the electrons",
+          "why": "17 electrons have a relative mass of only about 0.009, far too small to account for 0.45. And neutrons still come in whole numbers."
+        },
+        {
+          "text": "Wrong: 35.45 is an average over isotopes; real atoms have 18 or 20 neutrons"
+        },
+        {
+          "text": "Correct: neutrons can be split into smaller pieces inside the nucleus",
+          "why": "Atoms contain whole numbers of neutrons. The decimal comes from averaging different isotopes."
+        },
+        {
+          "text": "Wrong: the student should have rounded 35.45 down and used 35 for every chlorine atom",
+          "why": "Rounding gives a whole number, but it hides the fact that about a quarter of chlorine atoms are chlorine-37, with 20 neutrons."
+        }
+      ],
+      "answer": 1,
+      "explanation": "No atom can contain part of a neutron. 35.45 is the relative atomic mass, a weighted average of chlorine's isotopes. Individual chlorine atoms are mostly chlorine-35 (18 neutrons) or chlorine-37 (20 neutrons).",
+      "misconceptions": [
+        "mass-number-is-relative-atomic-mass"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-015",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.isotope-definition",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What are isotopes?",
+      "choices": [
+        {
+          "text": "Atoms with the same number of neutrons but different numbers of protons",
+          "why": "Different numbers of protons would make them different elements. Isotopes have the same number of protons."
+        },
+        {
+          "text": "Atoms of the same element with different numbers of neutrons"
+        },
+        {
+          "text": "Atoms of the same element with different numbers of electrons",
+          "why": "Atoms with different numbers of electrons from protons are ions, not isotopes."
+        },
+        {
+          "text": "Different elements with the same mass number",
+          "why": "Isotopes must be the same element. Different elements can share a mass number (for example argon-40 and calcium-40) without being isotopes."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Isotopes are atoms of the same element (same number of protons) that have different numbers of neutrons, and so different mass numbers.",
+      "misconceptions": [
+        "isotopes-different-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-016",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.isotope-definition",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which pair of particles are isotopes of the same element?",
+      "choices": [
+        {
+          "text": "[[^{40}_{18}Ar]] and [[^{40}_{20}Ca]]",
+          "why": "These have the same mass number but different numbers of protons (18 and 20), so they are different elements."
+        },
+        {
+          "text": "[[^{14}_{6}C]] and [[^{14}_{7}N]]",
+          "why": "6 protons is carbon and 7 protons is nitrogen. The same mass number does not make them isotopes."
+        },
+        {
+          "text": "[[O2]] and [[O3]]",
+          "why": "These are two different molecules (allotropes) of oxygen, not different atoms of oxygen."
+        },
+        {
+          "text": "[[^{12}_{6}C]] and [[^{13}_{6}C]]"
+        }
+      ],
+      "answer": 3,
+      "explanation": "[[^{12}_{6}C]] and [[^{13}_{6}C]] both have 6 protons, so both are carbon, but they have 6 and 7 neutrons respectively.",
+      "misconceptions": [
+        "isotopes-different-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-017",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.isotope-properties",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why do chlorine-35 and chlorine-37 react in the same way with sodium?",
+      "choices": [
+        {
+          "text": "They have the same number of neutrons",
+          "why": "They have different numbers of neutrons (18 and 20). That is what makes them different isotopes."
+        },
+        {
+          "text": "They have the same mass",
+          "why": "Their masses are different. Mass affects physical properties such as density, but not the type of reaction."
+        },
+        {
+          "text": "They have the same electron arrangement"
+        },
+        {
+          "text": "Sodium can only react with one isotope at a time",
+          "why": "Sodium reacts with both isotopes. Natural chlorine is a mixture of the two, and both form sodium chloride."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Chemical reactions involve electrons. Both isotopes have 17 protons and therefore 17 electrons arranged as 2,8,7 in the atom, so they react in the same way.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-018",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.isotope-properties",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: all isotopes are radioactive.",
+      "answer": false,
+      "explanation": "False. Many isotopes are stable. For example, carbon-12 and carbon-13 are stable, while carbon-14 is radioactive. Whether an isotope is radioactive depends on the balance of protons and neutrons in its nucleus.",
+      "misconceptions": [
+        "isotopes-radioactive"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-019",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.relative-atomic-mass",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "Naturally occurring chlorine is 75.76% chlorine-35 (isotopic mass 34.969) and 24.24% chlorine-37 (isotopic mass 36.966). Calculate the relative atomic mass of chlorine to 2 decimal places.",
+      "answer": 35.45,
+      "tolerance": {
+        "abs": 0.02
+      },
+      "units": null,
+      "sigFigs": {
+        "n": 4,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "A_{r} = (34.969 × 75.76 + 36.966 × 24.24) ÷ 100 = 35.45. The answer is closer to 35 than to 37 because chlorine-35 is about three times as common.",
+      "misconceptions": [
+        "ar-is-simple-average"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-020",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.relative-atomic-mass",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "Boron has two stable isotopes: boron-10 (isotopic mass 10.013, abundance 19.9%) and boron-11 (isotopic mass 11.009, abundance 80.1%). Calculate the relative atomic mass of boron to 2 decimal places.",
+      "answer": 10.81,
+      "tolerance": {
+        "abs": 0.02
+      },
+      "units": null,
+      "sigFigs": {
+        "n": 4,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "A_{r} = (10.013 × 19.9 + 11.009 × 80.1) ÷ 100 = 10.81. It is much closer to 11 because boron-11 makes up about four-fifths of natural boron.",
+      "misconceptions": [
+        "ar-is-simple-average"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-021",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.relative-atomic-mass",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "A mass spectrometer shows that a sample of magnesium contains three isotopes:\n\nmagnesium-24: isotopic mass 23.985, abundance 78.99%\nmagnesium-25: isotopic mass 24.986, abundance 10.00%\nmagnesium-26: isotopic mass 25.983, abundance 11.01%\n\nCalculate the relative atomic mass of magnesium to 2 decimal places.",
+      "answer": 24.31,
+      "tolerance": {
+        "abs": 0.02
+      },
+      "units": null,
+      "sigFigs": {
+        "n": 4,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "A_{r} = (23.985 × 78.99 + 24.986 × 10.00 + 25.983 × 11.01) ÷ 100 = 24.31. With three isotopes the method is the same: multiply each mass by its abundance, add, and divide by the total abundance (100%).",
+      "misconceptions": [
+        "ar-is-simple-average"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-022",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.relative-atomic-mass",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "Gallium has two naturally occurring isotopes: gallium-69 (isotopic mass 68.926) and gallium-71 (isotopic mass 70.925). The relative atomic mass of gallium is 69.723. Calculate the percentage abundance of gallium-69 to 1 decimal place.",
+      "answer": 60.1,
+      "tolerance": {
+        "abs": 0.3
+      },
+      "units": "%",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Let x be the percentage of gallium-69, so gallium-71 is (100 − x)%. Then 68.926x + 70.925(100 − x) = 69.723 × 100, which gives x = (70.925 − 69.723) ÷ (70.925 − 68.926) × 100 = 60.1%.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-023",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.relative-atomic-mass",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Copper has two isotopes, copper-63 and copper-65. A student says: 'The relative atomic mass of copper must be 64, because that is halfway between 63 and 65.' The actual value is 63.55. What is wrong with the student's reasoning?",
+      "choices": [
+        {
+          "text": "Nothing: the difference is just rounding error",
+          "why": "The difference between 64 and 63.55 is far too large to be rounding error. It tells you the isotopes are not equally common."
+        },
+        {
+          "text": "The student forgot to add the mass of the electrons",
+          "why": "29 electrons add only about 0.016 to the mass. That cannot explain the gap."
+        },
+        {
+          "text": "Copper-65 must be more abundant, which pulls the average down",
+          "why": "A more abundant heavier isotope would pull the average up towards 65, not down."
+        },
+        {
+          "text": "A weighted average is needed; copper-63 is more abundant"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Relative atomic mass is a weighted average. Because 63.55 is closer to 63 than to 65, copper-63 must be more abundant (it makes up about 69% of natural copper). A simple average only works if the isotopes are equally common.",
+      "misconceptions": [
+        "ar-is-simple-average"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-024",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.isotope-properties",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Hydrogen-1 ([[^{1}_{1}H]]) and deuterium ([[^{2}_{1}H]]) are isotopes of hydrogen. Select all the properties that are different for these two isotopes.",
+      "choices": [
+        {
+          "text": "The mass of the atom"
+        },
+        {
+          "text": "The number of protons in the nucleus",
+          "why": "Both have 1 proton. If the proton numbers were different they would be different elements."
+        },
+        {
+          "text": "The boiling point of water made from each isotope"
+        },
+        {
+          "text": "The number of electrons in a neutral atom",
+          "why": "A neutral atom has as many electrons as protons, so both have 1 electron."
+        },
+        {
+          "text": "The number of neutrons in the nucleus"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "The isotopes have different numbers of neutrons, so their atoms have different masses, and substances made from them have different physical properties (heavy water, D_{2}O (D stands for deuterium), boils at about 101.4 °C). They have the same number of protons and electrons, so they react in the same ways.",
+      "misconceptions": [
+        "isotopes-different-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-025",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.relative-atomic-mass",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Relative atomic masses are measured on a scale based on which standard?",
+      "choices": [
+        {
+          "text": "The mass of one hydrogen atom",
+          "why": "Early chemists used hydrogen as a standard, but the modern scale is based on carbon-12."
+        },
+        {
+          "text": "1/12 of the mass of a carbon-12 atom"
+        },
+        {
+          "text": "The mass of one gram of the element",
+          "why": "Relative atomic mass compares masses of atoms; it has no units and is not a mass in grams."
+        },
+        {
+          "text": "The mass of one proton plus one electron",
+          "why": "This is close to the mass of a hydrogen-1 atom, but it is not the defined standard. The scale uses carbon-12."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Relative atomic masses compare the average mass of an element's atoms with 1/12 of the mass of one atom of carbon-12. That is why carbon-12 has a mass of exactly 12 on this scale.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-026",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "isotopes",
+      "objective": "atom.relative-atomic-mass",
+      "level": 2,
+      "type": "order",
+      "prompt": "Put these steps in order to calculate the relative atomic mass of an element from mass spectrometer data.",
+      "steps": [
+        "Record the isotopic mass and percentage abundance of each isotope",
+        "Multiply each isotopic mass by its percentage abundance",
+        "Add these products together",
+        "Divide the total by 100"
+      ],
+      "explanation": "Relative atomic mass is a weighted average: each isotope's mass is multiplied by its abundance, the products are added, and the total is divided by the total abundance (100 when abundances are percentages).",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-027",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-formation",
+      "level": 1,
+      "type": "mc",
+      "prompt": "How does a positive ion form from an atom?",
+      "choices": [
+        {
+          "text": "The atom gains protons",
+          "why": "Protons are in the nucleus and do not change in chemical reactions. Only electrons are gained or lost."
+        },
+        {
+          "text": "The atom gains electrons",
+          "why": "Gaining negative electrons gives a negative ion."
+        },
+        {
+          "text": "The atom loses electrons"
+        },
+        {
+          "text": "The atom loses neutrons",
+          "why": "Neutrons have no charge, so losing them would not create a charge. And they do not change in chemical reactions."
+        }
+      ],
+      "answer": 2,
+      "explanation": "A positive ion forms when an atom loses one or more electrons. It then has more protons than electrons, so it has an overall positive charge.",
+      "misconceptions": [
+        "ions-change-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-028",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-formation",
+      "level": 2,
+      "type": "mc",
+      "prompt": "How does a sodium ion, [[Na^+]], compare with a sodium atom, [[Na]]?",
+      "choices": [
+        {
+          "text": "It has one more proton and the same number of electrons",
+          "why": "Protons do not change when ions form. The +1 charge comes from losing an electron."
+        },
+        {
+          "text": "It has one more electron",
+          "why": "Gaining an electron would give a negative charge, not a positive one."
+        },
+        {
+          "text": "It has one fewer neutron",
+          "why": "Neutrons have no charge, so losing one would not change the charge. The number of neutrons stays the same."
+        },
+        {
+          "text": "One fewer electron, same number of protons"
+        }
+      ],
+      "answer": 3,
+      "explanation": "[[Na^+]] forms when a sodium atom loses one electron. It still has 11 protons but only 10 electrons, giving an overall charge of +1.",
+      "misconceptions": [
+        "ions-change-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-029",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-particle-count",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Sulfur has atomic number 16. How many electrons are in a sulfide ion, [[S^2-]]?",
+      "answer": 18,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "A sulfur atom has 16 electrons. The 2− charge means it has gained 2 electrons, so [[S^2-]] has 16 + 2 = 18 electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-030",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-particle-count",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Aluminium has atomic number 13. How many electrons are in an aluminium ion, [[Al^3+]]?",
+      "answer": 10,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "An aluminium atom has 13 electrons. The 3+ charge means it has lost 3 electrons, so [[Al^3+]] has 13 − 3 = 10 electrons.",
+      "misconceptions": [
+        "ions-change-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-031",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-particle-count",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "What is the total number of protons, neutrons and electrons in the ion [[^{24}_{12}Mg^2+]]?",
+      "answer": 34,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "Protons = 12; neutrons = 24 − 12 = 12; electrons = 12 − 2 = 10 (the 2+ charge means two electrons have been lost). Total = 12 + 12 + 10 = 34.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-032",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-particle-count",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A particle has 8 protons, 8 neutrons and 10 electrons. What is it?",
+      "choices": [
+        {
+          "text": "[[Ne]]",
+          "why": "Neon atoms have 10 protons. The element is decided by the number of protons (8), not the number of electrons."
+        },
+        {
+          "text": "[[O^2+]]",
+          "why": "More electrons than protons gives a negative charge, not a positive one."
+        },
+        {
+          "text": "A neutral oxygen atom",
+          "why": "A neutral oxygen atom has 8 electrons, the same as its number of protons. This particle has 10."
+        },
+        {
+          "text": "[[O^2-]]"
+        }
+      ],
+      "answer": 3,
+      "periodicTable": "allowed",
+      "explanation": "8 protons means the element is oxygen. With 10 electrons it has two more negative charges than positive charges, so it is the oxide ion [[O^2-]].",
+      "misconceptions": [
+        "same-electrons-same-element"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-033",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-particle-count",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student says: '[[Na^+]] and [[Ne]] both have the electron arrangement 2,8, so they are really the same particle.' Which is the best response?",
+      "choices": [
+        {
+          "text": "Agree: same electron arrangement means same particle",
+          "why": "Electron arrangement alone does not identify a particle. The number of protons decides the element."
+        },
+        {
+          "text": "Agree: [[Na^+]] turns into neon when it loses an electron",
+          "why": "Losing an electron does not change the number of protons, so sodium cannot turn into neon. It stays sodium, as an ion."
+        },
+        {
+          "text": "Disagree: they have different numbers of protons"
+        },
+        {
+          "text": "Disagree: [[Na^+]] has the arrangement 2,8,1",
+          "why": "2,8,1 is the arrangement of a sodium atom. The ion has lost its outer electron, so it is 2,8."
+        }
+      ],
+      "answer": 2,
+      "explanation": "The element is decided by the number of protons, not the electron arrangement. [[Na^+]] has 11 protons and 10 electrons (charge +1); a neon atom has 10 protons and 10 electrons (no charge). They are different particles with different properties.",
+      "misconceptions": [
+        "same-electrons-same-element",
+        "ions-change-protons"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-034",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-formation",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: a positive ion has a positive charge because it has gained extra protons.",
+      "answer": false,
+      "explanation": "False. The number of protons does not change when ions form in chemical reactions. A positive ion has lost electrons, so it has more protons than electrons.",
+      "misconceptions": [
+        "ions-change-protons"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-035",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-particle-count",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student made this table of particles in four ions. Which row contains an error?\n\n[[^{40}_{20}Ca^2+]]: 20 protons, 20 neutrons, 22 electrons\n[[^{19}_{9}F^-]]: 9 protons, 10 neutrons, 10 electrons\n[[^{39}_{19}K^+]]: 19 protons, 20 neutrons, 18 electrons\n[[^{32}_{16}S^2-]]: 16 protons, 16 neutrons, 18 electrons",
+      "choices": [
+        {
+          "text": "The [[Ca^2+]] row"
+        },
+        {
+          "text": "The [[F^-]] row",
+          "why": "Fluorine has 9 protons; 19 − 9 = 10 neutrons; gaining one electron gives 10 electrons. This row is correct."
+        },
+        {
+          "text": "The [[K^+]] row",
+          "why": "Potassium has 19 protons; 39 − 19 = 20 neutrons; losing one electron gives 18 electrons. This row is correct."
+        },
+        {
+          "text": "The [[S^2-]] row",
+          "why": "Sulfur has 16 protons; 32 − 16 = 16 neutrons; gaining two electrons gives 18 electrons. This row is correct."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A 2+ ion has lost two electrons, so [[Ca^2+]] has 20 − 2 = 18 electrons, not 22. The student added the charge instead of subtracting it. The other rows are correct.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-036",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "ions",
+      "objective": "atom.ion-particle-count",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select all the particles that contain exactly 10 electrons. (Atomic numbers: F = 9, Na = 11, Mg = 12, Cl = 17, K = 19.)",
+      "choices": [
+        {
+          "text": "[[Na^+]]"
+        },
+        {
+          "text": "[[Cl^-]]",
+          "why": "Chlorine has 17 electrons as an atom; gaining one gives 18, not 10."
+        },
+        {
+          "text": "[[F^-]]"
+        },
+        {
+          "text": "[[K^+]]",
+          "why": "Potassium has 19 electrons as an atom; losing one gives 18, not 10."
+        },
+        {
+          "text": "[[Mg^2+]]"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "[[F^-]] has 9 + 1 = 10 electrons, [[Na^+]] has 11 − 1 = 10 and [[Mg^2+]] has 12 − 2 = 10. [[Cl^-]] and [[K^+]] each have 18 electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-037",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.electron-configuration",
+      "level": 1,
+      "type": "mc",
+      "prompt": "In the simple shell model, what is the maximum number of electrons in the first shell (the one closest to the nucleus)?",
+      "choices": [
+        {
+          "text": "8",
+          "why": "8 is the number used for the second and third shells in the simple model. The first shell is smaller."
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "18",
+          "why": "18 is the maximum for the third shell in more detailed models. The first shell holds only 2."
+        },
+        {
+          "text": "1",
+          "why": "Hydrogen has one electron in its first shell, but the shell can hold two, as in helium."
+        }
+      ],
+      "answer": 1,
+      "explanation": "The first shell can hold a maximum of 2 electrons. In the simple model used for elements up to calcium, the second and third shells are then filled with up to 8 each.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-038",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.electron-configuration",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Sodium has atomic number 11. What is the electron arrangement of a sodium atom?",
+      "choices": [
+        {
+          "text": "2,9",
+          "why": "The second shell can hold only 8 electrons, so the eleventh electron must go into the third shell."
+        },
+        {
+          "text": "2,8,1"
+        },
+        {
+          "text": "8,2,1",
+          "why": "The first shell fills first and holds only 2 electrons."
+        },
+        {
+          "text": "2,8,2",
+          "why": "That adds up to 12 electrons, which is magnesium. Sodium has 11."
+        }
+      ],
+      "answer": 1,
+      "explanation": "11 electrons fill the shells in order: 2 in the first, 8 in the second and the remaining 1 in the third, giving 2,8,1.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-039",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.electron-configuration",
+      "level": 3,
+      "type": "mc",
+      "prompt": "An atom has the electron arrangement 2,8,6. Which element is it?",
+      "choices": [
+        {
+          "text": "Sulfur"
+        },
+        {
+          "text": "Oxygen",
+          "why": "Oxygen also has 6 outer electrons, but its arrangement is 2,6 (8 electrons in total). Add all the shells to find the atomic number."
+        },
+        {
+          "text": "Carbon",
+          "why": "Carbon has atomic number 6, but here 6 is only the number of electrons in the outer shell. The total is 16."
+        },
+        {
+          "text": "Chlorine",
+          "why": "Chlorine has 17 electrons, arranged 2,8,7."
+        }
+      ],
+      "answer": 0,
+      "periodicTable": "allowed",
+      "explanation": "Adding the electrons gives 2 + 8 + 6 = 16. A neutral atom has the same number of electrons as protons, so the atomic number is 16: sulfur.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-040",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.electron-configuration",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Calcium has atomic number 20. What is the electron arrangement of a calcium atom in the simple shell model?",
+      "choices": [
+        {
+          "text": "2,8,10",
+          "why": "In the simple model, the fourth shell starts filling after the third shell has 8 electrons. For calcium, the last 2 electrons go into the fourth shell."
+        },
+        {
+          "text": "2,18",
+          "why": "The second shell can hold only 8 electrons."
+        },
+        {
+          "text": "2,8,8,1,1",
+          "why": "Electrons go into the lowest available shell. The fourth shell can hold both of calcium's outer electrons."
+        },
+        {
+          "text": "2,8,8,2"
+        }
+      ],
+      "answer": 3,
+      "explanation": "For elements up to calcium, the shells fill as 2, then 8, then 8, and the next electrons start the fourth shell. 20 electrons give 2,8,8,2.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-041",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.valence-electrons",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Chlorine has the electron arrangement 2,8,7. How many valence (outer-shell) electrons does a chlorine atom have?",
+      "choices": [
+        {
+          "text": "17",
+          "why": "17 is the total number of electrons, not just those in the outer shell."
+        },
+        {
+          "text": "3",
+          "why": "3 is the number of occupied shells, not the number of electrons in the outer one."
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "1",
+          "why": "Chlorine needs one more electron to fill its outer shell, but it has 7 valence electrons."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Valence electrons are those in the outermost occupied shell. For 2,8,7 the outer shell has 7 electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-042",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.valence-electrons",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Phosphorus has atomic number 15. How many valence (outer-shell) electrons does a phosphorus atom have?",
+      "answer": 5,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "15 electrons are arranged 2,8,5, so a phosphorus atom has 5 electrons in its outer shell.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-043",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.shell-model-limits",
+      "level": 4,
+      "type": "tf",
+      "prompt": "True or false: electrons travel around the nucleus in fixed circular paths, exactly as drawn in shell diagrams.",
+      "answer": false,
+      "explanation": "False. Shell diagrams are a simplified model. Shells represent energy levels, and electrons do not follow fixed circular tracks; more advanced models describe the regions where an electron is likely to be found.",
+      "misconceptions": [
+        "shells-are-orbits"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-044",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.electron-configuration",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Chlorine has atomic number 17. What is the electron arrangement of a chloride ion, [[Cl^-]]?",
+      "choices": [
+        {
+          "text": "2,8,7",
+          "why": "2,8,7 is the chlorine atom. The ion has gained one electron."
+        },
+        {
+          "text": "2,8,8"
+        },
+        {
+          "text": "2,8,6",
+          "why": "A negative ion has gained an electron, not lost one. Losing one would give 2,8,6."
+        },
+        {
+          "text": "2,8,7,1",
+          "why": "The extra electron goes into the third shell, which has room for 8 in the simple model."
+        }
+      ],
+      "answer": 1,
+      "explanation": "A chlorine atom (2,8,7) gains one electron to form [[Cl^-]], which has 18 electrons arranged as 2,8,8.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-045",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.valence-electrons",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select all the pairs of elements that have the same number of valence (outer-shell) electrons. (Atomic numbers: Li = 3, N = 7, O = 8, Ne = 10, Na = 11, Mg = 12, Al = 13, S = 16.)",
+      "choices": [
+        {
+          "text": "Nitrogen and neon",
+          "why": "Nitrogen is 2,5 (5 outer electrons) and neon is 2,8 (8 outer electrons)."
+        },
+        {
+          "text": "Lithium and sodium"
+        },
+        {
+          "text": "Magnesium and aluminium",
+          "why": "Magnesium is 2,8,2 (2 outer electrons) and aluminium is 2,8,3 (3 outer electrons). Being next to each other in a period does not give the same outer shell."
+        },
+        {
+          "text": "Oxygen and sulfur"
+        }
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Lithium (2,1) and sodium (2,8,1) both have 1 outer electron; oxygen (2,6) and sulfur (2,8,6) both have 6. Elements with the same number of outer electrons are in the same group and have similar chemical properties.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-046",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "electron-arrangement",
+      "objective": "atom.shell-model-limits",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Which is a limitation of the simple 2,8,8 shell model?",
+      "choices": [
+        {
+          "text": "It gives the wrong electron arrangement for a sodium atom",
+          "why": "The simple model gives 2,8,1 for sodium, which is a useful and widely used description."
+        },
+        {
+          "text": "It cannot explain electron arrangements after calcium"
+        },
+        {
+          "text": "It allows too many electrons in the first shell of an atom",
+          "why": "The model correctly limits the first shell to 2 electrons."
+        },
+        {
+          "text": "It cannot be used to work out how many valence electrons an atom has",
+          "why": "Counting valence electrons is one of the main uses of the simple shell model."
+        }
+      ],
+      "answer": 1,
+      "explanation": "The simple model works well up to calcium, but it cannot explain what happens next: for scandium (atomic number 21), the next electron goes into the third shell (2,8,9,2), and the third shell can eventually hold 18 electrons. More advanced models with subshells explain this.",
+      "misconceptions": [
+        "shells-are-orbits"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-047",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.model-history",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which scientist proposed the 'plum pudding' model, in which electrons are embedded in a sphere of positive charge?",
+      "choices": [
+        {
+          "text": "John Dalton",
+          "why": "Dalton described atoms as tiny solid spheres that could not be divided. He did not know about electrons."
+        },
+        {
+          "text": "Ernest Rutherford",
+          "why": "Rutherford's gold foil experiment led to the nuclear model, which replaced the plum pudding model."
+        },
+        {
+          "text": "J. J. Thomson"
+        },
+        {
+          "text": "Niels Bohr",
+          "why": "Bohr proposed that electrons are in fixed energy levels around the nucleus."
+        }
+      ],
+      "answer": 2,
+      "explanation": "J. J. Thomson discovered the electron in 1897 and proposed the plum pudding model, with negative electrons spread through a ball of positive charge.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-048",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.model-history",
+      "level": 2,
+      "type": "order",
+      "prompt": "Put these developments in the model of the atom in chronological order, earliest first.",
+      "steps": [
+        "Dalton: atoms are tiny, indivisible spheres",
+        "Thomson: electrons are embedded in a sphere of positive charge",
+        "Rutherford: a tiny, dense, positive nucleus with electrons around it",
+        "Bohr: electrons occupy fixed energy levels around the nucleus",
+        "Chadwick: the nucleus also contains neutral particles called neutrons"
+      ],
+      "explanation": "Dalton's solid-sphere model (early 1800s) came first, followed by Thomson's plum pudding model after the discovery of the electron (1897), Rutherford's nuclear model (1911), Bohr's energy levels (1913) and Chadwick's discovery of the neutron (1932).",
+      "criteria": [
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-049",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.gold-foil-evidence",
+      "level": 3,
+      "type": "mc",
+      "prompt": "In the gold foil experiment, alpha particles were fired at a very thin sheet of gold. Most of them passed straight through without being deflected. What did this show?",
+      "choices": [
+        {
+          "text": "Gold atoms are mostly empty space"
+        },
+        {
+          "text": "The gold foil had tiny holes in it",
+          "why": "The foil was continuous metal. The particles passed through the atoms themselves, not through holes."
+        },
+        {
+          "text": "Alpha particles have no charge",
+          "why": "Alpha particles are positively charged. Some were strongly deflected, which shows they were repelled by something positive."
+        },
+        {
+          "text": "Positive charge is spread evenly through the atom",
+          "why": "Spread-out charge was the plum pudding idea. It cannot explain the few large deflections that were also seen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "If most alpha particles meet nothing that pushes them off course, most of the atom must be empty space with nothing to deflect them.",
+      "misconceptions": [
+        "atom-mostly-solid"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-050",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.gold-foil-evidence",
+      "level": 3,
+      "type": "multi",
+      "prompt": "In the gold foil experiment, a very small number of alpha particles bounced back towards the source. Select all the conclusions Rutherford drew from the experiment.",
+      "choices": [
+        {
+          "text": "The nucleus is positively charged"
+        },
+        {
+          "text": "Electrons occupy fixed energy levels",
+          "why": "This was Bohr's idea (1913), based on different evidence from the light given out by atoms."
+        },
+        {
+          "text": "The nucleus is very small compared with the whole atom"
+        },
+        {
+          "text": "Atoms cannot be divided into smaller particles",
+          "why": "This was Dalton's idea. Rutherford's results showed that atoms have internal structure."
+        },
+        {
+          "text": "Most of the atom's mass is in the nucleus"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Large deflections need a strong repulsion from a concentrated positive charge, so the atom must have a tiny, dense, positive nucleus containing most of its mass. Fixed energy levels came later from Bohr.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-051",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.models-change-evidence",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Why could the plum pudding model not explain the gold foil results?",
+      "choices": [
+        {
+          "text": "It had no electrons, so nothing could deflect the alpha particles",
+          "why": "The plum pudding model did include electrons. They are too light to deflect alpha particles much."
+        },
+        {
+          "text": "It predicted that all alpha particles would bounce straight back",
+          "why": "The plum pudding model predicted only small deflections, so it could not explain any particles bouncing back."
+        },
+        {
+          "text": "It said that atoms were made of gold",
+          "why": "The model was about the structure of all atoms, not just gold."
+        },
+        {
+          "text": "Its positive charge was too spread out to deflect strongly"
+        }
+      ],
+      "answer": 3,
+      "explanation": "In the plum pudding model, the positive charge is spread thinly through the whole atom, so nothing is concentrated enough to deflect a fast alpha particle by a large angle. Only a small, dense, positive nucleus explains the rare large deflections.",
+      "misconceptions": [
+        "old-models-useless"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-052",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.model-history",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What was the main new idea in Bohr's model of the atom?",
+      "choices": [
+        {
+          "text": "Atoms contain a tiny, dense, positively charged nucleus",
+          "why": "The nucleus was already part of Rutherford's model (1911). Bohr built on it."
+        },
+        {
+          "text": "Atoms are indivisible",
+          "why": "That was Dalton's idea, and it had already been disproved by the discovery of the electron."
+        },
+        {
+          "text": "Electrons occupy fixed energy levels"
+        },
+        {
+          "text": "The nucleus contains neutral particles called neutrons",
+          "why": "Neutrons were discovered later, by Chadwick in 1932."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Bohr proposed that electrons can only occupy certain fixed energy levels (shells) around the nucleus. This explained why atoms give out light only at particular energies.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-053",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.models-change-evidence",
+      "level": 4,
+      "type": "tf",
+      "prompt": "True or false: because Dalton's atomic model has been replaced, it was of no use to science.",
+      "answer": false,
+      "explanation": "False. Dalton's model explained evidence such as conservation of mass in reactions and elements combining in fixed ratios. Later models built on it as new evidence appeared, and it is still useful for simple ideas such as rearranging atoms in reactions.",
+      "misconceptions": [
+        "old-models-useless"
+      ],
+      "criteria": [
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-054",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.model-history",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: J. J. Thomson discovered the electron.",
+      "answer": true,
+      "explanation": "True. In 1897 Thomson showed that cathode rays are made of tiny negatively charged particles, much lighter than atoms, which we now call electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "atom-055",
+      "v": 1,
+      "module": "atomic-structure",
+      "topic": "atomic-models",
+      "objective": "atom.models-change-evidence",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which part of Dalton's atomic theory is no longer accepted?",
+      "choices": [
+        {
+          "text": "Atoms cannot be divided into smaller particles"
+        },
+        {
+          "text": "Atoms are rearranged in chemical reactions",
+          "why": "This idea is still accepted: atoms are not created or destroyed in reactions, only rearranged."
+        },
+        {
+          "text": "Compounds form when atoms of different elements combine in fixed ratios",
+          "why": "This idea is still accepted, for example water is always two hydrogen atoms to one oxygen atom."
+        },
+        {
+          "text": "All matter is made of atoms",
+          "why": "This idea is still accepted and is the basis of modern chemistry."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Dalton thought atoms could not be divided. The discovery of electrons, and later the nucleus, showed that atoms are made of smaller particles. His other key ideas are still used.",
+      "misconceptions": [
+        "old-models-useless"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "module": "reactions",
+  "title": "Chemical reactions",
+  "summary": "In a chemical reaction, atoms are rearranged to make new substances, but no atoms are created or destroyed, so mass is conserved. Balanced symbol equations show this, and recognising common reaction types helps you predict products.",
+  "concepts": [
+    {
+      "topic": "reactants-products",
+      "title": "Reactants, products and word equations",
+      "body": [
+        "A chemical change makes new substances with different properties; signs include a colour change, a gas, a precipitate or a temperature change, but the key test is whether a new substance has formed.",
+        "Reactants go on the left of the arrow and products on the right. The arrow means 'react to form'.",
+        "A word equation names every reactant and product, e.g. zinc + hydrochloric acid → zinc chloride + hydrogen."
+      ]
+    },
+    {
+      "topic": "conservation-of-mass",
+      "title": "Conservation of mass and open systems",
+      "body": [
+        "Atoms are rearranged in a reaction, never created or destroyed, so the total mass of products equals the total mass of reactants.",
+        "In an open container a gas may escape (mass reading falls) or a gas from the air may join the product (mass reading rises, as when magnesium burns). The 'missing' or 'extra' mass is the gas.",
+        "In a closed system, nothing enters or leaves, so the mass reading stays constant."
+      ]
+    },
+    {
+      "topic": "symbol-equations",
+      "title": "Symbol equations and state symbols",
+      "body": [
+        "State symbols: (s) solid, (l) liquid, (g) gas, (aq) dissolved in water.",
+        "Coefficients give the ratio of particles (and of moles) that react, not masses: [[2H2(g) + O2(g) -> 2H2O(l)]] means 2 molecules of hydrogen react with 1 molecule of oxygen.",
+        "Elements that exist as diatomic molecules are written as such: [[H2]], [[N2]], [[O2]], [[F2]], [[Cl2]], [[Br2]], [[I2]]."
+      ]
+    },
+    {
+      "topic": "balancing",
+      "title": "Balancing equations",
+      "body": [
+        "Write correct formulas first and never change them. Then add coefficients so that each element has the same number of atoms on both sides.",
+        "Useful order: balance elements that appear in only one substance on each side first; leave elements that appear alone (such as [[O2]]) until last; treat polyatomic ions that stay intact (such as [[SO4^2-]]) as one unit.",
+        "If you end up with a fraction, multiply every coefficient by the denominator. Finally, check that the coefficients have no common factor."
+      ]
+    },
+    {
+      "topic": "reaction-types",
+      "title": "Types of reaction",
+      "body": [
+        "Synthesis: A + B → AB. Decomposition: AB → A + B. Single displacement: A + BC → AC + B.",
+        "Combustion (complete): fuel + oxygen → carbon dioxide + water for a hydrocarbon, e.g. [[CH4 + 2O2 -> CO2 + 2H2O]].",
+        "Neutralisation: acid + base → salt + water. The salt's metal comes from the base and its negative ion from the acid (hydrochloric acid → chlorides, sulfuric acid → sulfates, nitric acid → nitrates).",
+        "Precipitation: two solutions react to form an insoluble solid (the precipitate)."
+      ]
+    },
+    {
+      "topic": "displacement",
+      "title": "Displacement and the reactivity series",
+      "body": [
+        "A reactivity series (most reactive first): K > Na > Ca > Mg > Al > Zn > Fe > Cu > Ag.",
+        "A more reactive metal displaces a less reactive metal from a solution of its compound: [[Zn(s) + CuSO4(aq) -> ZnSO4(aq) + Cu(s)]]. A less reactive metal causes no reaction."
+      ]
+    },
+    {
+      "topic": "precipitation",
+      "title": "Using solubility rules",
+      "body": [
+        "Simple rules: all nitrates are soluble; all sodium, potassium and ammonium compounds are soluble; most chlorides are soluble except silver chloride; most sulfates are soluble except barium sulfate; most carbonates and hydroxides are insoluble except those of sodium, potassium and ammonium. (Fuller tables list more exceptions, such as lead(II) compounds.)",
+        "To predict a precipitate, swap the partners of the two compounds and check each new compound against the rules. The insoluble one is the precipitate and gets (s)."
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "title": "Balancing a combustion equation",
+      "problem": "Balance [[C4H10 + O2 -> CO2 + H2O]].",
+      "steps": [
+        "C: 4 on the left, so put 4 in front of [[CO2]].",
+        "H: 10 on the left, so put 5 in front of [[H2O]].",
+        "O on the right: 4 × 2 + 5 = 13 atoms, so 6.5 [[O2]] would be needed.",
+        "Remove the half by doubling everything: 2, 13, 8, 10.",
+        "Check: C 8 = 8, H 20 = 20, O 26 = 16 + 10."
+      ],
+      "answer": "[[2C4H10 + 13O2 -> 8CO2 + 10H2O]]"
+    },
+    {
+      "title": "Mass change in an open system",
+      "problem": "A flask of acid has a mass of 120.40 g. After adding 1.00 g of magnesium ribbon and waiting until it has all reacted, the mass is 121.32 g. What mass of hydrogen escaped?",
+      "steps": [
+        "Starting total = 120.40 g + 1.00 g = 121.40 g.",
+        "Mass lost = 121.40 g − 121.32 g = 0.08 g.",
+        "The lost mass is the hydrogen gas that left the open flask."
+      ],
+      "answer": "0.08 g of hydrogen"
+    },
+    {
+      "title": "Predicting a precipitate",
+      "problem": "Will a precipitate form when calcium chloride solution is mixed with sodium carbonate solution? Write the equation.",
+      "steps": [
+        "Swap partners: calcium carbonate and sodium chloride.",
+        "Sodium chloride is soluble (all sodium compounds are).",
+        "Calcium carbonate is insoluble (most carbonates are), so it precipitates."
+      ],
+      "answer": "Yes: [[CaCl2(aq) + Na2CO3(aq) -> CaCO3(s) + 2NaCl(aq)]]"
+    },
+    {
+      "title": "Displacement with the reactivity series",
+      "problem": "Predict what happens when iron filings are added to copper(II) sulfate solution.",
+      "steps": [
+        "Iron is above copper in the reactivity series, so iron is more reactive.",
+        "Iron displaces copper; iron(II) sulfate forms.",
+        "Observations: brown copper appears and the blue colour fades."
+      ],
+      "answer": "[[Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s)]]"
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Conservation of mass",
+      "expression": "total mass of reactants = total mass of products",
+      "meaning": "True for any closed system. In an open system, include the mass of any gas that enters or leaves."
+    },
+    {
+      "name": "Mass of escaped gas (open system)",
+      "expression": "m_{gas} = m_{start} − m_{end}",
+      "meaning": "Mass in grams; m_{start} is the total mass of container and reactants, m_{end} the total mass after the reaction."
+    },
+    {
+      "name": "Neutralisation",
+      "expression": "acid + base → salt + water",
+      "meaning": "e.g. [[HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l)]]"
+    },
+    {
+      "name": "Complete combustion of a hydrocarbon",
+      "expression": "hydrocarbon + oxygen → carbon dioxide + water",
+      "meaning": "e.g. [[C3H8 + 5O2 -> 3CO2 + 4H2O]]"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "reactant",
+      "definition": "A substance present at the start of a reaction, written on the left of the arrow."
+    },
+    {
+      "term": "product",
+      "definition": "A substance made in a reaction, written on the right of the arrow."
+    },
+    {
+      "term": "word equation",
+      "definition": "An equation that uses the names of the reactants and products."
+    },
+    {
+      "term": "symbol equation",
+      "definition": "An equation that uses chemical formulas, usually balanced and with state symbols."
+    },
+    {
+      "term": "state symbol",
+      "definition": "(s), (l), (g) or (aq), showing the physical state of each substance."
+    },
+    {
+      "term": "aqueous",
+      "definition": "Dissolved in water; shown by (aq)."
+    },
+    {
+      "term": "coefficient",
+      "definition": "The number in front of a formula in an equation, giving the number of particles or moles."
+    },
+    {
+      "term": "balanced equation",
+      "definition": "An equation with the same number of atoms of each element on both sides."
+    },
+    {
+      "term": "conservation of mass",
+      "definition": "In a chemical reaction, the total mass of the products equals the total mass of the reactants."
+    },
+    {
+      "term": "closed system",
+      "definition": "A system where no matter can enter or leave."
+    },
+    {
+      "term": "open system",
+      "definition": "A system where matter, such as a gas, can enter or leave."
+    },
+    {
+      "term": "synthesis",
+      "definition": "A reaction in which two or more substances combine to form one product."
+    },
+    {
+      "term": "decomposition",
+      "definition": "A reaction in which one substance breaks down into two or more simpler substances."
+    },
+    {
+      "term": "single displacement",
+      "definition": "A reaction in which a more reactive element replaces a less reactive element in a compound."
+    },
+    {
+      "term": "combustion",
+      "definition": "A reaction with oxygen that releases energy; complete combustion of a hydrocarbon gives carbon dioxide and water."
+    },
+    {
+      "term": "neutralisation",
+      "definition": "A reaction between an acid and a base that produces a salt and water."
+    },
+    {
+      "term": "precipitate",
+      "definition": "An insoluble solid that forms when two solutions are mixed."
+    },
+    {
+      "term": "reactivity series",
+      "definition": "A list of metals in order of how readily they react."
+    }
+  ],
+  "misconceptions": [
+    "change-subscripts-to-balance",
+    "mass-destroyed-gas",
+    "burning-mass-from-nothing",
+    "coefficients-are-masses",
+    "aq-means-liquid",
+    "any-metal-displaces",
+    "combustion-makes-hydrogen",
+    "precipitate-is-dissolved",
+    "balanced-means-equal-molecules"
+  ],
+  "sources": [
+    "openstax-chem2e-ch4",
+    "openstax-chem2e-ch1",
+    "openstax-chem2e-ch11",
+    "openstax-chem2e-ch17"
+  ]
+}

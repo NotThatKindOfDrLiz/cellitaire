@@ -1,0 +1,2035 @@
+{
+  "module": "periodic-table",
+  "questions": [
+    {
+      "id": "pt-001",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "elements-symbols",
+      "objective": "pt.name-symbol",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which symbol represents potassium?",
+      "choices": [
+        {
+          "text": "[[P]]",
+          "why": "[[P]] is phosphorus. Potassium's symbol comes from its Latin name, kalium."
+        },
+        {
+          "text": "[[Po]]",
+          "why": "[[Po]] is polonium, a much heavier element in group 16."
+        },
+        {
+          "text": "[[K]]"
+        },
+        {
+          "text": "[[Pt]]",
+          "why": "[[Pt]] is platinum, a transition metal."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "Potassium's symbol is [[K]], from its Latin name kalium. Several common elements have symbols that do not match their English names.",
+      "misconceptions": [
+        "symbols-from-english-names"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-002",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "elements-symbols",
+      "objective": "pt.name-symbol",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which element has the symbol [[Na]]?",
+      "choices": [
+        {
+          "text": "Nitrogen",
+          "why": "Nitrogen's symbol is [[N]]."
+        },
+        {
+          "text": "Sodium"
+        },
+        {
+          "text": "Neon",
+          "why": "Neon's symbol is [[Ne]]."
+        },
+        {
+          "text": "Nickel",
+          "why": "Nickel's symbol is [[Ni]]."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "[[Na]] is sodium; the symbol comes from its Latin name, natrium.",
+      "misconceptions": [
+        "symbols-from-english-names"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-003",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "elements-symbols",
+      "objective": "pt.symbol-vs-formula",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What does [[Co]] (capital C, lowercase o) represent?",
+      "choices": [
+        {
+          "text": "Carbon monoxide, a compound",
+          "why": "Carbon monoxide is written [[CO]], with two capital letters because it contains two elements."
+        },
+        {
+          "text": "Copper",
+          "why": "Copper's symbol is [[Cu]]."
+        },
+        {
+          "text": "A mixture of carbon and oxygen atoms",
+          "why": "Two capital letters would be needed to show two different elements, and a formula would describe a compound, not a mixture."
+        },
+        {
+          "text": "The element cobalt"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "A symbol starts with one capital letter and any second letter is lowercase, so [[Co]] is the single element cobalt. [[CO]] is carbon monoxide.",
+      "misconceptions": [
+        "symbol-case-ignored"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-004",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "elements-symbols",
+      "objective": "pt.name-symbol",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which is the correct symbol for iron?",
+      "choices": [
+        {
+          "text": "[[I]]",
+          "why": "[[I]] is iodine, a halogen."
+        },
+        {
+          "text": "[[Ir]]",
+          "why": "[[Ir]] is iridium, a different transition metal."
+        },
+        {
+          "text": "[[In]]",
+          "why": "[[In]] is indium, in group 13."
+        },
+        {
+          "text": "[[Fe]]"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "Iron's symbol is [[Fe]], from the Latin ferrum.",
+      "misconceptions": [
+        "symbols-from-english-names"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-005",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "elements-symbols",
+      "objective": "pt.name-symbol",
+      "level": 1,
+      "type": "multi",
+      "prompt": "Select every element whose symbol does NOT start with the first letter of its English name.",
+      "choices": [
+        {
+          "text": "Calcium, [[Ca]]",
+          "why": "Calcium's symbol [[Ca]] does start with C, the first letter of its English name."
+        },
+        {
+          "text": "Lead, [[Pb]]"
+        },
+        {
+          "text": "Chlorine, [[Cl]]",
+          "why": "Chlorine's symbol [[Cl]] does start with C."
+        },
+        {
+          "text": "Silver, [[Ag]]"
+        },
+        {
+          "text": "Gold, [[Au]]"
+        }
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "Lead ([[Pb]], plumbum), silver ([[Ag]], argentum) and gold ([[Au]], aurum) take their symbols from Latin names.",
+      "misconceptions": [
+        "symbols-from-english-names"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-006",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.groups-periods",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is a vertical column of the periodic table called?",
+      "choices": [
+        {
+          "text": "A group"
+        },
+        {
+          "text": "A period",
+          "why": "A period is a horizontal row."
+        },
+        {
+          "text": "A shell",
+          "why": "A shell is a region of electrons in an atom, not part of the table's layout."
+        },
+        {
+          "text": "A series of isotopes",
+          "why": "Isotopes are atoms of the same element; they share one box in the table."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Vertical columns are groups (numbered 1–18); horizontal rows are periods.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-007",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.groups-periods",
+      "level": 1,
+      "type": "mc",
+      "prompt": "In the modern 1–18 numbering, which group contains the noble gases?",
+      "choices": [
+        {
+          "text": "Group 1",
+          "why": "Group 1 contains the alkali metals."
+        },
+        {
+          "text": "Group 2",
+          "why": "Group 2 contains the alkaline earth metals."
+        },
+        {
+          "text": "Group 18"
+        },
+        {
+          "text": "Group 17",
+          "why": "Group 17 contains the halogens, which are very reactive."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The noble gases are in group 18 (some older tables call it group 0 or group VIII).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-008",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "metals-nonmetals",
+      "objective": "pt.classify-by-position",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: every element in group 1, including hydrogen, is an alkali metal.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. Hydrogen is often placed above group 1 because it has one outer electron, but it is a non-metal gas. The alkali metals are lithium to francium.",
+      "misconceptions": [
+        "hydrogen-is-alkali-metal"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-009",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "metals-nonmetals",
+      "objective": "pt.classify-by-position",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which of these elements is a metalloid?",
+      "choices": [
+        {
+          "text": "Silicon"
+        },
+        {
+          "text": "Sulfur",
+          "why": "Sulfur is a non-metal: a brittle yellow solid that does not conduct electricity."
+        },
+        {
+          "text": "Sodium",
+          "why": "Sodium is a metal (an alkali metal)."
+        },
+        {
+          "text": "Argon",
+          "why": "Argon is a noble gas, which is a non-metal."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Silicon is a metalloid, with properties between those of metals and non-metals; for example it is a semiconductor.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-010",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-physical-trends",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which halogen is a liquid at room temperature?",
+      "choices": [
+        {
+          "text": "Fluorine",
+          "why": "Fluorine is a pale yellow gas at room temperature."
+        },
+        {
+          "text": "Chlorine",
+          "why": "Chlorine is a pale green gas at room temperature."
+        },
+        {
+          "text": "Iodine",
+          "why": "Iodine is a dark grey solid at room temperature."
+        },
+        {
+          "text": "Bromine"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Bromine is a dark red-brown liquid at room temperature. Down group 17 the halogens change from gases to a liquid to a solid.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "pubchem-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-011",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "group2-noble-gases",
+      "objective": "pt.noble-gas-uses",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which noble gas makes up nearly 1% of the air and is widely used as an unreactive atmosphere when welding metals?",
+      "choices": [
+        {
+          "text": "Helium",
+          "why": "Helium is present in air only in tiny traces (a few parts per million)."
+        },
+        {
+          "text": "Argon"
+        },
+        {
+          "text": "Neon",
+          "why": "Neon is used in advertising signs, but it is much rarer in air than argon."
+        },
+        {
+          "text": "Radon",
+          "why": "Radon is radioactive and present only in traces; it has no use as a welding gas."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Argon is about 0.9% of dry air, so it is relatively cheap to obtain. Because it is unreactive, it stops hot metal reacting with oxygen during welding.",
+      "criteria": [
+        "A",
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-012",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.electron-arrangement-position",
+      "level": 1,
+      "type": "numeric",
+      "prompt": "How many electrons are in the outer shell of an atom of any group 2 element?",
+      "answer": 2,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "For groups 1 and 2, the group number equals the number of outer-shell electrons, so group 2 atoms have 2.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-013",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.groups-periods",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the family name for the elements in group 2?",
+      "choices": [
+        {
+          "text": "Alkali metals",
+          "why": "Alkali metals are group 1."
+        },
+        {
+          "text": "Halogens",
+          "why": "Halogens are group 17."
+        },
+        {
+          "text": "Alkaline earth metals"
+        },
+        {
+          "text": "Transition metals",
+          "why": "Transition metals are in the central block, groups 3–12."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Group 2 elements (beryllium to radium) are the alkaline earth metals.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-014",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.group-similarity",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why do elements in the same group have similar chemical properties?",
+      "choices": [
+        {
+          "text": "They have the same number of occupied electron shells.",
+          "why": "That describes elements in the same period, which usually have quite different properties."
+        },
+        {
+          "text": "They have similar relative atomic masses.",
+          "why": "Masses change a lot down a group (lithium about 7, caesium about 133), yet the chemistry is similar."
+        },
+        {
+          "text": "They have the same number of electrons in their outer shell."
+        },
+        {
+          "text": "They have the same number of neutrons.",
+          "why": "Neutrons do not take part in chemical reactions, and neutron numbers differ down a group."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Chemical reactions involve outer-shell electrons. Atoms in the same group have the same number of outer electrons, so they react in similar ways.",
+      "misconceptions": [
+        "same-period-similar-properties"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-015",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.electron-arrangement-position",
+      "level": 2,
+      "type": "mc",
+      "prompt": "An atom has the electron arrangement 2,8,3. Where is the element in the periodic table (1–18 group numbering)?",
+      "choices": [
+        {
+          "text": "Group 13, period 2",
+          "why": "The number of occupied shells gives the period. Three shells are occupied, so it is period 3."
+        },
+        {
+          "text": "Group 13, period 3"
+        },
+        {
+          "text": "Group 3, period 3",
+          "why": "Group 3 in the 1–18 numbering is a transition-metal group (scandium). Main-group atoms with 3 outer electrons are in group 13, sometimes called 'group III' in older tables."
+        },
+        {
+          "text": "Group 3, period 13",
+          "why": "There are only 7 periods. This answer swaps the meaning of group and period."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Three occupied shells means period 3. Three outer electrons places a main-group atom in group 13 (older name: group III). This is aluminium.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-016",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.electron-arrangement-position",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "An atom has the electron arrangement 2,8,8,1. Which period is the element in? Give the period number.",
+      "answer": 4,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "The number of occupied shells gives the period. Four shells are occupied, so the element is in period 4 (it is potassium).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-017",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.evaluate-trend-data",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: reactivity increases down every group of the periodic table.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. Reactivity increases down groups 1 and 2, whose atoms react by losing electrons, but decreases down group 17, whose atoms react by gaining an electron.",
+      "misconceptions": [
+        "reactivity-increases-down-every-group"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-018",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "alkali-metals",
+      "objective": "pt.alkali-reactivity-trend",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why does reactivity increase down group 1?",
+      "choices": [
+        {
+          "text": "Atoms lower down have more outer electrons to lose.",
+          "why": "Every alkali metal atom has exactly one outer electron."
+        },
+        {
+          "text": "The outer electron is further from the nucleus and more shielded."
+        },
+        {
+          "text": "Atoms lower down have a larger nuclear charge, which pushes the outer electron away.",
+          "why": "A nucleus attracts electrons; it never repels them. The extra protons are largely offset by extra inner shells."
+        },
+        {
+          "text": "Heavier atoms move faster, so they collide with water more often.",
+          "why": "At the same temperature heavier particles move more slowly, and reactivity here depends on how easily the outer electron is lost."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Alkali metals react by losing their single outer electron. Down the group the atoms have more shells, so that electron is further from the nucleus and more shielded, and less energy is needed to remove it.",
+      "misconceptions": [
+        "more-electrons-more-reactive"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-019",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-reactivity-trend",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Halogen atoms react by gaining one electron. Why does reactivity decrease down group 17?",
+      "choices": [
+        {
+          "text": "Larger atoms have fewer outer electrons, so they need to gain more electrons to fill the shell.",
+          "why": "All halogen atoms have 7 outer electrons and need to gain just one."
+        },
+        {
+          "text": "Atoms lower down lose electrons more easily, and halogens react by losing electrons.",
+          "why": "Halogens react by gaining electrons, so ease of losing electrons is not what controls their reactivity."
+        },
+        {
+          "text": "The incoming electron is further from the nucleus and more shielded, so it is attracted less."
+        },
+        {
+          "text": "Halogens lower down have higher boiling points, so they react more slowly.",
+          "why": "Boiling point depends on forces between molecules; it does not explain how strongly an atom attracts an extra electron."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A halogen atom reacts by attracting one more electron into its outer shell. Down the group the outer shell is further from the nucleus and more shielded, so that attraction is weaker.",
+      "misconceptions": [
+        "reactivity-increases-down-every-group"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-020",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "group2-noble-gases",
+      "objective": "pt.noble-gas-stability",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which statement best explains why the noble gases are so unreactive?",
+      "choices": [
+        {
+          "text": "Their outer electron arrangement is already very stable."
+        },
+        {
+          "text": "They are gases, so their particles are too far apart to react.",
+          "why": "Many reactive substances are gases, such as fluorine and oxygen. Being a gas does not prevent reaction."
+        },
+        {
+          "text": "Their atoms have no electrons in their outer shell.",
+          "why": "Noble gas atoms have a complete set of outer electrons: 2 for helium and 8 for the others."
+        },
+        {
+          "text": "Their nuclei contain no protons.",
+          "why": "Every atom has protons; the number of protons defines the element."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Noble gas atoms already have a very stable outer electron arrangement, so there is little to gain from losing, gaining or sharing electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-021",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.atomic-radius-trend",
+      "level": 2,
+      "type": "mc",
+      "prompt": "How does atomic radius change across period 3 from sodium to chlorine, and why?",
+      "choices": [
+        {
+          "text": "It increases, because each atom has more electrons.",
+          "why": "More electrons does not mean a bigger atom here: the electrons go into the same shell while the nuclear charge increases."
+        },
+        {
+          "text": "It stays the same, because all the atoms have three occupied shells.",
+          "why": "The number of shells is the same, but the pull of the nucleus on those shells increases."
+        },
+        {
+          "text": "It increases, because the extra protons repel each other.",
+          "why": "Protons in the nucleus do not make the electron cloud larger; a greater positive charge pulls electrons inward."
+        },
+        {
+          "text": "It decreases: nuclear charge rises but electrons enter the same shell."
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Across a period the number of protons increases but the electrons enter the same outer shell with similar shielding. The stronger attraction pulls the outer electrons closer, so the radius decreases.",
+      "misconceptions": [
+        "radius-increases-across-period"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-022",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "metals-nonmetals",
+      "objective": "pt.compare-properties",
+      "level": 2,
+      "type": "multi",
+      "prompt": "Select the properties that are typical of metals.",
+      "choices": [
+        {
+          "text": "Good conductors of electricity"
+        },
+        {
+          "text": "Form negative ions in compounds",
+          "why": "Metals typically lose electrons to form positive ions; non-metals form negative ions."
+        },
+        {
+          "text": "Malleable: can be hammered into shape"
+        },
+        {
+          "text": "Form oxides that are usually acidic",
+          "why": "Metal oxides are usually basic. Acidic oxides are typical of non-metals, for example [[SO2]] and [[CO2]]."
+        },
+        {
+          "text": "Brittle when solid",
+          "why": "Brittleness is typical of solid non-metals such as sulfur; metals tend to bend rather than shatter."
+        }
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Metals conduct electricity, are malleable, form positive ions and usually form basic oxides.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-023",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "alkali-metals",
+      "objective": "pt.alkali-water",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Sodium reacts with water. What are the products?",
+      "choices": [
+        {
+          "text": "Sodium oxide and hydrogen",
+          "why": "With water, an alkali metal forms its hydroxide. The oxide forms when the metal reacts with oxygen."
+        },
+        {
+          "text": "Sodium hydroxide and oxygen",
+          "why": "The gas given off is hydrogen; it gives a squeaky pop with a lit splint."
+        },
+        {
+          "text": "Sodium hydroxide and hydrogen"
+        },
+        {
+          "text": "Sodium chloride and water",
+          "why": "There is no chlorine in the reactants, so sodium chloride cannot form."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "[[2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g)]]. The solution of sodium hydroxide is alkaline.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-024",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "alkali-metals",
+      "objective": "pt.alkali-water",
+      "level": 2,
+      "type": "mc",
+      "prompt": "A small piece of lithium is added to water containing universal indicator. What colour does the indicator turn, and why?",
+      "choices": [
+        {
+          "text": "Red, because an acid forms",
+          "why": "The product, lithium hydroxide, is a base that dissolves to give an alkaline solution."
+        },
+        {
+          "text": "Purple or blue, because lithium hydroxide forms an alkaline solution"
+        },
+        {
+          "text": "Green, because the lithium is used up and the water stays neutral",
+          "why": "The lithium does not just disappear; it becomes lithium hydroxide, which makes the solution alkaline."
+        },
+        {
+          "text": "No colour change, because lithium is too unreactive to react with water",
+          "why": "Lithium is the least reactive alkali metal, but it still reacts steadily with water."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "[[2Li(s) + 2H2O(l) -> 2LiOH(aq) + H2(g)]]. Lithium hydroxide is an alkali, so universal indicator turns blue or purple. This is why group 1 metals are called alkali metals.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-025",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.electronegativity-trend",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What does the electronegativity of an element describe?",
+      "choices": [
+        {
+          "text": "The energy needed to remove an electron from an atom",
+          "why": "That is ionisation energy, a related but different property."
+        },
+        {
+          "text": "The charge on the element's most common ion",
+          "why": "Ion charge depends on the number of outer electrons, not on electronegativity."
+        },
+        {
+          "text": "How readily the element conducts electricity",
+          "why": "Electrical conductivity is a property of a substance, not a measure of attraction for bonding electrons."
+        },
+        {
+          "text": "How strongly an atom attracts a bonding pair of electrons"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Electronegativity is the ability of an atom to attract the bonding pair of electrons in a covalent bond. On the Pauling scale fluorine has the highest value, about 4.0.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-026",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.electronegativity-trend",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which element has the highest electronegativity of all?",
+      "choices": [
+        {
+          "text": "Fluorine"
+        },
+        {
+          "text": "Helium",
+          "why": "Helium forms no compounds, so it has no bonding pair to attract and is not given a Pauling electronegativity."
+        },
+        {
+          "text": "Caesium",
+          "why": "Caesium is near the bottom left of the table and has one of the lowest electronegativities."
+        },
+        {
+          "text": "Chlorine",
+          "why": "Chlorine is highly electronegative, but its atoms are larger than fluorine's, so the bonding pair is held less strongly."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Electronegativity generally increases across a period and decreases down a group, so fluorine (top right, excluding the noble gases) has the highest value, about 4.0 on the Pauling scale.",
+      "misconceptions": [
+        "noble-gases-most-electronegative"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-027",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "group2-noble-gases",
+      "objective": "pt.noble-gas-stability",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: noble gases cannot form any compounds at all.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. Noble gases are very unreactive, but xenon forms compounds with fluorine and oxygen, such as [[XeF2]] and [[XeF4]]. Helium, neon and argon have no stable compounds under ordinary conditions.",
+      "misconceptions": [
+        "noble-gases-never-react"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-028",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "group2-noble-gases",
+      "objective": "pt.alkaline-earth",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Magnesium reacts only very slowly with cold water, while calcium fizzes steadily. Which explanation fits?",
+      "choices": [
+        {
+          "text": "Magnesium is more reactive, because its smaller atoms hold electrons more tightly.",
+          "why": "Holding outer electrons more tightly makes a metal less reactive, not more."
+        },
+        {
+          "text": "Calcium's outer electrons are further from the nucleus, so they are lost more easily."
+        },
+        {
+          "text": "They should react equally, because both are in group 2; the difference must be an error.",
+          "why": "Same group means similar reactions, not identical rates. Reactivity changes down the group."
+        },
+        {
+          "text": "Calcium has more outer electrons than magnesium.",
+          "why": "Both have two outer electrons."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Both are group 2 metals that lose two electrons. Calcium is lower in the group, so its outer electrons are further from the nucleus and more shielded, making it more reactive.",
+      "misconceptions": [
+        "more-electrons-more-reactive"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-029",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-physical-trends",
+      "level": 2,
+      "type": "mc",
+      "prompt": "How do the boiling points of the halogens change going down group 17?",
+      "choices": [
+        {
+          "text": "They decrease, because heavier molecules are harder to keep together.",
+          "why": "The trend is the opposite: larger molecules have stronger forces between them, so boiling points rise."
+        },
+        {
+          "text": "They increase, because forces between the larger molecules become stronger."
+        },
+        {
+          "text": "They stay roughly the same, because all halogens form diatomic molecules.",
+          "why": "Same type of molecule does not mean same boiling point: fluorine is a gas and iodine is a solid at room temperature."
+        },
+        {
+          "text": "They increase, because the covalent bonds inside the molecules get stronger.",
+          "why": "Boiling separates molecules from each other; it does not break the bond inside each molecule."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Down the group the diatomic molecules get larger with more electrons, so the London (dispersion) forces between them get stronger and boiling points increase.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-030",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.group-similarity",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which pair of elements would you expect to have the most similar chemical properties?",
+      "choices": [
+        {
+          "text": "Magnesium and sodium",
+          "why": "These are neighbours in period 3, but they have different numbers of outer electrons (2 and 1)."
+        },
+        {
+          "text": "Magnesium and aluminium",
+          "why": "These are in the same period, not the same group, so they have different numbers of outer electrons."
+        },
+        {
+          "text": "Magnesium and manganese",
+          "why": "The names sound alike, but manganese is a transition metal with quite different chemistry."
+        },
+        {
+          "text": "Magnesium and calcium"
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Magnesium and calcium are both in group 2, so both atoms have two outer electrons and react in similar ways.",
+      "misconceptions": [
+        "same-period-similar-properties"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-031",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "metals-nonmetals",
+      "objective": "pt.classify-by-position",
+      "level": 2,
+      "type": "multi",
+      "prompt": "Select every non-metal in this list.",
+      "choices": [
+        {
+          "text": "Calcium",
+          "why": "Calcium is an alkaline earth metal."
+        },
+        {
+          "text": "Phosphorus"
+        },
+        {
+          "text": "Germanium",
+          "why": "Germanium is usually classed as a metalloid."
+        },
+        {
+          "text": "Iodine"
+        }
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Phosphorus and iodine are non-metals. Calcium is a metal and germanium is a metalloid.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-032",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.groups-periods",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: atoms of elements in the same period have the same number of occupied electron shells.",
+      "answer": true,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "True. The period number equals the number of occupied shells, for example every period 3 atom from sodium to argon has three occupied shells.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-033",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "alkali-metals",
+      "objective": "pt.alkali-properties",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why are lithium, sodium and potassium usually stored under oil?",
+      "choices": [
+        {
+          "text": "To stop them reacting with air and moisture"
+        },
+        {
+          "text": "To stop them dissolving in the air",
+          "why": "Metals do not dissolve in air; the problem is a chemical reaction with substances in air."
+        },
+        {
+          "text": "To keep them cool so they do not melt",
+          "why": "Their melting points are well above room temperature (sodium melts at about 98 °C)."
+        },
+        {
+          "text": "Because the oil helps them conduct electricity",
+          "why": "Metals conduct electricity on their own; the oil has nothing to do with conduction."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Alkali metals react quickly with oxygen and moisture in air. Oil keeps air and water away from the metal surface.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-034",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "metals-nonmetals",
+      "objective": "pt.compare-properties",
+      "level": 3,
+      "type": "mc",
+      "prompt": "An element is a dull yellow, brittle solid that does not conduct electricity and forms an acidic oxide. How should it be classified?",
+      "choices": [
+        {
+          "text": "As a metal",
+          "why": "Metals are usually shiny, malleable conductors with basic oxides, the opposite of these properties."
+        },
+        {
+          "text": "As a metalloid",
+          "why": "Metalloids are usually shiny-grey semiconductors. A dull yellow insulator is not typical."
+        },
+        {
+          "text": "As a non-metal"
+        },
+        {
+          "text": "As a noble gas",
+          "why": "Noble gases are colourless gases at room temperature and form very few compounds."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A dull, brittle, non-conducting solid with an acidic oxide is a non-metal. This description fits sulfur.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-035",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-displacement",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Chlorine water is added to a colourless solution of potassium bromide. What would you observe, and why?",
+      "choices": [
+        {
+          "text": "It turns yellow-orange as chlorine displaces bromine."
+        },
+        {
+          "text": "No change, because chlorine is less reactive than bromine.",
+          "why": "Chlorine is above bromine in group 17, so it is more reactive."
+        },
+        {
+          "text": "Bubbles of chlorine gas form, because the bromide releases it.",
+          "why": "Bromide ions cannot produce chlorine; the chlorine is a reactant here."
+        },
+        {
+          "text": "A silvery solid forms, because potassium metal is displaced.",
+          "why": "Potassium ions stay in solution; only the halogens swap."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Chlorine is more reactive than bromine, so it takes the electron from bromide ions: [[Cl2(aq) + 2KBr(aq) -> 2KCl(aq) + Br2(aq)]]. Dissolved bromine colours the solution yellow-orange.",
+      "misconceptions": [
+        "any-halogen-displaces"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-036",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-displacement",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select every mixture in which a displacement reaction would take place.",
+      "choices": [
+        {
+          "text": "Bromine water + potassium iodide solution"
+        },
+        {
+          "text": "Iodine solution + potassium chloride solution",
+          "why": "Iodine is less reactive than chlorine, so it cannot displace chlorine from chloride."
+        },
+        {
+          "text": "Chlorine water + sodium iodide solution"
+        },
+        {
+          "text": "Bromine water + sodium chloride solution",
+          "why": "Bromine is less reactive than chlorine, so no displacement happens."
+        },
+        {
+          "text": "Chlorine water + potassium bromide solution"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A halogen displaces a less reactive halogen (one lower in the group) from its halide. Chlorine displaces bromine and iodine; bromine displaces iodine only.",
+      "misconceptions": [
+        "any-halogen-displaces"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-037",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.predict-unfamiliar",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Rubidium is directly below potassium in group 1. What is the best prediction for its reaction with water?",
+      "choices": [
+        {
+          "text": "It reacts less vigorously than potassium, because its atoms are heavier.",
+          "why": "Heavier atoms in group 1 lose their outer electron more easily, so reactivity increases."
+        },
+        {
+          "text": "It reacts more vigorously than potassium, forming rubidium hydroxide and hydrogen."
+        },
+        {
+          "text": "It does not react, because its outer electron is too far from the nucleus to take part.",
+          "why": "An outer electron that is further away is held more weakly, which makes reaction easier, not impossible."
+        },
+        {
+          "text": "It forms rubidium oxide and oxygen gas.",
+          "why": "Alkali metals and water form a hydroxide and hydrogen gas."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Rubidium follows the group 1 pattern: it forms rubidium hydroxide and hydrogen. Its outer electron is lost more easily than potassium's, so it reacts more vigorously.",
+      "misconceptions": [
+        "more-electrons-more-reactive"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-038",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.predict-unfamiliar",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Astatine is below iodine in group 17. Only tiny amounts have ever been made, so most of its properties are predicted. Which prediction fits the group trends best?",
+      "choices": [
+        {
+          "text": "It is a pale gas that is more reactive than fluorine.",
+          "why": "Down group 17 boiling points increase and reactivity decreases, so astatine should be a solid and the least reactive halogen."
+        },
+        {
+          "text": "It will displace iodine from potassium iodide solution.",
+          "why": "A halogen can only displace a less reactive one; astatine is predicted to be less reactive than iodine."
+        },
+        {
+          "text": "It is a dark solid that is less reactive than iodine."
+        },
+        {
+          "text": "It is a colourless liquid, like water.",
+          "why": "Halogen colours get darker down the group, and the state trend points to a solid."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Following the trends down group 17, astatine is predicted to be a dark solid with a higher melting point than iodine and to be less reactive than iodine.",
+      "misconceptions": [
+        "reactivity-increases-down-every-group"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "pubchem-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-039",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "table-structure",
+      "objective": "pt.electron-arrangement-position",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "An element is in period 3 and group 16. How many electrons does a neutral atom of this element have?",
+      "answer": 16,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "Period 3 means three occupied shells; group 16 means 6 outer electrons. The arrangement is 2,8,6, giving 16 electrons (sulfur).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-040",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.atomic-radius-trend",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these atoms in order of atomic radius, smallest first.",
+      "steps": [
+        "Fluorine, [[F]]",
+        "Oxygen, [[O]]",
+        "Sodium, [[Na]]",
+        "Potassium, [[K]]"
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Fluorine and oxygen are in period 2, and fluorine is smaller because its nuclear charge is greater. Sodium has a third shell and potassium a fourth, so they are larger still.",
+      "misconceptions": [
+        "radius-increases-across-period"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-041",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "alkali-metals",
+      "objective": "pt.alkali-reactivity-trend",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these alkali metals in order of how vigorously they react with water, least vigorous first.",
+      "steps": [
+        "Lithium",
+        "Sodium",
+        "Potassium",
+        "Caesium"
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Reactivity increases down group 1 because the single outer electron is further from the nucleus and more shielded, so it is lost more easily.",
+      "misconceptions": [
+        "more-electrons-more-reactive"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-042",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-reactivity-trend",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these halogens in order of reactivity, most reactive first.",
+      "steps": [
+        "Fluorine",
+        "Chlorine",
+        "Bromine",
+        "Iodine"
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Reactivity decreases down group 17 because larger atoms attract an extra electron less strongly.",
+      "misconceptions": [
+        "reactivity-increases-down-every-group"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-043",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "group2-noble-gases",
+      "objective": "pt.alkaline-earth",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Element X is a shiny solid that forms X^{2+} ions, reacts slowly with cold water to give hydrogen, and forms a basic oxide. Which group is X most likely in?",
+      "choices": [
+        {
+          "text": "Group 16",
+          "why": "Group 16 elements are non-metals that tend to form 2− ions and acidic oxides."
+        },
+        {
+          "text": "Group 18",
+          "why": "Group 18 elements are unreactive gases and do not form 2+ ions."
+        },
+        {
+          "text": "Group 2"
+        },
+        {
+          "text": "Group 17",
+          "why": "Group 17 elements are non-metals that form 1− ions."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Forming 2+ ions, reacting with water to release hydrogen and having a basic oxide are all typical of group 2 (alkaline earth) metals.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-044",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "elements-symbols",
+      "objective": "pt.symbol-vs-formula",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Which of these represents a compound rather than an element?",
+      "choices": [
+        {
+          "text": "[[Hf]]",
+          "why": "[[Hf]] has one capital letter, so it is a single element: hafnium."
+        },
+        {
+          "text": "[[S8]]",
+          "why": "[[S8]] is a molecule of sulfur. It contains only one element, so it is not a compound."
+        },
+        {
+          "text": "[[HF]]"
+        },
+        {
+          "text": "[[Ne]]",
+          "why": "[[Ne]] is the element neon."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "[[HF]] has two capital letters, so it contains two elements: hydrogen and fluorine (hydrogen fluoride). Compare [[Hf]], the element hafnium.",
+      "misconceptions": [
+        "symbol-case-ignored"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-045",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.electronegativity-trend",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Nitrogen is directly above phosphorus in group 15. Which atom attracts a bonding pair of electrons more strongly, and why?",
+      "choices": [
+        {
+          "text": "Phosphorus, because it has more protons",
+          "why": "The extra protons are shielded by an extra inner shell, and the bonding pair is further away, so the attraction is weaker."
+        },
+        {
+          "text": "Nitrogen, because the bonding pair is closer to its nucleus"
+        },
+        {
+          "text": "Both equally, because they are in the same group",
+          "why": "Same group means the same number of outer electrons, but electronegativity still decreases down the group."
+        },
+        {
+          "text": "Phosphorus, because its larger atoms have more room for electrons",
+          "why": "Size does not create attraction; a bonding pair further from the nucleus is held more weakly."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Electronegativity decreases down a group. Nitrogen's atoms are smaller, so a bonding pair is closer to its nucleus with less shielding (Pauling values: N about 3.0, P about 2.2).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-046",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-reactivity-trend",
+      "level": 3,
+      "type": "mc",
+      "prompt": "An atom has the electron arrangement 2,8,18,7. Which statement about this element is correct?",
+      "choices": [
+        {
+          "text": "It is in group 17 and is less reactive than chlorine."
+        },
+        {
+          "text": "It is in group 7 and is more reactive than chlorine.",
+          "why": "In 1–18 numbering, atoms with 7 outer electrons are in group 17 (older 'group VII'). It is lower than chlorine, so less reactive."
+        },
+        {
+          "text": "It is in group 17 and is more reactive than fluorine.",
+          "why": "It has four occupied shells, so it is well below fluorine and much less reactive."
+        },
+        {
+          "text": "It is an alkali metal because it has a large number of electrons.",
+          "why": "Group is decided by outer electrons, not total electrons. Seven outer electrons means a halogen."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "hidden",
+      "explanation": "Seven outer electrons places it in group 17; four occupied shells places it in period 4. This is bromine, which is less reactive than chlorine.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-047",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.evaluate-trend-data",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Approximate melting points of some alkali metals: lithium 181 °C, sodium 98 °C, potassium 63 °C, rubidium 39 °C. What is the best estimate for the melting point of caesium?",
+      "choices": [
+        {
+          "text": "About 120 °C",
+          "why": "That would break the steady fall shown in the data."
+        },
+        {
+          "text": "About 70 °C",
+          "why": "That is higher than rubidium's, but the data show melting points decreasing down the group."
+        },
+        {
+          "text": "About 28 °C"
+        },
+        {
+          "text": "About −60 °C",
+          "why": "The fall from rubidium to caesium is unlikely to be that large, since the drops get smaller down the group (83, 35, 24 °C)."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Melting points fall down group 1, with smaller drops lower down (83, 35, then 24 °C). A value a little below 39 °C is expected; caesium actually melts at about 28 °C.",
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "pubchem-periodic-table",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-048",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-reactivity-trend",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student writes: \"Fluorine is the most reactive halogen because it has the most electrons.\" Which evaluation is correct?",
+      "choices": [
+        {
+          "text": "Both the conclusion and the reason are correct.",
+          "why": "Fluorine has the fewest electrons of the halogens (9), so the reason cannot be right."
+        },
+        {
+          "text": "The conclusion is correct, but the reason is wrong: fluorine has the fewest electrons of the halogens."
+        },
+        {
+          "text": "The conclusion is wrong: iodine is the most reactive halogen because it has the most electrons.",
+          "why": "Reactivity decreases down group 17, so iodine is the least reactive of the common halogens."
+        },
+        {
+          "text": "The conclusion is wrong, because reactivity increases down every group.",
+          "why": "That is true for groups 1 and 2, but not for group 17."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Fluorine is the most reactive halogen. Its atoms are the smallest, so an incoming electron is closest to the nucleus and least shielded.",
+      "misconceptions": [
+        "reactivity-increases-down-every-group"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-049",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "halogens",
+      "objective": "pt.halogen-physical-trends",
+      "level": 4,
+      "type": "multi",
+      "prompt": "Boiling points: fluorine −188 °C, chlorine −34 °C, bromine 59 °C, iodine 184 °C. Using only these data, select every halogen that is a gas at 25 °C.",
+      "choices": [
+        {
+          "text": "Fluorine"
+        },
+        {
+          "text": "Chlorine"
+        },
+        {
+          "text": "Bromine",
+          "why": "Bromine's boiling point (59 °C) is above 25 °C, so it has not boiled; it is a liquid at room temperature."
+        },
+        {
+          "text": "Iodine",
+          "why": "Iodine's boiling point (184 °C) is far above 25 °C; it is a solid at room temperature."
+        }
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "A substance is a gas at 25 °C if its boiling point is below 25 °C. Only fluorine and chlorine meet this.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "pubchem-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-050",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.evaluate-trend-data",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Approximate atomic radii (PubChem data): lithium 182 pm, sodium 227 pm, potassium 275 pm, rubidium 303 pm, caesium 343 pm. Which statement is best supported by these data?",
+      "choices": [
+        {
+          "text": "Radius increases down the group as each period adds a shell."
+        },
+        {
+          "text": "Atomic radius increases by the same amount each step down the group.",
+          "why": "The increases are about 45, 48, 28 and 40 pm, so they are not constant."
+        },
+        {
+          "text": "Atomic radius decreases down the group because nuclear charge increases.",
+          "why": "The values clearly increase. The extra protons are outweighed by the extra shells."
+        },
+        {
+          "text": "The data prove that caesium is the most reactive alkali metal.",
+          "why": "The table only shows size. Linking size to reactivity needs extra reasoning or evidence, so the data alone do not prove it."
+        }
+      ],
+      "answer": 0,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Each value is larger than the one above it, matching the extra shell added in each new period. The step sizes vary, and reactivity is not shown by these data.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "pubchem-periodic-table",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-051",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "metals-nonmetals",
+      "objective": "pt.compare-properties",
+      "level": 4,
+      "type": "mc",
+      "prompt": "An unfamiliar element Z is a shiny grey, brittle solid. It conducts electricity poorly at room temperature, but better when heated, and its oxide is weakly acidic. What is the best classification?",
+      "choices": [
+        {
+          "text": "A metal, because it is shiny",
+          "why": "Being shiny alone is not enough. Metals are malleable and conduct well, and their conductivity decreases when heated."
+        },
+        {
+          "text": "A metalloid"
+        },
+        {
+          "text": "A non-metal, because its oxide is acidic",
+          "why": "Typical non-metals are dull insulators. Z's shine and semiconducting behaviour point elsewhere."
+        },
+        {
+          "text": "A noble gas",
+          "why": "Z is a solid that forms an oxide, which rules out a noble gas."
+        }
+      ],
+      "answer": 1,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Z has a mixture of metallic (shiny) and non-metallic (brittle, weakly acidic oxide) properties and behaves as a semiconductor. That combination is typical of metalloids such as silicon and germanium.",
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-052",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.atomic-radius-trend",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Four students describe periodic trends. Which statement contains a misconception?",
+      "choices": [
+        {
+          "text": "\"Electronegativity generally increases across a period.\"",
+          "why": "This is correct for main-group elements: nuclear charge increases while the bonding pair stays in the same outer shell."
+        },
+        {
+          "text": "\"Down group 1, the outer electron is further from the nucleus.\"",
+          "why": "This is correct: each element down the group has one more occupied shell."
+        },
+        {
+          "text": "\"Atoms get bigger across a period because they have more electrons.\""
+        },
+        {
+          "text": "\"Halogens become less reactive down the group.\"",
+          "why": "This is correct: larger halogen atoms attract an extra electron less strongly."
+        }
+      ],
+      "answer": 2,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "Atomic radius decreases across a period. The extra electrons go into the same shell while the nuclear charge increases, so they are pulled closer.",
+      "misconceptions": [
+        "radius-increases-across-period"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-053",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.electronegativity-trend",
+      "level": 4,
+      "type": "tf",
+      "prompt": "True or false: electronegativity increases across a period, so argon is the most electronegative element in period 3.",
+      "answer": false,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "False. Electronegativity measures attraction for a bonding pair, and argon forms no stable compounds, so it is not given a Pauling value. Chlorine is the most electronegative element in period 3.",
+      "misconceptions": [
+        "noble-gases-most-electronegative"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch6",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "pt-054",
+      "v": 1,
+      "module": "periodic-table",
+      "topic": "periodic-trends",
+      "objective": "pt.evaluate-trend-data",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Pauling electronegativities: lithium 0.98, sodium 0.93, potassium 0.82, rubidium 0.82, caesium 0.79. Which conclusion is best supported?",
+      "choices": [
+        {
+          "text": "Electronegativity increases down group 1.",
+          "why": "The values become smaller down the group, not larger."
+        },
+        {
+          "text": "Electronegativity is the same for all alkali metals because they all have one outer electron.",
+          "why": "The values differ, from 0.98 to 0.79, even though the number of outer electrons is the same."
+        },
+        {
+          "text": "The data show that rubidium and potassium are the same element.",
+          "why": "Similar values do not mean the same element; they have different atomic numbers."
+        },
+        {
+          "text": "Electronegativity generally decreases down group 1, but not perfectly smoothly."
+        }
+      ],
+      "answer": 3,
+      "calculator": false,
+      "periodicTable": "allowed",
+      "explanation": "The overall trend is downward, as expected when the bonding pair is further from the nucleus. The equal values for potassium and rubidium show that real data do not always follow a perfectly smooth pattern.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "pubchem-periodic-table",
+        "openstax-chem2e-ch6"
+      ],
+      "review": "auto-validated"
+    }
+  ]
+}

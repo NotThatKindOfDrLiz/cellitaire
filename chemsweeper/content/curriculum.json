@@ -1,0 +1,21 @@
+{
+  "id": "grade10-proposed",
+  "title": "Proposed Grade 10 chemistry (MYP / pre-IB level)",
+  "version": 1,
+  "note": "A proposed course outline, not an official IB syllabus. Schools organise MYP sciences differently; replace or re-order modules to match a real class. Modules marked mvp:false are planned but have no questions yet.",
+  "modules": [
+    { "id": "matter",              "prefix": "mat",   "title": "Matter and its properties",           "mvp": true },
+    { "id": "atomic-structure",    "prefix": "atom",  "title": "Atomic structure",                    "mvp": true },
+    { "id": "periodic-table",      "prefix": "pt",    "title": "The periodic table",                  "mvp": true },
+    { "id": "bonding",             "prefix": "bond",  "title": "Chemical bonding",                    "mvp": true },
+    { "id": "formulas",            "prefix": "nom",   "title": "Formulas and naming",                 "mvp": true },
+    { "id": "reactions",           "prefix": "rxn",   "title": "Chemical reactions",                  "mvp": true },
+    { "id": "moles",               "prefix": "mol",   "title": "Moles and stoichiometry",             "mvp": true },
+    { "id": "solutions-acids",     "prefix": "acid",  "title": "Solutions, acids and bases",          "mvp": false },
+    { "id": "energetics",          "prefix": "nrg",   "title": "Energetics",                          "mvp": false },
+    { "id": "rates-equilibrium",   "prefix": "rate",  "title": "Reaction rates and equilibrium",      "mvp": false },
+    { "id": "redox",               "prefix": "redox", "title": "Redox and electrochemistry",          "mvp": false },
+    { "id": "organic",             "prefix": "org",   "title": "Introductory organic chemistry",      "mvp": false },
+    { "id": "inquiry",             "prefix": "inq",   "title": "Scientific inquiry and lab skills",   "mvp": false }
+  ]
+}

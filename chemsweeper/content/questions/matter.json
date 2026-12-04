@@ -1,0 +1,2023 @@
+{
+  "module": "matter",
+  "questions": [
+    {
+      "id": "mat-001",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.classify-matter",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which of these is an element?",
+      "choices": [
+        {
+          "text": "Water",
+          "why": "Water is a compound: hydrogen and oxygen atoms chemically bonded in a fixed 2:1 ratio."
+        },
+        {
+          "text": "Air",
+          "why": "Air is a mixture of gases such as nitrogen, oxygen and argon that are not chemically bonded to each other."
+        },
+        {
+          "text": "Sulfur"
+        },
+        {
+          "text": "Brass",
+          "why": "Brass is an alloy, a mixture of copper and zinc. It contains two elements that are not in a fixed ratio."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Sulfur is made of only one kind of atom, so it is an element. Water is a compound, while air and brass are mixtures.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-002",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.classify-matter",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which statement best describes a compound?",
+      "choices": [
+        {
+          "text": "Elements chemically bonded in a fixed ratio"
+        },
+        {
+          "text": "Two or more substances mixed together in any proportions",
+          "why": "That describes a mixture. In a compound the proportions are fixed because the atoms are bonded."
+        },
+        {
+          "text": "A substance made of only one kind of atom",
+          "why": "That describes an element. A compound must contain at least two different elements."
+        },
+        {
+          "text": "Any substance that is a liquid at room temperature",
+          "why": "The state of a substance does not decide whether it is a compound. Mercury is a liquid element; table salt is a solid compound."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A compound contains atoms of two or more different elements chemically bonded in a fixed ratio, so it has a fixed composition and its own properties.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-003",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.homogeneous-heterogeneous",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which of these is a homogeneous mixture?",
+      "choices": [
+        {
+          "text": "Sand stirred into water",
+          "why": "The sand grains remain visible and settle to the bottom, so the mixture is not uniform: it is heterogeneous."
+        },
+        {
+          "text": "Oil-and-vinegar salad dressing",
+          "why": "Oil and vinegar form separate layers that you can see, so this mixture is heterogeneous."
+        },
+        {
+          "text": "Granite",
+          "why": "Granite has visible grains of different minerals, so its composition varies from place to place: it is heterogeneous."
+        },
+        {
+          "text": "Salt dissolved in water"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Salt water has the same composition throughout and you cannot see separate parts, so it is a homogeneous mixture (a solution).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-004",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.pure-substance",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: a carton labelled '100% pure orange juice' contains a pure substance in the chemical sense.",
+      "answer": false,
+      "explanation": "False. In chemistry, a pure substance contains only one element or compound. Orange juice is a mixture of water, sugars, acids, vitamins and many other substances; 'pure' on the label only means nothing has been added.",
+      "misconceptions": [
+        "pure-means-natural"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-005",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.pure-substance",
+      "level": 2,
+      "type": "multi",
+      "prompt": "Select all the pure substances.",
+      "choices": [
+        {
+          "text": "Distilled water"
+        },
+        {
+          "text": "Air",
+          "why": "Air is a mixture of several gases, mainly nitrogen and oxygen, whose proportions can vary (for example, in humidity)."
+        },
+        {
+          "text": "Carbon dioxide"
+        },
+        {
+          "text": "Seawater",
+          "why": "Seawater is water with many dissolved salts in it, so it is a mixture even though it looks clear."
+        },
+        {
+          "text": "Copper"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Distilled water and carbon dioxide are compounds and copper is an element, so each contains only one substance. Air and seawater are mixtures.",
+      "misconceptions": [
+        "clear-liquid-is-pure"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-006",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.classify-matter",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A sealed flask contains a gas in which every particle is one carbon atom bonded to two oxygen atoms. How should the contents be classified?",
+      "choices": [
+        {
+          "text": "A mixture of the elements carbon and oxygen",
+          "why": "In a mixture of elements the carbon and oxygen would be separate particles. Here the atoms are bonded together in every particle."
+        },
+        {
+          "text": "A pure compound"
+        },
+        {
+          "text": "A pure element",
+          "why": "An element contains only one kind of atom. Each particle here has two different kinds of atom."
+        },
+        {
+          "text": "A mixture of two compounds",
+          "why": "A mixture of compounds would contain at least two different kinds of particle. Every particle here is the same."
+        }
+      ],
+      "answer": 1,
+      "explanation": "All the particles are identical and each contains two different elements bonded together, so the gas is a pure compound (carbon dioxide, [[CO2]]).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-007",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.compound-vs-mixture",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Hydrogen is a flammable gas and oxygen is a gas that helps things burn. Water, which is made from these two elements, is a liquid at room temperature that is used to put out many fires. What does this show?",
+      "choices": [
+        {
+          "text": "Water is a mixture of hydrogen and oxygen in which the gases cancel each other out",
+          "why": "In a mixture, each component keeps its own properties. Water does not behave like either gas, which shows it is a compound, not a mixture."
+        },
+        {
+          "text": "A compound has different properties from the elements it is made from"
+        },
+        {
+          "text": "The hydrogen and oxygen atoms are destroyed when water forms",
+          "why": "Atoms are not destroyed in chemical reactions. The same hydrogen and oxygen atoms are present, but they are now bonded together."
+        },
+        {
+          "text": "A compound always has the average of its elements' properties",
+          "why": "Compound properties cannot be predicted by averaging. Water is not 'half flammable'; it is a new substance."
+        }
+      ],
+      "answer": 1,
+      "explanation": "When elements combine to form a compound, a new substance with its own properties is made. Water's properties are very different from those of hydrogen and oxygen.",
+      "misconceptions": [
+        "compound-keeps-element-properties"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-008",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.pure-substance",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Two white solids are tested. Sample P melts sharply at 80 °C. Sample Q starts to melt at 71 °C and is fully melted at 77 °C. The data book melting point for the substance both are supposed to be is 80 °C. What is the best conclusion?",
+      "choices": [
+        {
+          "text": "Q is purer than P because it starts melting sooner",
+          "why": "Starting to melt sooner is a sign of impurities, not purity. Impurities lower the melting point and spread it over a range."
+        },
+        {
+          "text": "Both samples are pure because both melt below 100 °C",
+          "why": "The value to compare with is the data-book melting point of this substance (80 °C), not 100 °C, which is the boiling point of water."
+        },
+        {
+          "text": "P is probably pure; Q probably contains impurities"
+        },
+        {
+          "text": "Melting data cannot give any information about purity",
+          "why": "Melting behaviour is a standard purity test: a sharp melting point that matches the data-book value is good evidence of purity."
+        }
+      ],
+      "answer": 2,
+      "explanation": "A pure substance melts at a single, fixed temperature. Impurities usually lower the melting point and make the substance melt over a range, so Q is most likely impure.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-009",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.homogeneous-heterogeneous",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Brass is made by melting copper and zinc together. Different types of brass contain different proportions of zinc, and a piece of brass looks the same all the way through, even under a microscope. How is brass best classified?",
+      "choices": [
+        {
+          "text": "A compound of copper and zinc",
+          "why": "A compound has a fixed composition. Brass can contain different proportions of zinc, which shows it is a mixture."
+        },
+        {
+          "text": "An element",
+          "why": "Brass contains two different elements, copper and zinc."
+        },
+        {
+          "text": "A heterogeneous mixture",
+          "why": "A heterogeneous mixture has visibly different parts. Brass looks uniform even under a microscope."
+        },
+        {
+          "text": "A homogeneous mixture"
+        }
+      ],
+      "answer": 3,
+      "explanation": "The composition of brass can vary and the copper and zinc are not combined in a fixed ratio, so it is a mixture. Because it is uniform throughout, it is a homogeneous mixture (an alloy).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-010",
+      "v": 1,
+      "module": "matter",
+      "topic": "classifying-matter",
+      "objective": "mat.pure-substance",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student says: 'Tap water is clear and colourless, so it must be pure water.' Which response best evaluates this claim?",
+      "choices": [
+        {
+          "text": "Not supported: dissolved substances can be invisible, so test for residue or boiling point"
+        },
+        {
+          "text": "The claim is correct: if anything were dissolved in it, the water would look cloudy or coloured",
+          "why": "Dissolved substances spread out as individual particles and do not make a solution cloudy. Seawater can be clear but contains lots of salt."
+        },
+        {
+          "text": "The claim is correct because tap water comes from a natural source",
+          "why": "Natural sources contain dissolved minerals and gases. In chemistry, 'pure' means only one substance, not 'natural'."
+        },
+        {
+          "text": "The claim cannot be tested because dissolved substances cannot be detected",
+          "why": "Dissolved solids can be detected, for example by evaporating the water and finding a residue, or by measuring the boiling point."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Solutions are homogeneous and can look perfectly clear, so appearance is not evidence of purity. Evaporating a sample to look for a solid residue, or checking whether it boils at exactly 100 °C at standard pressure, would test the claim.",
+      "misconceptions": [
+        "clear-liquid-is-pure"
+      ],
+      "criteria": [
+        "B",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-011",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.physical-chemical-properties",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which of these is a chemical property of a substance?",
+      "choices": [
+        {
+          "text": "Density",
+          "why": "Density can be measured without changing the substance into anything new, so it is a physical property."
+        },
+        {
+          "text": "Boiling point",
+          "why": "Boiling changes the state but not the identity of the substance, so boiling point is a physical property."
+        },
+        {
+          "text": "Colour",
+          "why": "You can observe colour without changing the substance, so it is a physical property."
+        },
+        {
+          "text": "Flammability"
+        }
+      ],
+      "answer": 3,
+      "explanation": "A chemical property describes how a substance changes into new substances. Flammability describes whether a substance burns (reacts with oxygen), so it is a chemical property.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-012",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.physical-chemical-changes",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which of these is a physical change?",
+      "choices": [
+        {
+          "text": "Paper burning",
+          "why": "Burning forms new substances such as carbon dioxide, water and ash, so it is a chemical change."
+        },
+        {
+          "text": "An ice cube melting"
+        },
+        {
+          "text": "An iron nail rusting",
+          "why": "Rust is a new substance (a hydrated iron oxide) formed when iron reacts with oxygen and water, so rusting is a chemical change."
+        },
+        {
+          "text": "An egg being fried",
+          "why": "Cooking changes the proteins in the egg into different structures that cannot be changed back, so it is a chemical change."
+        }
+      ],
+      "answer": 1,
+      "explanation": "When ice melts, water changes from solid to liquid but it is still water, and it can be frozen again. No new substance forms, so it is a physical change.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-013",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.physical-chemical-changes",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: the bubbles that form inside boiling water are made of hydrogen gas and oxygen gas.",
+      "answer": false,
+      "explanation": "False. The bubbles are water vapour (gaseous water). Boiling separates water molecules from each other but does not break the molecules into hydrogen and oxygen, so it is a physical change.",
+      "misconceptions": [
+        "boiling-breaks-molecules"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-014",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.evidence-chemical-change",
+      "level": 2,
+      "type": "multi",
+      "prompt": "Select all the observations that suggest a chemical change has taken place.",
+      "choices": [
+        {
+          "text": "Sugar disappears when stirred into hot tea",
+          "why": "The sugar has dissolved: its particles have spread out among the water particles. It can be recovered by evaporating the water, so this is a physical change."
+        },
+        {
+          "text": "Bubbles of gas form when vinegar is added to baking soda"
+        },
+        {
+          "text": "An ice cube turns into a puddle on a warm table",
+          "why": "Melting is a change of state. The water is the same substance before and after."
+        },
+        {
+          "text": "A cloudy yellow solid appears when two clear, colourless solutions are mixed"
+        },
+        {
+          "text": "A test tube gets warmer when magnesium ribbon is added to acid"
+        }
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Gas produced by mixing two substances at room temperature, a precipitate forming from two solutions and a temperature rise when a metal reacts with acid all suggest that new substances have formed. Sugar dissolving and ice melting are physical changes.",
+      "misconceptions": [
+        "dissolving-is-melting"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-015",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.physical-chemical-changes",
+      "level": 2,
+      "type": "mc",
+      "prompt": "When a spoonful of sugar is stirred into a glass of water, the sugar can no longer be seen. Which statement is correct?",
+      "choices": [
+        {
+          "text": "It has dissolved and could be recovered by evaporation"
+        },
+        {
+          "text": "The sugar has melted into the water",
+          "why": "Melting needs a substance to be heated to its melting point, which for sugar is far hotter than a glass of water. Here the sugar particles have spread among the water particles: this is dissolving."
+        },
+        {
+          "text": "The sugar has been destroyed, so the glass now weighs less",
+          "why": "Mass is conserved when a substance dissolves. The sugar particles are still there, just too small and spread out to see."
+        },
+        {
+          "text": "The sugar has reacted with water to form a new substance",
+          "why": "No new substance forms: evaporating the water gives back sugar. That makes this a physical change."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Dissolving is a physical change: the sugar particles spread out between the water particles. The sugar is still present, and it can be recovered by evaporating the water.",
+      "misconceptions": [
+        "dissolving-is-melting",
+        "dissolved-substance-disappears"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-016",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.physical-chemical-changes",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A candle is lit. The wax near the wick turns liquid, and the wax vapour burns in the flame. Which description is correct?",
+      "choices": [
+        {
+          "text": "Only a physical change takes place",
+          "why": "Melting is physical, but the burning of wax vapour produces carbon dioxide and water, which are new substances."
+        },
+        {
+          "text": "Only a chemical change takes place",
+          "why": "Burning is chemical, but the wax melting near the wick is a physical change of state."
+        },
+        {
+          "text": "No change takes place because the candle looks the same",
+          "why": "The candle gets shorter as wax is used up and new substances are released into the air."
+        },
+        {
+          "text": "Both physical and chemical changes"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Melting wax is a physical change, because it is still wax. Burning wax vapour forms new substances (carbon dioxide and water), which is a chemical change. A burning candle involves both.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-017",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.evidence-chemical-change",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student adds blue copper(II) sulfate crystals to water and the water turns blue. The student concludes: 'A colour change happened, so this must be a chemical reaction.' Which is the best evaluation?",
+      "choices": [
+        {
+          "text": "The conclusion is correct: any colour change proves a reaction",
+          "why": "Colour changes can happen without a reaction, for example when a coloured solid dissolves. Several pieces of evidence are needed."
+        },
+        {
+          "text": "Weak: dissolving a coloured solid can colour water without any reaction"
+        },
+        {
+          "text": "The conclusion is correct because the crystals disappeared",
+          "why": "Crystals disappearing in water is what happens when a solid dissolves, which is a physical change."
+        },
+        {
+          "text": "The conclusion cannot be judged without knowing the mass of the crystals",
+          "why": "The mass is not needed. The key question is whether a new substance formed, and the original solid can be recovered by evaporation."
+        }
+      ],
+      "answer": 1,
+      "explanation": "A colour change suggests, but does not prove, a chemical change. Here the blue colour comes from the dissolved copper(II) sulfate, and the solid can be recovered by evaporating the water, so there is no evidence that a new substance formed.",
+      "misconceptions": [
+        "colour-change-proves-reaction"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-018",
+      "v": 1,
+      "module": "matter",
+      "topic": "properties-changes",
+      "objective": "mat.physical-chemical-changes",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "A beaker containing 100.0 g of water is placed on a balance. 5.0 g of salt is added and dissolves completely. What is the total mass of the salt solution?",
+      "answer": 105,
+      "tolerance": {
+        "abs": 0.1
+      },
+      "units": "g",
+      "calculator": false,
+      "explanation": "Mass is conserved when a substance dissolves. The salt particles are still present, so the solution has a mass of 100.0 g + 5.0 g = 105.0 g.",
+      "misconceptions": [
+        "dissolved-substance-disappears"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-019",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.particle-model-states",
+      "level": 1,
+      "type": "mc",
+      "prompt": "In which state of matter are the particles closely packed in a regular arrangement and vibrating about fixed positions?",
+      "choices": [
+        {
+          "text": "Solid"
+        },
+        {
+          "text": "Liquid",
+          "why": "Liquid particles are close together but in a random arrangement, and they can slide past each other."
+        },
+        {
+          "text": "Gas",
+          "why": "Gas particles are far apart and move quickly in random directions."
+        },
+        {
+          "text": "All three states",
+          "why": "Only in solids are the particles held in fixed positions. In liquids and gases they move from place to place."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In a solid, strong attractions hold particles in fixed positions, usually in a regular pattern. They vibrate but do not move from place to place.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-020",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.state-changes",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the name of the change of state from gas to liquid?",
+      "choices": [
+        {
+          "text": "Evaporation",
+          "why": "Evaporation is the opposite change: liquid to gas."
+        },
+        {
+          "text": "Sublimation",
+          "why": "Sublimation is the change from solid directly to gas."
+        },
+        {
+          "text": "Condensation"
+        },
+        {
+          "text": "Freezing",
+          "why": "Freezing is the change from liquid to solid."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Condensation is the change from gas to liquid, for example when water vapour forms droplets on a cold window.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-021",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.particle-explanations",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why can a gas be squashed into a smaller volume much more easily than a liquid?",
+      "choices": [
+        {
+          "text": "Gas particles are softer and can be squashed smaller",
+          "why": "The particles themselves do not change size. Compressing a gas reduces the empty space between particles."
+        },
+        {
+          "text": "There are large empty spaces between gas particles"
+        },
+        {
+          "text": "Gas particles have no mass",
+          "why": "Gas particles do have mass; a balloon full of air has more mass than an empty one. Mass has nothing to do with compressibility here."
+        },
+        {
+          "text": "The spaces between gas particles are filled with air that can be pushed out",
+          "why": "Between particles there is empty space, not air. Air is itself made of particles."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Gas particles are far apart with lots of empty space between them, so they can be pushed closer together. Liquid particles are already almost touching.",
+      "misconceptions": [
+        "particles-expand-when-heated",
+        "space-between-particles-is-air"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch9"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-022",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.particle-explanations",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: a metal rod gets slightly longer when heated because each of its atoms gets bigger.",
+      "answer": false,
+      "explanation": "False. The atoms stay the same size. When heated they vibrate more strongly, so on average they take up more space and the rod expands.",
+      "misconceptions": [
+        "particles-expand-when-heated"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-023",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.particle-explanations",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A balloon left in a warm car gets bigger. A student writes: 'The air particles get bigger when they are heated, so they fill a bigger balloon.' Which is the best corrected explanation?",
+      "choices": [
+        {
+          "text": "Faster particles hit the wall harder and more often; their size is unchanged"
+        },
+        {
+          "text": "The student is right: particles expand when they are heated, in the same way that metals expand",
+          "why": "Metals expand because their atoms vibrate more and take up more space on average, not because the atoms grow. The same is true for gas particles."
+        },
+        {
+          "text": "Heat makes new air particles form inside the balloon",
+          "why": "The balloon is sealed, so the number of particles stays the same. Only their speed changes."
+        },
+        {
+          "text": "Warm air is lighter, so the balloon floats and stretches",
+          "why": "The balloon does not stretch because it is floating. It expands because of increased pressure from faster-moving particles."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Heating makes gas particles move faster, so they hit the inside of the balloon harder and more often, pushing the rubber out until the pressure inside and outside balance. The particles themselves do not change size.",
+      "misconceptions": [
+        "particles-expand-when-heated"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch9"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-024",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.state-changes",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A beaker of crushed ice at −10 °C is heated steadily. Its temperature rises to 0 °C, then stays at 0 °C until all the ice has melted. Why does the temperature stay constant during melting?",
+      "choices": [
+        {
+          "text": "The heater stops supplying energy at 0 °C",
+          "why": "The heater keeps supplying energy. That energy is used to change the state instead of raising the temperature."
+        },
+        {
+          "text": "The particles are getting bigger instead of hotter",
+          "why": "Particles do not change size during melting. Energy goes into overcoming the attractions between them."
+        },
+        {
+          "text": "Energy is used to overcome attractions between particles"
+        },
+        {
+          "text": "Ice cannot be warmer than 0 °C, so the thermometer cannot read higher",
+          "why": "Ice cannot stay solid above 0 °C at normal pressure, but once it has all melted the liquid water warms up and the reading rises."
+        }
+      ],
+      "answer": 2,
+      "explanation": "During melting, the energy supplied is used to overcome the attractions holding particles in fixed positions, rather than to make the particles move faster. So the temperature stays at the melting point until all the solid has melted.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-025",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.state-changes",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Solid carbon dioxide ('dry ice') at normal atmospheric pressure turns straight into a gas without becoming a liquid. What is this change called?",
+      "choices": [
+        {
+          "text": "Evaporation",
+          "why": "Evaporation is liquid turning into gas. Dry ice skips the liquid state."
+        },
+        {
+          "text": "Condensation",
+          "why": "Condensation is gas turning into liquid, the opposite direction."
+        },
+        {
+          "text": "Melting",
+          "why": "Melting would produce a liquid. Dry ice does not form a liquid at normal pressure."
+        },
+        {
+          "text": "Sublimation"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Sublimation is a change directly from solid to gas without passing through the liquid state. At normal atmospheric pressure, solid carbon dioxide sublimes at about −78 °C.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-026",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.state-changes",
+      "level": 3,
+      "type": "mc",
+      "prompt": "The table shows the melting and boiling points of four substances.\n\nW: melting point −95 °C, boiling point 69 °C\nX: melting point 801 °C, boiling point 1413 °C\nY: melting point −218 °C, boiling point −183 °C\nZ: melting point 44 °C, boiling point 280 °C\n\nWhich substance is a liquid at 25 °C?",
+      "choices": [
+        {
+          "text": "X",
+          "why": "25 °C is far below X's melting point (801 °C), so X is a solid."
+        },
+        {
+          "text": "W"
+        },
+        {
+          "text": "Y",
+          "why": "25 °C is above Y's boiling point (−183 °C), so Y is a gas."
+        },
+        {
+          "text": "Z",
+          "why": "25 °C is below Z's melting point (44 °C), so Z is still a solid."
+        }
+      ],
+      "answer": 1,
+      "explanation": "A substance is a liquid between its melting point and its boiling point. Only W has a melting point below 25 °C and a boiling point above 25 °C.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-027",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.particle-model-states",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: the particles in a solid do not move at all.",
+      "answer": false,
+      "explanation": "False. Particles in a solid vibrate about fixed positions. They do not move from place to place, but they are never completely still at everyday temperatures.",
+      "misconceptions": [
+        "solid-particles-still"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-028",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.state-changes",
+      "level": 2,
+      "type": "mc",
+      "prompt": "A puddle dries up on a 20 °C day, even though water boils at 100 °C. What explains this?",
+      "choices": [
+        {
+          "text": "The ground heats the puddle to 100 °C",
+          "why": "The water does not need to reach 100 °C. Evaporation takes place at the surface at any temperature."
+        },
+        {
+          "text": "Surface particles with enough energy escape: evaporation"
+        },
+        {
+          "text": "The water soaks into the ground and is destroyed",
+          "why": "Some water may soak in, but no water is destroyed. Water also leaves as vapour into the air."
+        },
+        {
+          "text": "Sunlight splits the water into hydrogen and oxygen",
+          "why": "Sunlight does not split water in a puddle. The water leaves as water vapour, which is a physical change."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Particles in a liquid have a range of energies. Some particles at the surface have enough energy to escape into the air, so evaporation happens at temperatures below the boiling point.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-029",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.particle-explanations",
+      "level": 2,
+      "type": "mc",
+      "prompt": "A bottle of perfume is opened at the front of a still room. A few minutes later, people at the back can smell it. Which explanation is best?",
+      "choices": [
+        {
+          "text": "Diffusion: perfume particles move randomly and mix with air particles"
+        },
+        {
+          "text": "The perfume particles expand until they fill the room",
+          "why": "Particles do not change size. The perfume spreads because its particles move randomly and mix with air particles."
+        },
+        {
+          "text": "The air particles carry the perfume only if there is a breeze",
+          "why": "Even in still air, particles are constantly moving and colliding, so diffusion happens without any breeze."
+        },
+        {
+          "text": "The perfume reacts with oxygen in the air to make a new, more strongly smelling gas",
+          "why": "The smell is from perfume particles themselves, which have evaporated. No chemical reaction is needed."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Perfume particles evaporate and then move randomly, colliding with air particles, so they gradually spread from where they are concentrated to where they are less concentrated. This is diffusion.",
+      "misconceptions": [
+        "particles-expand-when-heated"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch9"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-030",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.state-changes",
+      "level": 2,
+      "type": "order",
+      "prompt": "A block of ice at −10 °C is heated steadily at normal atmospheric pressure until it becomes steam at 110 °C. Put the stages in the order they happen.",
+      "steps": [
+        "The ice warms from −10 °C to 0 °C",
+        "The ice melts while the temperature stays at 0 °C",
+        "The liquid water warms from 0 °C to 100 °C",
+        "The water boils while the temperature stays at 100 °C",
+        "The steam warms from 100 °C to 110 °C"
+      ],
+      "explanation": "The solid warms to its melting point, stays at 0 °C while it melts, the liquid warms to 100 °C, stays at 100 °C while it boils, and then the steam warms further.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-031",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.particle-explanations",
+      "level": 3,
+      "type": "multi",
+      "prompt": "A syringe full of air is sealed so no air can get in or out, and it is placed in a freezer. The plunger moves in. Select all the statements that correctly explain this.",
+      "choices": [
+        {
+          "text": "The air particles move more slowly"
+        },
+        {
+          "text": "The air particles shrink",
+          "why": "Particles do not change size when cooled. They move more slowly, so the gas takes up less space at the same outside pressure."
+        },
+        {
+          "text": "The air particles collide with the plunger less often and with less force"
+        },
+        {
+          "text": "Some of the air particles are destroyed by the cold",
+          "why": "The syringe is sealed and particles are not destroyed by cooling, so the number of particles stays the same."
+        }
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Cooling makes the gas particles move more slowly, so they hit the walls and plunger less often and less hard. The pressure inside drops, so the plunger is pushed in. The number and size of the particles do not change.",
+      "misconceptions": [
+        "particles-expand-when-heated"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch9"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-032",
+      "v": 1,
+      "module": "matter",
+      "topic": "particle-theory",
+      "objective": "mat.state-changes",
+      "level": 4,
+      "type": "tf",
+      "prompt": "True or false: at 100 °C and normal atmospheric pressure, water molecules in liquid water and water molecules in steam have the same average kinetic energy (energy of movement).",
+      "answer": true,
+      "explanation": "True. Temperature is a measure of the average kinetic energy of the particles, so at the same temperature the average is the same. Steam contains more energy overall because energy was needed to separate the molecules from each other while boiling, not because its molecules move faster on average.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-033",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-calculate",
+      "level": 1,
+      "type": "mc",
+      "prompt": "How is the density of a substance calculated?",
+      "choices": [
+        {
+          "text": "Mass × volume",
+          "why": "Multiplying gives units of g cm^{3}, which is not a density. Density tells you the mass in each cm^{3}, so you divide."
+        },
+        {
+          "text": "Volume ÷ mass",
+          "why": "This is the reciprocal of density. It tells you the volume of each gram, not the mass of each cm^{3}."
+        },
+        {
+          "text": "Mass ÷ volume"
+        },
+        {
+          "text": "Mass − volume",
+          "why": "You cannot subtract a volume from a mass because they have different units."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Density is mass per unit volume: density = mass ÷ volume. With mass in g and volume in cm^{3}, density is in g/cm^{3}.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-034",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-calculate",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "A rectangular block of metal has a mass of 54.0 g and a volume of 20.0 cm^{3}. Calculate its density in g/cm^{3}.",
+      "answer": 2.7,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g/cm^{3}",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Density = mass ÷ volume = 54.0 g ÷ 20.0 cm^{3} = 2.70 g/cm^{3} (the density of aluminium).",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-035",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-calculate",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "A small stone has a mass of 33.6 g. When it is lowered into a measuring cylinder, the water level rises from 50.0 cm^{3} to 62.0 cm^{3}. Calculate the density of the stone in g/cm^{3}.",
+      "answer": 2.8,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g/cm^{3}",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "The volume of the stone equals the volume of water it displaces: 62.0 − 50.0 = 12.0 cm^{3}. Density = 33.6 g ÷ 12.0 cm^{3} = 2.80 g/cm^{3}.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-036",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-calculate",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "Ethanol has a density of 0.789 g/cm^{3}. What is the mass of 250 cm^{3} of ethanol?",
+      "answer": 197.25,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Rearranging density = mass ÷ volume gives mass = density × volume = 0.789 g/cm^{3} × 250 cm^{3} = 197 g (to 3 significant figures).",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-037",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-calculate",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "A ring made of pure gold has a mass of 7.72 g. The density of gold is 19.3 g/cm^{3}. What is the volume of the ring in cm^{3}?",
+      "answer": 0.4,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "cm^{3}",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Volume = mass ÷ density = 7.72 g ÷ 19.3 g/cm^{3} = 0.400 cm^{3}.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-038",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-reasoning",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A solid metal cube has sides of 2.00 cm and a mass of 71.6 g. Use the data to identify the metal.\n\nAluminium: 2.70 g/cm^{3}\nIron: 7.87 g/cm^{3}\nCopper: 8.96 g/cm^{3}\nGold: 19.3 g/cm^{3}",
+      "choices": [
+        {
+          "text": "Aluminium",
+          "why": "Aluminium (2.70 g/cm^{3}) is much less dense. A cube this size made of aluminium would have a mass of only about 21.6 g."
+        },
+        {
+          "text": "Iron",
+          "why": "Iron (7.87 g/cm^{3}) is close but not a match. Check the calculation: 71.6 ÷ 8.00 = 8.95 g/cm^{3}."
+        },
+        {
+          "text": "Gold",
+          "why": "Dividing by the area of one face (2.00 × 2.00 = 4.00 cm^{2}) gives 17.9, which is near gold. But the volume of a cube is side × side × side = 8.00 cm^{3}."
+        },
+        {
+          "text": "Copper"
+        }
+      ],
+      "answer": 3,
+      "calculator": true,
+      "explanation": "Volume of the cube = 2.00 × 2.00 × 2.00 = 8.00 cm^{3}. Density = 71.6 g ÷ 8.00 cm^{3} = 8.95 g/cm^{3}, which matches copper.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-039",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-reasoning",
+      "level": 2,
+      "type": "mc",
+      "prompt": "A large wooden log floats on a lake, but a small pebble sinks. Which statement explains this?",
+      "choices": [
+        {
+          "text": "Heavy objects float because water pushes harder on them",
+          "why": "Mass alone does not decide floating. A heavy steel bar sinks, while a much heavier wooden log floats."
+        },
+        {
+          "text": "Small objects always sink because they cannot push enough water aside",
+          "why": "Size alone does not decide floating. A tiny piece of cork floats."
+        },
+        {
+          "text": "The wood is less dense than water and the pebble is denser than water"
+        },
+        {
+          "text": "The log floats because it contains air, and anything with air in it floats",
+          "why": "Some objects with air in them float, but what matters is the average density of the whole object compared with water."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Floating depends on density, not on size or mass. The wood is less dense than water, so it floats; the pebble is denser than water, so it sinks.",
+      "misconceptions": [
+        "heavy-objects-sink"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-040",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-reasoning",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: if a block of wood is cut exactly in half, each half has half the density of the original block.",
+      "answer": false,
+      "explanation": "False. Cutting the block halves both the mass and the volume, so the ratio mass ÷ volume (the density) stays the same. Density is a property of the material, not of the size of the sample.",
+      "misconceptions": [
+        "heavy-objects-sink"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-041",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-reasoning",
+      "level": 3,
+      "type": "order",
+      "prompt": "Equal volumes of honey (1.42 g/cm^{3}), water (1.00 g/cm^{3}) and vegetable oil (0.92 g/cm^{3}) are carefully poured into a tall cylinder and form three layers. Put the layers in order from top to bottom.",
+      "steps": [
+        "Vegetable oil",
+        "Water",
+        "Honey"
+      ],
+      "explanation": "The least dense liquid floats on top and the densest sinks to the bottom: oil (0.92 g/cm^{3}), then water (1.00 g/cm^{3}), then honey (1.42 g/cm^{3}).",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-042",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-reasoning",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student wants to find the density of an irregularly shaped rock. Their plan is to weigh it, then measure its length, width and height with a ruler and multiply them to get its volume. Which change would most improve the method?",
+      "choices": [
+        {
+          "text": "Weigh the rock three times and take the mean, keeping the ruler method",
+          "why": "Repeating the mass measurement helps a little, but the biggest error is in the volume: a ruler cannot measure the volume of an irregular shape."
+        },
+        {
+          "text": "Use a longer ruler",
+          "why": "A longer ruler does not solve the problem that length × width × height is wrong for an irregular shape."
+        },
+        {
+          "text": "Measure the volume by water displacement in a measuring cylinder"
+        },
+        {
+          "text": "Break the rock into smaller pieces so it is easier to measure",
+          "why": "Smaller pieces are still irregular, and measuring many pieces adds more error."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Length × width × height only gives the volume of a regular box shape. Measuring the volume of water displaced by the rock gives its actual volume, so the density will be much more accurate.",
+      "criteria": [
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-043",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-reasoning",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student measures the mass of different volumes of an unknown colourless liquid.\n\n10.0 cm^{3}: 7.9 g\n20.0 cm^{3}: 15.8 g\n30.0 cm^{3}: 23.7 g\n\nUsing the densities below, which liquid is it most likely to be?\n\nWater: 1.00 g/cm^{3}\nEthanol: 0.789 g/cm^{3}\nOlive oil: 0.91 g/cm^{3}\nGlycerol: 1.26 g/cm^{3}",
+      "choices": [
+        {
+          "text": "Ethanol"
+        },
+        {
+          "text": "Water",
+          "why": "Water would give 10.0 g for 10.0 cm^{3}. The measured masses are smaller than the volumes, so the density is less than 1.00 g/cm^{3}."
+        },
+        {
+          "text": "Glycerol",
+          "why": "Glycerol would give a mass greater than the volume. This may come from calculating volume ÷ mass (about 1.27) instead of mass ÷ volume."
+        },
+        {
+          "text": "Olive oil",
+          "why": "Olive oil would give about 9.1 g for 10.0 cm^{3}. The data give 0.79 g/cm^{3}, which is lower."
+        }
+      ],
+      "answer": 0,
+      "calculator": true,
+      "explanation": "Each result gives mass ÷ volume = 0.79 g/cm^{3} (for example 15.8 ÷ 20.0), which matches ethanol.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-044",
+      "v": 1,
+      "module": "matter",
+      "topic": "density",
+      "objective": "mat.density-reasoning",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Water has a density of 1.00 g/cm^{3}. Using the densities below, select all the materials that would float on water.\n\nIce: 0.92 g/cm^{3}\nAluminium: 2.70 g/cm^{3}\nCork: 0.24 g/cm^{3}\nOlive oil: 0.91 g/cm^{3}\nGlycerol: 1.26 g/cm^{3}",
+      "choices": [
+        {
+          "text": "Ice"
+        },
+        {
+          "text": "A solid block of aluminium",
+          "why": "Aluminium (2.70 g/cm^{3}) is denser than water, so a solid block sinks. Aluminium boats float only because the whole boat, including the air inside, has a low average density."
+        },
+        {
+          "text": "Cork"
+        },
+        {
+          "text": "Olive oil"
+        },
+        {
+          "text": "Glycerol",
+          "why": "Glycerol (1.26 g/cm^{3}) is denser than water, so it does not float on top."
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Materials less dense than water float on it: ice (0.92), cork (0.24) and olive oil (0.91), which does not mix with water and forms a layer on top. Aluminium and glycerol are denser than water.",
+      "misconceptions": [
+        "heavy-objects-sink"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-045",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.filtration-evaporation-crystallisation",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which technique is used to separate an insoluble solid from a liquid?",
+      "choices": [
+        {
+          "text": "Chromatography",
+          "why": "Chromatography separates dissolved substances, such as dyes, that travel at different rates through paper."
+        },
+        {
+          "text": "Filtration"
+        },
+        {
+          "text": "Fractional distillation",
+          "why": "Fractional distillation separates liquids that mix together and have different boiling points."
+        },
+        {
+          "text": "Crystallisation",
+          "why": "Crystallisation gets a dissolved solid out of a solution, not an insoluble solid out of a liquid."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Filtration separates an insoluble solid from a liquid: the solid stays on the filter paper and the liquid passes through.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-046",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.distillation",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which technique would give you pure water from seawater?",
+      "choices": [
+        {
+          "text": "Filtration",
+          "why": "Dissolved salt particles are much smaller than the holes in filter paper, so they pass straight through with the water."
+        },
+        {
+          "text": "Evaporation",
+          "why": "Evaporation gives you the salt, but the water escapes into the air and is not collected."
+        },
+        {
+          "text": "Simple distillation"
+        },
+        {
+          "text": "Chromatography",
+          "why": "Chromatography is used for analysing small samples of dissolved substances, not for producing drinkable water."
+        }
+      ],
+      "answer": 2,
+      "explanation": "In simple distillation, the water boils off, the vapour is cooled in a condenser and collected as pure liquid water, and the dissolved salts are left behind.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-047",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.distillation",
+      "level": 2,
+      "type": "mc",
+      "prompt": "A mixture of ethanol (boiling point 78 °C) and water (boiling point 100 °C) is separated by fractional distillation. Which statement is correct?",
+      "choices": [
+        {
+          "text": "The first liquid collected is mostly water, because there is more of it",
+          "why": "The amount of each liquid does not decide which distils first. The liquid with the lower boiling point reaches the condenser first."
+        },
+        {
+          "text": "Both liquids distil over together at 89 °C, the average of their boiling points",
+          "why": "The liquids do not have a shared boiling point at the average. The fractionating column lets the lower-boiling liquid get through first."
+        },
+        {
+          "text": "The ethanol and water react to form a new liquid that is collected",
+          "why": "Distillation is a physical process. No new substance forms."
+        },
+        {
+          "text": "The first liquid collected is mostly ethanol (lower boiling point)"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Ethanol has the lower boiling point, so the vapour at the top of the column is richest in ethanol and the first liquid collected is mostly ethanol. Water stays behind in the flask longer.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-048",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.filtration-evaporation-crystallisation",
+      "level": 3,
+      "type": "mc",
+      "prompt": "To get blue copper(II) sulfate crystals from a solution, a student heats the solution until it is concentrated and then leaves it to cool, instead of heating it until all the water has gone. Why?",
+      "choices": [
+        {
+          "text": "Heating to dryness would destroy the copper atoms",
+          "why": "Atoms are not destroyed by heating. The problem is that the crystals lose their water of crystallisation."
+        },
+        {
+          "text": "It would drive off the crystals' water, leaving white powder"
+        },
+        {
+          "text": "Copper(II) sulfate is insoluble, so it only appears when the solution cools",
+          "why": "Copper(II) sulfate is soluble: that is why it is in solution. It crystallises as it cools because it is less soluble at lower temperatures."
+        },
+        {
+          "text": "Cooling is faster than heating",
+          "why": "Crystallisation by slow cooling is usually slower. It is chosen because it gives better crystals, not because it is quicker."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Copper(II) sulfate crystals contain water of crystallisation. Heating to dryness drives this water off and leaves white anhydrous copper(II) sulfate powder, whereas slow cooling of a concentrated solution gives well-formed blue crystals.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-049",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.choose-separation",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these steps in order to obtain dry sand and salt crystals from a mixture of sand and salt.",
+      "steps": [
+        "Add water to the mixture and stir until the salt dissolves",
+        "Filter the mixture; the sand stays on the filter paper",
+        "Rinse the sand with a little clean water and leave it to dry",
+        "Heat the filtrate in an evaporating basin until it is concentrated",
+        "Leave the concentrated solution to cool so salt crystals form"
+      ],
+      "explanation": "Water dissolves the salt but not the sand. Filtering keeps the sand on the paper and lets the salt solution through. Heating the filtrate concentrates it, and cooling then lets salt crystals form.",
+      "criteria": [
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-050",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.filtration-evaporation-crystallisation",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: in filtration, the solid left on the filter paper is called the residue, and the liquid that passes through is called the filtrate.",
+      "answer": true,
+      "explanation": "True. The residue is the insoluble solid that is trapped by the filter paper; the filtrate is the liquid (or solution) that passes through.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-051",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.choose-separation",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select all the pairs in which the separation technique is suitable for the mixture.",
+      "choices": [
+        {
+          "text": "Iron filings and sand: use a magnet"
+        },
+        {
+          "text": "Salt from salt water: use filtration",
+          "why": "Dissolved salt passes through filter paper with the water. Evaporation or crystallisation is needed."
+        },
+        {
+          "text": "Oil and water: use a separating funnel"
+        },
+        {
+          "text": "Ethanol and water: use filtration",
+          "why": "Ethanol and water mix completely, so both pass through filter paper. Fractional distillation is needed."
+        },
+        {
+          "text": "Coloured dyes in ink: use chromatography"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "A magnet attracts iron but not sand; a separating funnel separates two liquids that do not mix; chromatography separates dyes. Filtration cannot remove dissolved substances such as salt or ethanol.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-052",
+      "v": 1,
+      "module": "matter",
+      "topic": "separation-techniques",
+      "objective": "mat.distillation",
+      "level": 2,
+      "type": "order",
+      "prompt": "Put these stages of simple distillation of salty water in the correct order.",
+      "steps": [
+        "The salty water is heated until it boils",
+        "Water vapour leaves the flask; the salt stays behind",
+        "The vapour passes into a condenser cooled by cold water",
+        "The vapour condenses to liquid water",
+        "The pure water (distillate) is collected in a beaker"
+      ],
+      "explanation": "Heating turns the water into vapour, which leaves the salt behind. The vapour travels into the condenser, where it is cooled and condenses back into liquid water that is collected as the distillate.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1",
+        "openstax-chem2e-ch10"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-053",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.rf-calculate",
+      "level": 1,
+      "type": "mc",
+      "prompt": "In paper chromatography, how is the R_{f} value of a substance calculated?",
+      "choices": [
+        {
+          "text": "Distance moved by the solvent front ÷ distance moved by the substance",
+          "why": "This is upside down. It would always give a value greater than 1, because the substance never moves further than the solvent."
+        },
+        {
+          "text": "Distance moved by the substance ÷ distance moved by the solvent front"
+        },
+        {
+          "text": "Distance moved by the substance − distance moved by the solvent front",
+          "why": "R_{f} is a ratio, not a difference, so it has no units and does not depend on how long the paper was left."
+        },
+        {
+          "text": "Distance from the baseline to the top of the paper",
+          "why": "The top of the paper is not used. The solvent front marks how far the solvent actually travelled."
+        }
+      ],
+      "answer": 1,
+      "explanation": "R_{f} = distance moved by the substance ÷ distance moved by the solvent front, both measured from the baseline. It is always between 0 and 1.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-054",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.rf-calculate",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "On a chromatogram, the solvent front is 8.0 cm from the baseline and a red dye spot is 3.2 cm from the baseline. Calculate the R_{f} value of the red dye.",
+      "answer": 0.4,
+      "tolerance": {
+        "abs": 0.01
+      },
+      "units": null,
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "R_{f} = distance moved by the dye ÷ distance moved by the solvent = 3.2 cm ÷ 8.0 cm = 0.40. R_{f} has no units because the centimetres cancel.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-055",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.rf-calculate",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "A green food dye has an R_{f} value of 0.65 in a particular solvent. In an experiment with that solvent, the solvent front travels 6.0 cm from the baseline. How far from the baseline (in cm) should the green dye spot be?",
+      "answer": 3.9,
+      "tolerance": {
+        "abs": 0.1
+      },
+      "units": "cm",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Rearranging R_{f} = distance moved by dye ÷ distance moved by solvent gives distance moved by dye = 0.65 × 6.0 cm = 3.9 cm.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-056",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.chromatography-method",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Why is the baseline on a paper chromatogram drawn in pencil rather than in ink?",
+      "choices": [
+        {
+          "text": "Pencil is easier to rub out if you make a mistake",
+          "why": "That may be convenient, but it is not the scientific reason. The key point is whether the line dissolves in the solvent."
+        },
+        {
+          "text": "Pencil helps the solvent travel up the paper faster",
+          "why": "The baseline does not change how fast the solvent travels."
+        },
+        {
+          "text": "Ink is too dark to see the spots against",
+          "why": "Ink is used in chromatography as a sample. The problem is that an ink line would move and mix with the results."
+        },
+        {
+          "text": "Ink dyes would dissolve and move up the paper"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Pencil marks are made of graphite, which does not dissolve in the solvent, so the line stays put. Ink contains dyes that would dissolve and move up the paper, adding extra spots.",
+      "criteria": [
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-057",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.chromatography-interpret",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A food colouring X is tested alongside three known dyes, A, B and C, using the same solvent. X gives three spots. Two of them are at the same heights as the spots for A and C. The third spot does not match any of the known dyes. What is the best conclusion?",
+      "choices": [
+        {
+          "text": "X contains A, B and C",
+          "why": "No spot from X matches dye B, so there is no evidence that B is present."
+        },
+        {
+          "text": "X contains only A and C; the third spot is a mistake",
+          "why": "A spot should not be dismissed without a reason. It shows that X contains another substance."
+        },
+        {
+          "text": "X contains A, C and at least one untested substance"
+        },
+        {
+          "text": "X is a pure substance because it is sold as a single food colouring",
+          "why": "Three spots show that X is a mixture of at least three substances."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Spots at the same height in the same solvent have the same R_{f} value, so X probably contains A and C. The unmatched spot shows X also contains at least one other substance that was not among the dyes tested.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-058",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.chromatography-interpret",
+      "level": 4,
+      "type": "tf",
+      "prompt": "True or false: if a sample produces only one spot in paper chromatography, this proves that it is a pure substance.",
+      "answer": false,
+      "explanation": "False. Two different substances can have the same R_{f} value in a particular solvent, so they would appear as one spot. Getting a single spot in several different solvents gives much stronger evidence of purity.",
+      "misconceptions": [
+        "one-spot-means-pure"
+      ],
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-059",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.chromatography-method",
+      "level": 2,
+      "type": "mc",
+      "prompt": "In paper chromatography, why must the solvent level in the beaker start below the baseline?",
+      "choices": [
+        {
+          "text": "The samples would wash off into the solvent pool"
+        },
+        {
+          "text": "Otherwise the paper will be too heavy and fall over",
+          "why": "The weight of the paper is not the issue. The problem is what happens to the samples."
+        },
+        {
+          "text": "Otherwise the solvent will evaporate too quickly",
+          "why": "Solvent level does not control evaporation rate in a useful way here. The concern is the samples washing into the solvent."
+        },
+        {
+          "text": "Otherwise the R_{f} values will all be greater than 1",
+          "why": "R_{f} can never be greater than 1. The real problem is that the samples wash into the solvent pool."
+        }
+      ],
+      "answer": 0,
+      "explanation": "If the samples sit in the solvent, they dissolve into the pool of solvent in the beaker instead of being carried up the paper, so they will not separate properly.",
+      "criteria": [
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mat-060",
+      "v": 1,
+      "module": "matter",
+      "topic": "chromatography",
+      "objective": "mat.rf-calculate",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student reports that a dye has an R_{f} value of 1.6. Their notes say: solvent front 5.0 cm, dye spot 8.0 cm. What is the most likely explanation?",
+      "choices": [
+        {
+          "text": "The dye moved faster than the solvent, which happens with very soluble dyes",
+          "why": "A dye is carried by the solvent, so it can never move further than the solvent front, however soluble it is."
+        },
+        {
+          "text": "R_{f} values above 1 are normal for coloured substances",
+          "why": "R_{f} is always between 0 and 1, for any substance."
+        },
+        {
+          "text": "The paper was left in the solvent too long",
+          "why": "Leaving the paper longer moves both the dye and solvent front further, but the dye still cannot overtake the solvent."
+        },
+        {
+          "text": "The distances were swapped; R_{f} cannot exceed 1"
+        }
+      ],
+      "answer": 3,
+      "explanation": "A substance cannot move further than the solvent that carries it, so R_{f} must be between 0 and 1. The two distances have probably been recorded the wrong way round; the correct value would be 5.0 ÷ 8.0 ≈ 0.63.",
+      "criteria": [
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    }
+  ]
+}

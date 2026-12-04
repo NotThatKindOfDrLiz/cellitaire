@@ -1,0 +1,1695 @@
+{
+  "module": "moles",
+  "questions": [
+    {
+      "id": "mol-001",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.mole-definition",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which statement best describes one mole of a substance?",
+      "choices": [
+        {
+          "text": "A fixed volume of the substance.",
+          "why": "Different substances (especially solids and liquids) take up different volumes per mole. The mole is defined by number of particles."
+        },
+        {
+          "text": "The mass of one molecule of the substance, in grams.",
+          "why": "One molecule has a tiny mass (around 10^{-23} g). A mole is an enormous number of particles."
+        },
+        {
+          "text": "The amount of substance that contains 6.022 × 10^{23} of the specified particles (atoms, molecules or ions)."
+        },
+        {
+          "text": "A mass of exactly 1 g of the substance.",
+          "why": "The mole counts particles; it is not a mass. The mass of one mole depends on the substance."
+        }
+      ],
+      "answer": 2,
+      "explanation": "The mole is the SI unit for amount of substance. One mole contains exactly 6.022 140 76 × 10^{23} particles (usually rounded to 6.022 × 10^{23}).",
+      "misconceptions": [
+        "mole-is-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3",
+        "nist-codata-avogadro"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-002",
+      "v": 1,
+      "module": "moles",
+      "topic": "relative-mass",
+      "objective": "mol.ar-definition",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What does the relative atomic mass (Ar) of an element describe?",
+      "choices": [
+        {
+          "text": "The weighted mean mass of its atoms, compared with 1/12 of the mass of a carbon-12 atom."
+        },
+        {
+          "text": "The number of protons in one atom.",
+          "why": "That is the atomic number (Z). Ar includes the mass of neutrons as well, and averages over isotopes."
+        },
+        {
+          "text": "The mass number of the most common isotope.",
+          "why": "Ar is a weighted average over all the isotopes, which is why chlorine's Ar (35.5) is not a whole number."
+        },
+        {
+          "text": "The mass of one atom in grams.",
+          "why": "Ar is a ratio, so it has no units. One atom has a mass of only about 10^{-23} g."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ar compares the average mass of an element's atoms (taking isotope abundances into account) with 1/12 of the mass of a carbon-12 atom. It has no units.",
+      "misconceptions": [
+        "mr-has-units"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-003",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.mole-definition",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the value of the Avogadro constant, to four significant figures?",
+      "choices": [
+        {
+          "text": "12.00 g mol^{-1}",
+          "why": "This is the molar mass of carbon-12, not the Avogadro constant."
+        },
+        {
+          "text": "6.022 × 10^{23} mol^{-1}"
+        },
+        {
+          "text": "6.022 × 10^{-23} mol^{-1}",
+          "why": "The exponent must be positive: a mole is a huge number of particles, not a tiny fraction of one."
+        },
+        {
+          "text": "1.000 mol",
+          "why": "The Avogadro constant is a number of particles per mole, not an amount."
+        }
+      ],
+      "answer": 1,
+      "explanation": "N_{A} = 6.022 × 10^{23} mol^{-1}: the number of particles in one mole of any substance.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "nist-codata-avogadro",
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-004",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.mole-definition",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: one mole of iron and one mole of sulfur have the same mass.",
+      "answer": false,
+      "explanation": "They contain the same number of atoms, but iron atoms are heavier: 1 mol of Fe is 55.8 g and 1 mol of S is 32.1 g.",
+      "misconceptions": [
+        "mole-same-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-005",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.mole-definition",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: one mole of iron and one mole of sulfur contain the same number of atoms.",
+      "answer": true,
+      "explanation": "One mole of any substance contains 6.022 × 10^{23} of its particles, here atoms.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-006",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.atoms-in-molecules",
+      "level": 2,
+      "type": "mc",
+      "prompt": "How many oxygen atoms are in 1.00 mol of oxygen gas, [[O2]]?",
+      "choices": [
+        {
+          "text": "6.022 × 10^{23}",
+          "why": "That is the number of O2 molecules. Each molecule has two atoms."
+        },
+        {
+          "text": "32",
+          "why": "32 g is the mass of 1 mol of O2, not the number of atoms."
+        },
+        {
+          "text": "3.011 × 10^{23}",
+          "why": "Dividing by 2 would be right only if you started with atoms and wanted molecules."
+        },
+        {
+          "text": "1.204 × 10^{24}"
+        }
+      ],
+      "answer": 3,
+      "explanation": "1.00 mol of [[O2]] contains 6.022 × 10^{23} molecules, and each has 2 atoms: 2 × 6.022 × 10^{23} = 1.204 × 10^{24} atoms.",
+      "misconceptions": [
+        "molecules-vs-atoms"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-007",
+      "v": 1,
+      "module": "moles",
+      "topic": "molar-mass",
+      "objective": "mol.molar-mass-units",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What are the units of molar mass?",
+      "choices": [
+        {
+          "text": "mol",
+          "why": "The mole is the unit of amount, not of molar mass."
+        },
+        {
+          "text": "g mol^{-1}"
+        },
+        {
+          "text": "g",
+          "why": "Molar mass is mass per mole, so the unit includes 'per mol'."
+        },
+        {
+          "text": "It has no units.",
+          "why": "Mr (relative formula mass) has no units. Molar mass has the same number but the unit g mol^{-1}."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Molar mass is the mass of one mole: grams per mole, g mol^{-1} (also written g/mol). Water has Mr = 18.0 and M = 18.0 g mol^{-1}.",
+      "misconceptions": [
+        "mr-has-units"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-008",
+      "v": 1,
+      "module": "moles",
+      "topic": "molar-mass",
+      "objective": "mol.mass-moles",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which equation correctly links amount (n), mass (m) and molar mass (M)?",
+      "choices": [
+        {
+          "text": "n = m / M"
+        },
+        {
+          "text": "m = n / M",
+          "why": "Mass equals amount multiplied by molar mass, m = n × M."
+        },
+        {
+          "text": "n = m × M",
+          "why": "Check the units: g × g mol^{-1} gives g^{2} mol^{-1}, not mol."
+        },
+        {
+          "text": "n = M / m",
+          "why": "Check the units: (g mol^{-1}) / g gives mol^{-1}, not mol."
+        }
+      ],
+      "answer": 0,
+      "explanation": "n (mol) = m (g) ÷ M (g mol^{-1}). Checking units is a quick way to catch a rearranging mistake.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-009",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.mole-ratio-from-equation",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which statement about the reaction [[N2 + 3H2 -> 2NH3]] is correct?",
+      "choices": [
+        {
+          "text": "4 mol of reactants form 2 mol of product, so mass is lost.",
+          "why": "The number of moles can change in a reaction; mass is still conserved because the atoms are conserved."
+        },
+        {
+          "text": "1 g of N2 reacts with 3 g of H2.",
+          "why": "Coefficients give the mole ratio, not the mass ratio. 1 mol of N2 is 28.0 g and 3 mol of H2 is 6.0 g."
+        },
+        {
+          "text": "1 mol of N2 reacts with 3 mol of H2 to form 2 mol of NH3."
+        },
+        {
+          "text": "The mass of NH3 formed is twice the mass of N2 used.",
+          "why": "The coefficient 2 compares moles. By mass, 28.0 g of N2 forms 34.0 g of NH3, not 56.0 g."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Coefficients are a mole ratio: 1 : 3 : 2. To compare masses you must multiply by molar masses (28.0 g + 6.0 g = 34.0 g, so mass is conserved).",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-010",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.limiting-reactant",
+      "level": 3,
+      "type": "mc",
+      "prompt": "2.0 mol of hydrogen is mixed with 2.0 mol of oxygen and ignited: [[2H2 + O2 -> 2H2O]]. Which reactant is limiting?",
+      "choices": [
+        {
+          "text": "Neither, because there are equal amounts of each.",
+          "why": "Equal amounts only mean no excess when the equation ratio is 1:1. Here the ratio is 2:1."
+        },
+        {
+          "text": "Both run out at the same time.",
+          "why": "For that you would need 2.0 mol H2 with 1.0 mol O2."
+        },
+        {
+          "text": "oxygen",
+          "why": "2.0 mol of O2 would need 4.0 mol of H2. Only 2.0 mol of H2 is present, so the hydrogen runs out first."
+        },
+        {
+          "text": "hydrogen"
+        }
+      ],
+      "answer": 3,
+      "explanation": "2.0 mol of [[H2]] reacts with only 1.0 mol of [[O2]], so hydrogen runs out first and 1.0 mol of oxygen is left over.",
+      "misconceptions": [
+        "limiting-is-smaller-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-011",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.percentage-yield",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: a percentage yield of 112% shows that the experiment was especially efficient.",
+      "answer": false,
+      "explanation": "The theoretical yield is the maximum possible. A value above 100% suggests the product was still wet or impure, or that there was a measurement or calculation error.",
+      "misconceptions": [
+        "high-yield-good"
+      ],
+      "criteria": [
+        "B",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-012",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.percentage-yield",
+      "level": 3,
+      "type": "multi",
+      "prompt": "A student's actual yield of a dry, pure product is lower than the theoretical yield. Select every reason that could explain this.",
+      "choices": [
+        {
+          "text": "Some product was left behind when it was transferred between containers."
+        },
+        {
+          "text": "The product was not fully dried before weighing.",
+          "why": "Leftover water adds mass, which would make the yield seem higher, not lower."
+        },
+        {
+          "text": "The student used more than enough of the excess reactant.",
+          "why": "Extra excess reactant does not lower the yield; the theoretical yield is set by the limiting reactant."
+        },
+        {
+          "text": "The reaction did not go to completion."
+        },
+        {
+          "text": "Some reactant formed unwanted side products."
+        }
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Losses during transfer, incomplete reactions and side reactions all reduce the mass of product collected. A wet product increases the measured mass.",
+      "misconceptions": [
+        "high-yield-good"
+      ],
+      "criteria": [
+        "B",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-013",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.limiting-reactant",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student says: \"Magnesium is the limiting reactant because I used 1.0 g of magnesium and an acid solution containing 5.0 g of hydrogen chloride.\" What is the problem with this reasoning?",
+      "choices": [
+        {
+          "text": "Nothing; the reactant with the smaller mass is always limiting.",
+          "why": "Particles of different substances have different masses, so a smaller mass can still contain more moles."
+        },
+        {
+          "text": "A solid can never be the limiting reactant when it reacts with a solution.",
+          "why": "Any reactant can be limiting, whatever its state."
+        },
+        {
+          "text": "The reactant with the larger mass is always the limiting one.",
+          "why": "Neither mass alone decides it. You must compare moles using the equation's ratio."
+        },
+        {
+          "text": "Masses cannot be compared directly; each must be converted to moles and compared using the mole ratio in the equation."
+        }
+      ],
+      "answer": 3,
+      "explanation": "The limiting reactant is the one that runs out first, which depends on moles and the mole ratio, not on mass. (Here 1.0 g Mg is 0.041 mol and 5.0 g HCl is 0.14 mol; Mg needs only 0.082 mol HCl, so Mg is limiting, but for the right reason.)",
+      "misconceptions": [
+        "limiting-is-smaller-mass"
+      ],
+      "criteria": [
+        "A",
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-014",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.empirical-from-mass",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is an empirical formula?",
+      "choices": [
+        {
+          "text": "The simplest whole-number ratio of atoms of each element in a compound."
+        },
+        {
+          "text": "A formula found by guessing and then checking.",
+          "why": "'Empirical' means based on experimental data, not guessing."
+        },
+        {
+          "text": "The actual number of atoms of each element in one molecule.",
+          "why": "That is the molecular formula. The empirical formula may be a simpler ratio, e.g. CH2O for glucose (C6H12O6)."
+        },
+        {
+          "text": "The ratio of the masses of the elements in a compound.",
+          "why": "Empirical formulas compare numbers of atoms (moles), not masses."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An empirical formula shows the simplest whole-number ratio of atoms. It is found from experimental mass data, which is why it is called 'empirical'.",
+      "misconceptions": [
+        "empirical-from-mass-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-015",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.molecular-from-empirical",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the empirical formula of glucose, [[C6H12O6]]?",
+      "choices": [
+        {
+          "text": "[[CH2O]]"
+        },
+        {
+          "text": "[[CHO]]",
+          "why": "Dividing by 6 gives 1 C, 2 H and 1 O. Hydrogen is 2, not 1."
+        },
+        {
+          "text": "[[C6H12O6]]",
+          "why": "This is the molecular formula. All the numbers share a factor of 6, so it can be simplified."
+        },
+        {
+          "text": "[[C3H6O3]]",
+          "why": "This ratio can still be divided by 3. The empirical formula uses the simplest ratio."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Divide every subscript by the highest common factor, 6: C 6/6 = 1, H 12/6 = 2, O 6/6 = 1, giving [[CH2O]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-016",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.empirical-from-percent",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A hydrocarbon contains 75.0% carbon and 25.0% hydrogen by mass (Ar: C = 12.0, H = 1.0). A student says the empirical formula is [[C3H]] because 75 : 25 = 3 : 1. What is the correct empirical formula?",
+      "choices": [
+        {
+          "text": "[[CH4]]"
+        },
+        {
+          "text": "[[C3H]]",
+          "why": "75 : 25 is a mass ratio. Divide each by its Ar first to get a ratio of atoms."
+        },
+        {
+          "text": "[[CH3]]",
+          "why": "Recheck the division: 75.0 / 12.0 = 6.25 and 25.0 / 1.0 = 25.0. 25.0 / 6.25 = 4."
+        },
+        {
+          "text": "[[C4H]]",
+          "why": "Carbon atoms are much heavier than hydrogen atoms, so there must be more H atoms than C atoms, not fewer."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In 100 g: C 75.0 / 12.0 = 6.25 mol, H 25.0 / 1.0 = 25.0 mol. Dividing by the smaller gives 1 : 4, so [[CH4]].",
+      "misconceptions": [
+        "empirical-from-mass-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-017",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.empirical-from-mass",
+      "level": 3,
+      "type": "mc",
+      "prompt": "When 2.43 g of magnesium is burned, it combines with 1.60 g of oxygen (Ar: Mg = 24.3, O = 16.0). What is the empirical formula of the product?",
+      "choices": [
+        {
+          "text": "[[Mg3O2]]",
+          "why": "2.43 : 1.60 is close to 3 : 2, but that is a mass ratio. Converting to moles gives 0.100 : 0.100."
+        },
+        {
+          "text": "[[MgO2]]",
+          "why": "There are equal moles of Mg and O (0.100 mol each), not twice as much oxygen."
+        },
+        {
+          "text": "[[Mg2O]]",
+          "why": "There are equal moles of Mg and O, so the ratio is 1 : 1."
+        },
+        {
+          "text": "[[MgO]]"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Mg: 2.43 / 24.3 = 0.100 mol; O: 1.60 / 16.0 = 0.100 mol. The ratio is 1 : 1, so the empirical formula is [[MgO]].",
+      "misconceptions": [
+        "empirical-from-mass-ratio"
+      ],
+      "criteria": [
+        "A",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-018",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.empirical-from-percent",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass (Ar: C = 12.0, H = 1.0, O = 16.0). What is its empirical formula?",
+      "choices": [
+        {
+          "text": "[[C40H7O53]]",
+          "why": "Percentages are masses. Divide each by its Ar to get moles before finding the ratio."
+        },
+        {
+          "text": "[[CHO]]",
+          "why": "Hydrogen: 6.7 / 1.0 = 6.7 mol, about twice the 3.33 mol of carbon, so the ratio has 2 H."
+        },
+        {
+          "text": "[[CH2O]]"
+        },
+        {
+          "text": "[[C6H12O6]]",
+          "why": "This compound has the same percentage composition, but percentages alone only give the simplest ratio, not the molecular formula."
+        }
+      ],
+      "answer": 2,
+      "explanation": "In 100 g: C 40.0 / 12.0 = 3.33, H 6.7 / 1.0 = 6.7, O 53.3 / 16.0 = 3.33 mol. Dividing by 3.33 gives 1 : 2.01 : 1.00 ≈ 1 : 2 : 1, so [[CH2O]].",
+      "misconceptions": [
+        "empirical-from-mass-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-019",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.molecular-from-empirical",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A hydrocarbon contains 85.7% carbon and 14.3% hydrogen by mass, and its Mr is 56.0 (Ar: C = 12.0, H = 1.0). What is its molecular formula?",
+      "choices": [
+        {
+          "text": "[[C4H10]]",
+          "why": "C4H10 has Mr 58.0 and a C : H ratio of 2 : 5, which does not match the percentages."
+        },
+        {
+          "text": "[[C2H4]]",
+          "why": "C2H4 has Mr 28.0, not 56.0."
+        },
+        {
+          "text": "[[C4H8]]"
+        },
+        {
+          "text": "[[CH2]]",
+          "why": "CH2 is the empirical formula. Its Mr is only 14.0, so the molecule must contain several CH2 units."
+        }
+      ],
+      "answer": 2,
+      "explanation": "C 7.14 mol, H 14.3 mol → ratio 1 : 2.00 ≈ 1 : 2, so the empirical formula is [[CH2]] (Mr 14.0). 4 × CH2 = [[C4H8]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-020",
+      "v": 1,
+      "module": "moles",
+      "topic": "molar-mass",
+      "objective": "mol.mass-moles",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Which 10.0 g sample contains the greatest number of molecules? (Ar: H = 1.0, C = 12.0, O = 16.0)",
+      "choices": [
+        {
+          "text": "10.0 g of water, [[H2O]]",
+          "why": "Water has Mr 18.0, so 10.0 g is 0.556 mol, less than 5.00 mol of H2."
+        },
+        {
+          "text": "10.0 g of hydrogen, [[H2]]"
+        },
+        {
+          "text": "10.0 g of carbon dioxide, [[CO2]]",
+          "why": "CO2 molecules are the heaviest here (Mr 44.0), so 10.0 g contains the fewest molecules."
+        },
+        {
+          "text": "10.0 g of oxygen, [[O2]]",
+          "why": "O2 has Mr 32.0, so 10.0 g is only 0.313 mol."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Equal masses do not mean equal numbers of particles. n = m / M: H2 5.00 mol, H2O 0.556 mol, O2 0.312 mol, CO2 0.227 mol. The lightest molecules give the most molecules.",
+      "misconceptions": [
+        "mole-same-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-021",
+      "v": 1,
+      "module": "moles",
+      "topic": "molar-mass",
+      "objective": "mol.molar-mass-units",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: Mr has no units, while the molar mass of the same substance has the same numerical value with the unit g mol^{-1}.",
+      "answer": true,
+      "explanation": "Water: Mr = 18.0 (a ratio, no units); molar mass M = 18.0 g mol^{-1}.",
+      "misconceptions": [
+        "mr-has-units"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-022",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.mole-definition",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: the mole is a unit of mass, like the gram.",
+      "answer": false,
+      "explanation": "The mole is the SI unit of amount of substance: it counts particles. Mass and amount are linked by molar mass (n = m / M).",
+      "misconceptions": [
+        "mole-is-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3",
+        "nist-codata-avogadro"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-023",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.mole-definition",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which quantity is measured in moles (mol)?",
+      "choices": [
+        {
+          "text": "the Avogadro constant",
+          "why": "The Avogadro constant has the unit mol^{-1}: particles per mole."
+        },
+        {
+          "text": "amount of substance"
+        },
+        {
+          "text": "mass",
+          "why": "Mass is measured in grams or kilograms."
+        },
+        {
+          "text": "molar mass",
+          "why": "Molar mass is measured in g mol^{-1}: mass per mole."
+        }
+      ],
+      "answer": 1,
+      "explanation": "The mole is the SI unit of amount of substance (n). Molar mass is g mol^{-1} and the Avogadro constant is mol^{-1}.",
+      "misconceptions": [
+        "mole-is-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-024",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.mole-ratio-from-equation",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: the equation [[2H2 + O2 -> 2H2O]] shows that 2 mol of hydrogen reacts with 1 mol of oxygen.",
+      "answer": true,
+      "explanation": "Coefficients give the ratio of particles, and therefore of moles: 2 mol [[H2]] : 1 mol [[O2]] : 2 mol [[H2O]].",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-025",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.atoms-in-molecules",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "How many moles of oxygen atoms are in 0.250 mol of carbon dioxide, [[CO2]]?",
+      "answer": 0.5,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "mol",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Each [[CO2]] contains 2 O atoms, so n(O) = 2 × 0.250 mol = 0.500 mol.",
+      "misconceptions": [
+        "molecules-vs-atoms"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-026",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.atoms-in-molecules",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Calcium chloride, [[CaCl2]], is made of ions. What is the total amount of ions, in mol, in 0.10 mol of [[CaCl2]]?",
+      "answer": 0.3,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "mol",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Each formula unit contains one [[Ca^2+]] and two [[Cl^-]]: 3 ions. Total = 3 × 0.10 mol = 0.30 mol of ions.",
+      "misconceptions": [
+        "molecules-vs-atoms"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-027",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.particles-moles",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "How many hydrogen atoms are in 0.500 mol of methane, [[CH4]]? (N_{A} = 6.022 × 10^{23} mol^{-1})",
+      "answer": 1.204e+24,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": null,
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "N_A": 6.022e+23
+      },
+      "calculator": true,
+      "explanation": "n(H) = 4 × 0.500 = 2.00 mol. Number of H atoms = 2.00 × 6.022 × 10^{23} = 1.20 × 10^{24}.",
+      "misconceptions": [
+        "molecules-vs-atoms"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-028",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.particles-moles",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "A drop of water has a mass of 0.050 g. How many water molecules does it contain? (Ar: H = 1.0, O = 16.0; N_{A} = 6.022 × 10^{23} mol^{-1})",
+      "answer": 1.673e+21,
+      "tolerance": {
+        "rel": 0.03
+      },
+      "units": null,
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "given": {
+        "H": 1,
+        "O": 16,
+        "N_A": 6.022e+23
+      },
+      "calculator": true,
+      "explanation": "n = 0.050 g ÷ 18.0 g mol^{-1} = 2.78 × 10^{-3} mol. Molecules = 2.78 × 10^{-3} × 6.022 × 10^{23} = 1.7 × 10^{21}.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-029",
+      "v": 1,
+      "module": "moles",
+      "topic": "the-mole",
+      "objective": "mol.mole-definition",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "What is the mass, in grams, of a single carbon atom? (Ar: C = 12.0; N_{A} = 6.022 × 10^{23} mol^{-1})",
+      "answer": 1.993e-23,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "C": 12,
+        "N_A": 6.022e+23
+      },
+      "calculator": true,
+      "explanation": "One mole of C atoms (6.022 × 10^{23} atoms) has a mass of 12.0 g, so one atom has a mass of 12.0 ÷ 6.022 × 10^{23} = 1.99 × 10^{-23} g.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-030",
+      "v": 1,
+      "module": "moles",
+      "topic": "relative-mass",
+      "objective": "mol.calculate-mr",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "Calculate the relative formula mass, Mr, of hydrated copper(II) sulfate, [[CuSO4·5H2O]]. (Ar: H = 1.0, O = 16.0, S = 32.1, Cu = 63.5)",
+      "answer": 249.6,
+      "tolerance": {
+        "abs": 0.1
+      },
+      "units": null,
+      "sigFigs": {
+        "n": 4,
+        "mode": "advise"
+      },
+      "given": {
+        "H": 1,
+        "O": 16,
+        "S": 32.1,
+        "Cu": 63.5
+      },
+      "calculator": true,
+      "explanation": "Mr = 63.5 + 32.1 + 4 × 16.0 + 5 × (2 × 1.0 + 16.0) = 159.6 + 90.0 = 249.6. The dot means five water molecules are part of each formula unit.",
+      "misconceptions": [
+        "mr-has-units"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-031",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.mole-ratio-from-equation",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Ammonia is made by [[N2 + 3H2 -> 2NH3]]. What amount of ammonia, in mol, forms from 0.60 mol of hydrogen (with enough nitrogen)?",
+      "answer": 0.4,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "mol",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Mole ratio H2 : NH3 = 3 : 2. n(NH3) = 0.60 × 2/3 = 0.40 mol.",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-032",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.mole-ratio-from-equation",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Aluminium reacts with hydrochloric acid: [[2Al + 6HCl -> 2AlCl3 + 3H2]]. What amount of hydrogen, in mol, is produced by 0.30 mol of aluminium with excess acid?",
+      "answer": 0.45,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "mol",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Mole ratio Al : H2 = 2 : 3. n(H2) = 0.30 × 3/2 = 0.45 mol.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-033",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.mole-ratio-from-equation",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Iron rusts to iron(III) oxide in a simplified reaction: [[4Fe + 3O2 -> 2Fe2O3]]. What amount of iron, in mol, is needed to make 0.10 mol of [[Fe2O3]]?",
+      "answer": 0.2,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "mol",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Mole ratio Fe : Fe2O3 = 4 : 2 = 2 : 1. n(Fe) = 2 × 0.10 = 0.20 mol.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-034",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.reacting-masses",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "What mass of magnesium oxide forms when 4.86 g of magnesium burns completely? [[2Mg + O2 -> 2MgO]] (Ar: O = 16.0, Mg = 24.3)",
+      "answer": 8.06,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "O": 16,
+        "Mg": 24.3
+      },
+      "calculator": true,
+      "explanation": "n(Mg) = 4.86 ÷ 24.3 = 0.200 mol. Ratio 2 : 2, so n(MgO) = 0.200 mol. m = 0.200 × 40.3 = 8.06 g.",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-035",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.reacting-masses",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Zinc displaces copper from copper(II) sulfate solution: [[Zn + CuSO4 -> ZnSO4 + Cu]]. What mass of copper forms when 6.54 g of zinc reacts with excess copper(II) sulfate? (Ar: Cu = 63.5, Zn = 65.4)",
+      "answer": 6.35,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "Cu": 63.5,
+        "Zn": 65.4
+      },
+      "calculator": true,
+      "explanation": "n(Zn) = 6.54 ÷ 65.4 = 0.100 mol. Ratio 1 : 1, so n(Cu) = 0.100 mol; m = 0.100 × 63.5 = 6.35 g.",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-036",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.reacting-masses",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "What mass of water is produced by the complete combustion of 8.0 g of methane? [[CH4 + 2O2 -> CO2 + 2H2O]] (Ar: H = 1.0, C = 12.0, O = 16.0)",
+      "answer": 18,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "given": {
+        "H": 1,
+        "C": 12,
+        "O": 16
+      },
+      "calculator": true,
+      "explanation": "n(CH4) = 8.0 ÷ 16.0 = 0.50 mol. Ratio 1 : 2, so n(H2O) = 1.0 mol; m = 1.0 × 18.0 = 18 g.",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-037",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.reacting-masses",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "In a blast furnace, [[Fe2O3 + 3CO -> 2Fe + 3CO2]]. What mass of iron, in grams, can be obtained from 1.00 kg of iron(III) oxide? (Ar: C = 12.0, O = 16.0, Fe = 55.8)",
+      "answer": 699.2,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "C": 12,
+        "O": 16,
+        "Fe": 55.8
+      },
+      "calculator": true,
+      "explanation": "1.00 kg = 1000 g. n(Fe2O3) = 1000 ÷ 159.6 = 6.266 mol. Ratio 1 : 2, so n(Fe) = 12.53 mol; m = 12.53 × 55.8 = 699 g.",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-038",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.reacting-masses",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "The thermite reaction is used to weld railway tracks: [[2Al + Fe2O3 -> Al2O3 + 2Fe]]. What mass of aluminium is needed to produce 10.0 g of iron? (Ar: O = 16.0, Al = 27.0, Fe = 55.8)",
+      "answer": 4.839,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "O": 16,
+        "Al": 27,
+        "Fe": 55.8
+      },
+      "calculator": true,
+      "explanation": "n(Fe) = 10.0 ÷ 55.8 = 0.1792 mol. Ratio Al : Fe = 2 : 2, so n(Al) = 0.1792 mol; m = 0.1792 × 27.0 = 4.84 g.",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-039",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.reacting-masses",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "When baking soda is heated in a cake it decomposes: [[2NaHCO3 -> Na2CO3 + H2O + CO2]]. What mass of carbon dioxide is released by 2.10 g of [[NaHCO3]]? (Ar: H = 1.0, C = 12.0, O = 16.0, Na = 23.0)",
+      "answer": 0.55,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "H": 1,
+        "C": 12,
+        "O": 16,
+        "Na": 23
+      },
+      "calculator": true,
+      "explanation": "n(NaHCO3) = 2.10 ÷ 84.0 = 0.0250 mol. Ratio 2 : 1, so n(CO2) = 0.01250 mol; m = 0.01250 × 44.0 = 0.550 g.",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-040",
+      "v": 1,
+      "module": "moles",
+      "topic": "mole-ratios",
+      "objective": "mol.reacting-masses",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "Magnesium reacts with excess hydrochloric acid: [[Mg + 2HCl -> MgCl2 + H2]]. What mass of magnesium is needed to produce 0.50 g of hydrogen gas? (Ar: H = 1.0, Mg = 24.3)",
+      "answer": 6.075,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "given": {
+        "H": 1,
+        "Mg": 24.3
+      },
+      "calculator": true,
+      "explanation": "n(H2) = 0.50 ÷ 2.0 = 0.25 mol. Ratio Mg : H2 = 1 : 1, so n(Mg) = 0.25 mol; m = 0.25 × 24.3 = 6.08 g (6.1 g to 2 s.f.).",
+      "misconceptions": [
+        "mass-ratio-equals-mole-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-041",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.limiting-reactant",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "0.30 mol of zinc is added to 0.40 mol of hydrochloric acid: [[Zn + 2HCl -> ZnCl2 + H2]]. What is the maximum amount of hydrogen, in mol, that can form?",
+      "answer": 0.2,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "mol",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "0.30 mol Zn would need 0.60 mol HCl, but only 0.40 mol is present, so HCl is limiting. n(H2) = 0.40 ÷ 2 = 0.20 mol.",
+      "misconceptions": [
+        "limiting-is-smaller-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-042",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.limiting-reactant",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "1.0 mol of methane and 1.0 mol of oxygen are mixed and burned: [[CH4 + 2O2 -> CO2 + 2H2O]]. What is the maximum amount of carbon dioxide, in mol, that can form?",
+      "answer": 0.5,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "mol",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "1.0 mol CH4 needs 2.0 mol O2, but only 1.0 mol is present, so O2 is limiting. n(CO2) = 1.0 ÷ 2 = 0.50 mol.",
+      "misconceptions": [
+        "limiting-is-smaller-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-043",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.limiting-reactant",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "4.86 g of magnesium is added to a solution containing 7.30 g of hydrogen chloride: [[Mg + 2HCl -> MgCl2 + H2]]. What is the maximum mass of magnesium chloride that can form? (Ar: H = 1.0, Mg = 24.3, Cl = 35.5)",
+      "answer": 9.53,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "H": 1,
+        "Mg": 24.3,
+        "Cl": 35.5
+      },
+      "calculator": true,
+      "explanation": "n(Mg) = 4.86 ÷ 24.3 = 0.200 mol; n(HCl) = 7.30 ÷ 36.5 = 0.200 mol. Mg would need 0.400 mol HCl, so HCl is limiting: n(MgCl2) = 0.200 ÷ 2 = 0.100 mol; m = 0.100 × 95.3 = 9.53 g.",
+      "misconceptions": [
+        "limiting-is-smaller-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-044",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.excess-remaining",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "5.58 g of iron is heated with 4.00 g of sulfur: [[Fe + S -> FeS]]. The iron reacts completely. What mass of sulfur is left over? (Ar: S = 32.1, Fe = 55.8)",
+      "answer": 0.79,
+      "tolerance": {
+        "abs": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 2,
+        "mode": "advise"
+      },
+      "given": {
+        "S": 32.1,
+        "Fe": 55.8
+      },
+      "calculator": true,
+      "explanation": "n(Fe) = 5.58 ÷ 55.8 = 0.100 mol, which reacts with 0.100 mol S = 3.21 g. Sulfur left = 4.00 − 3.21 = 0.79 g.",
+      "misconceptions": [
+        "limiting-is-smaller-mass"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-045",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.percentage-yield",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "A student heats 10.0 g of calcium carbonate, [[CaCO3 -> CaO + CO2]], and collects 5.04 g of calcium oxide. What is the percentage yield? (Ar: C = 12.0, O = 16.0, Ca = 40.1)",
+      "answer": 89.93,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "%",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "C": 12,
+        "O": 16,
+        "Ca": 40.1
+      },
+      "calculator": true,
+      "explanation": "Theoretical: n(CaCO3) = 10.0 ÷ 100.1 = 0.09990 mol → m(CaO) = 0.09990 × 56.1 = 5.604 g. Yield = 5.04 ÷ 5.604 × 100 = 89.9%.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-046",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.percentage-yield",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "3.27 g of zinc is added to excess copper(II) sulfate solution: [[Zn + CuSO4 -> ZnSO4 + Cu]]. The dried copper collected has a mass of 2.90 g. What is the percentage yield? (Ar: Cu = 63.5, Zn = 65.4)",
+      "answer": 91.34,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "%",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "Cu": 63.5,
+        "Zn": 65.4
+      },
+      "calculator": true,
+      "explanation": "n(Zn) = 3.27 ÷ 65.4 = 0.050 mol = n(Cu). Theoretical m(Cu) = 0.050 × 63.5 = 3.175 g. Yield = 2.90 ÷ 3.175 × 100 = 91.3%.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-047",
+      "v": 1,
+      "module": "moles",
+      "topic": "limiting-yield",
+      "objective": "mol.percentage-yield",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "An ammonia process has a percentage yield of 80.0%. What mass of ammonia is actually obtained from 14.0 g of nitrogen with excess hydrogen? [[N2 + 3H2 -> 2NH3]] (Ar: H = 1.0, N = 14.0)",
+      "answer": 13.6,
+      "tolerance": {
+        "rel": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "given": {
+        "H": 1,
+        "N": 14
+      },
+      "calculator": true,
+      "explanation": "n(N2) = 14.0 ÷ 28.0 = 0.50 mol → n(NH3) = 1.00 mol → theoretical m = 1.00 × 17.0 = 17.0 g. Actual = 0.800 × 17.0 = 13.6 g.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-048",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.empirical-from-mass",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "An oxide of iron contains 2.232 g of iron combined with 0.960 g of oxygen. Its empirical formula is Fe_{2}O_{x}. What is the value of x? (Ar: O = 16.0, Fe = 55.8)",
+      "answer": 3,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "given": {
+        "O": 16,
+        "Fe": 55.8
+      },
+      "calculator": true,
+      "explanation": "n(Fe) = 2.232 ÷ 55.8 = 0.040 mol; n(O) = 0.960 ÷ 16.0 = 0.060 mol. Ratio Fe : O = 1 : 1.5 = 2 : 3, so x = 3 ([[Fe2O3]]).",
+      "misconceptions": [
+        "empirical-from-mass-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-049",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.molecular-from-empirical",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "A hydrocarbon has the empirical formula [[CH2]] and a relative molecular mass of 70.0. How many carbon atoms are in one molecule? (Ar: H = 1.0, C = 12.0)",
+      "answer": 5,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "given": {
+        "H": 1,
+        "C": 12
+      },
+      "calculator": true,
+      "explanation": "Mr(CH2) = 12.0 + 2 × 1.0 = 14.0. 70.0 ÷ 14.0 = 5, so the molecular formula is [[C5H10]]: 5 carbon atoms.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "mol-050",
+      "v": 1,
+      "module": "moles",
+      "topic": "empirical-formula",
+      "objective": "mol.empirical-from-mass",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "2.50 g of hydrated copper(II) sulfate, CuSO_{4}·xH_{2}O, is heated until all the water is removed, leaving 1.60 g of anhydrous [[CuSO4]]. What is the value of x? (Ar: H = 1.0, O = 16.0, S = 32.1, Cu = 63.5)",
+      "answer": 5,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "given": {
+        "H": 1,
+        "O": 16,
+        "S": 32.1,
+        "Cu": 63.5
+      },
+      "calculator": true,
+      "explanation": "Water lost = 2.50 − 1.60 = 0.90 g, n = 0.90 ÷ 18.0 = 0.0500 mol. n(CuSO4) = 1.60 ÷ 159.6 = 0.01003 mol. Ratio = 4.99 ≈ 5, so x = 5.",
+      "misconceptions": [
+        "empirical-from-mass-ratio"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch3"
+      ],
+      "review": "auto-validated"
+    }
+  ]
+}

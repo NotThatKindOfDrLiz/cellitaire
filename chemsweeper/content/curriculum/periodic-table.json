@@ -1,0 +1,179 @@
+{
+  "module": "periodic-table",
+  "topics": [
+    {
+      "id": "elements-symbols",
+      "title": "Element names and symbols",
+      "objectives": [
+        {
+          "id": "pt.name-symbol",
+          "text": "Students can match the names and symbols of common elements, writing symbols with correct capitalisation."
+        },
+        {
+          "id": "pt.symbol-vs-formula",
+          "text": "Students can distinguish an element symbol from the formula of a compound (for example [[Co]] and [[CO]])."
+        }
+      ]
+    },
+    {
+      "id": "table-structure",
+      "title": "Groups, periods and electron arrangement",
+      "objectives": [
+        {
+          "id": "pt.groups-periods",
+          "text": "Students can identify groups and periods and name the main groups of the periodic table."
+        },
+        {
+          "id": "pt.electron-arrangement-position",
+          "text": "Students can link the electron arrangement of a main-group atom to its group and period."
+        },
+        {
+          "id": "pt.group-similarity",
+          "text": "Students can explain why elements in the same group have similar chemical properties."
+        }
+      ]
+    },
+    {
+      "id": "metals-nonmetals",
+      "title": "Metals, non-metals and metalloids",
+      "objectives": [
+        {
+          "id": "pt.classify-by-position",
+          "text": "Students can classify an element as a metal, non-metal or metalloid from its position in the table."
+        },
+        {
+          "id": "pt.compare-properties",
+          "text": "Students can use physical and chemical properties to decide whether an element is a metal, non-metal or metalloid."
+        }
+      ]
+    },
+    {
+      "id": "alkali-metals",
+      "title": "Group 1: the alkali metals",
+      "objectives": [
+        {
+          "id": "pt.alkali-properties",
+          "text": "Students can describe typical properties of the alkali metals and how they are stored."
+        },
+        {
+          "id": "pt.alkali-water",
+          "text": "Students can describe and write equations for the reactions of alkali metals with water."
+        },
+        {
+          "id": "pt.alkali-reactivity-trend",
+          "text": "Students can explain why reactivity increases down group 1 in terms of electron arrangement."
+        }
+      ]
+    },
+    {
+      "id": "group2-noble-gases",
+      "title": "Group 2 and group 18",
+      "objectives": [
+        {
+          "id": "pt.alkaline-earth",
+          "text": "Students can describe and compare the reactivity of the alkaline earth metals."
+        },
+        {
+          "id": "pt.noble-gas-stability",
+          "text": "Students can relate the low reactivity of the noble gases to their outer electron arrangement."
+        },
+        {
+          "id": "pt.noble-gas-uses",
+          "text": "Students can link uses of noble gases to their properties."
+        }
+      ]
+    },
+    {
+      "id": "halogens",
+      "title": "Group 17: the halogens",
+      "objectives": [
+        {
+          "id": "pt.halogen-physical-trends",
+          "text": "Students can describe trends in the state, colour and boiling point of the halogens."
+        },
+        {
+          "id": "pt.halogen-reactivity-trend",
+          "text": "Students can explain why reactivity decreases down group 17."
+        },
+        {
+          "id": "pt.halogen-displacement",
+          "text": "Students can predict and describe halogen displacement reactions."
+        }
+      ]
+    },
+    {
+      "id": "periodic-trends",
+      "title": "Trends across periods and down groups",
+      "objectives": [
+        {
+          "id": "pt.atomic-radius-trend",
+          "text": "Students can describe and explain trends in atomic radius for main-group elements."
+        },
+        {
+          "id": "pt.electronegativity-trend",
+          "text": "Students can describe the qualitative trends in electronegativity (Pauling scale) and explain them."
+        },
+        {
+          "id": "pt.predict-unfamiliar",
+          "text": "Students can use group trends to predict properties of an unfamiliar element."
+        },
+        {
+          "id": "pt.evaluate-trend-data",
+          "text": "Students can interpret tables of periodic data and evaluate claims about trends."
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "symbol-case-ignored",
+      "text": "Capital and lowercase letters in symbols do not matter, so [[Co]] and [[CO]] mean the same thing.",
+      "correction": "Each symbol starts with a capital letter; any second letter is lowercase. [[Co]] is the element cobalt, while [[CO]] is carbon monoxide, a compound of carbon and oxygen."
+    },
+    {
+      "id": "symbols-from-english-names",
+      "text": "Every element symbol comes from the first letters of its English name.",
+      "correction": "Some symbols come from Latin or other names, for example [[Na]] (natrium, sodium), [[K]] (kalium, potassium), [[Fe]] (ferrum, iron) and [[Pb]] (plumbum, lead)."
+    },
+    {
+      "id": "hydrogen-is-alkali-metal",
+      "text": "Hydrogen is an alkali metal because it is placed at the top of group 1.",
+      "correction": "Hydrogen has one outer electron, but it is a non-metal gas whose properties are very different from the alkali metals."
+    },
+    {
+      "id": "same-period-similar-properties",
+      "text": "Elements next to each other in the same period have the most similar chemical properties.",
+      "correction": "Elements in the same group (column) have similar chemical properties because they have the same number of outer-shell electrons."
+    },
+    {
+      "id": "more-electrons-more-reactive",
+      "text": "Alkali metals lower in the group are more reactive because they have more outer electrons to lose.",
+      "correction": "Every alkali metal has one outer electron. Lower down, that electron is further from the nucleus and more shielded by inner shells, so it is lost more easily."
+    },
+    {
+      "id": "reactivity-increases-down-every-group",
+      "text": "Reactivity increases down every group of the periodic table.",
+      "correction": "Reactivity increases down groups 1 and 2 (metals that lose electrons) but decreases down group 17 (non-metals that gain electrons). Each group has to be considered separately."
+    },
+    {
+      "id": "any-halogen-displaces",
+      "text": "Any halogen will displace any other halogen from a solution of its salt.",
+      "correction": "A halogen only displaces a less reactive halogen (one lower in group 17) from its halide."
+    },
+    {
+      "id": "noble-gases-never-react",
+      "text": "Noble gases can never form compounds.",
+      "correction": "Noble gases are very unreactive, but heavier ones such as xenon form a few compounds, for example with fluorine."
+    },
+    {
+      "id": "radius-increases-across-period",
+      "text": "Atoms get bigger across a period because they contain more electrons.",
+      "correction": "Across a period the nuclear charge increases while electrons are added to the same shell, so the outer electrons are pulled closer and atomic radius decreases."
+    },
+    {
+      "id": "noble-gases-most-electronegative",
+      "text": "Noble gases have the highest electronegativities because they are at the end of each period.",
+      "correction": "Electronegativity describes attraction for a bonding pair. Helium, neon and argon form no ordinary compounds, so they are usually not given Pauling values. Fluorine has the highest electronegativity."
+    }
+  ]
+}
