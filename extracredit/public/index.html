@@ -3,48 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Extra Credit: classic games with a little studying</title>
-<meta name="description" content="Free study games: classic games with quick science questions mixed in. No ads, no accounts, no data collected.">
+<title>Extra Credit: classic games with quick study questions</title>
+<meta name="description" content="Classic games with quick study questions between moves. No ads, no paywall, no accounts, no data collected.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Extra Credit">
+<meta property="og:description" content="Classic games with quick study questions between moves.">
+<meta property="og:url" content="https://extracredit.games/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d62'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='30' font-weight='800' fill='%23fff'%3EA+%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='31' y='44' text-anchor='middle' font-family='Arial' font-size='34' font-weight='900' fill='%23fff'%3EE%3C/text%3E%3Ctext x='52' y='24' text-anchor='middle' font-family='Arial' font-size='16' font-weight='900' fill='%23e05a2b'%3E+%3C/text%3E%3C/svg%3E">
 <style>
-  :root { color-scheme: light dark; --bg: #f6f3ea; --ink: #1d1c19; --muted: #55524b; --card: #fff; --line: #d9d4c7; --accent: #2f5d62; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #161a1a; --ink: #ecebe6; --muted: #b5b2aa; --card: #212627; --line: #343b3c; --accent: #8fd1c9; } }
+  :root {
+    color-scheme: light dark;
+    --paper: #ffffff; --grid: #edf1f5; --ink: #111111; --muted: #3c434b; --soft: #5b636c;
+    --tile: #ffffff; --line: #111111; --accent: #e05a2b; --chem: #2f5d62; --cell: #8e3b72; --cell-bar: #d94f7c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #15181b; --grid: #22272c; --ink: #f1f1f1; --muted: #c9ced4; --soft: #a9b0b8;
+            --tile: #1d2125; --line: #f1f1f1; --accent: #ff7a45; --chem: #7fd1c6; --cell: #f19cc1; --cell-bar: #d94f7c; }
+  }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
-  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 40px; }
-  h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); margin: 0; letter-spacing: -.02em; }
-  .lede { font-size: 1.15rem; color: var(--muted); margin: 8px 0 36px; }
-  .games { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-  a.card { display: block; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; color: inherit; text-decoration: none; }
-  a.card:hover, a.card:focus-visible { border-color: var(--accent); }
-  a.card:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .card h2 { margin: 0 0 4px; font-size: 1.35rem; color: var(--accent); }
-  .card .subject { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-  .card p { margin: 8px 0 0; }
-  footer { margin-top: 44px; font-size: .9rem; color: var(--muted); }
-  footer a { color: var(--accent); }
+  html { background: var(--paper); }
+  body {
+    margin: 0; color: var(--ink); line-height: 1.5;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--paper);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 40px; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  h1 { margin: 0; font-size: clamp(2.6rem, 9vw, 3.6rem); font-weight: 900; letter-spacing: -.045em; line-height: .95; }
+  h1 sup { font-size: .4em; color: var(--accent); font-weight: 800; letter-spacing: 0; margin-left: .1em; }
+  .lede { margin: 12px 0 28px; font-size: 1.1rem; color: var(--muted); }
+
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .game { display: flex; flex-direction: column; gap: 6px; padding: 0 18px 18px; background: var(--tile);
+          border: 2.5px solid var(--line); text-decoration: none; }
+  .game .bar { height: 7px; margin: 0 -18px 12px; }
+  .game .subject { font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .game .name { font-size: 1.6rem; font-weight: 900; letter-spacing: -.03em; line-height: 1.1; }
+  .game .desc { color: var(--muted); }
+  .game .go { margin-top: auto; padding-top: 6px; font-weight: 800; }
+  .game:hover .go { color: var(--accent); }
+  .game:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--line); }
+  @media (prefers-reduced-motion: reduce) { .game:hover { transform: none; } }
+  .more { margin: 14px 0 0; font-size: .9rem; color: var(--soft); }
+
+  h2 { margin: 52px 0 6px; font-size: .85rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .rule { height: 2.5px; background: var(--line); margin-bottom: 16px; }
+  .adults { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 22px; }
+  .adults section { display: flex; flex-direction: column; align-items: flex-start; }
+  .adults h3 { margin: 0 0 4px; font-size: 1.05rem; letter-spacing: -.01em; }
+  .adults p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+  .adults a { margin-top: auto; font-weight: 700; text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  .adults a:hover { color: var(--accent); }
+
+  .promises { list-style: none; margin: 36px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .promises li { border: 2px solid var(--line); background: var(--tile); padding: 4px 12px; font-size: .85rem; font-weight: 800; }
+  footer { margin-top: 28px; font-size: .85rem; color: var(--soft); }
+  footer p { margin: 0 0 6px; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Extra Credit</h1>
-  <p class="lede">Classic games with quick study questions mixed in, so practice feels more like a break than homework.</p>
+  <h1>Extra Credit<sup>+1</sup></h1>
+  <p class="lede">Classic games with quick study questions between moves.</p>
+
   <div class="games">
-    <a class="card" href="/chemsweeper/">
-      <span class="subject">Chemistry</span>
-      <h2>ChemSweeper</h2>
-      <p>Minesweeper with a little chemistry. Think before you react.</p>
+    <a class="game" href="/chemsweeper/">
+      <span class="bar" style="background:#2f5d62" aria-hidden="true"></span>
+      <span class="subject" style="color:var(--chem)">Chemistry · Grade 10</span>
+      <span class="name">ChemSweeper</span>
+      <span class="desc">Minesweeper, with chemistry. Think before you react.</span>
+      <span class="go">Play →</span>
     </a>
-    <a class="card" href="https://cellitaire.com/">
-      <span class="subject">Biology</span>
-      <h2>Cellitaire</h2>
-      <p>Solitaire meets cell biology, on a board shaped like a cell.</p>
+    <a class="game" href="https://cellitaire.com/">
+      <span class="bar" style="background:var(--cell-bar)" aria-hidden="true"></span>
+      <span class="subject" style="color:var(--cell)">Biology · Cells</span>
+      <span class="name">Cellitaire</span>
+      <span class="desc">Solitaire on a board shaped like a cell.</span>
+      <span class="go">Play →</span>
     </a>
   </div>
+  <p class="more">More subjects are in the works.</p>
+
+  <h2>For parents and educators</h2>
+  <div class="rule" aria-hidden="true"></div>
+  <div class="adults">
+    <section>
+      <h3>How it works</h3>
+      <p>Questions appear at natural pauses. Missed ones come back later until they stick. Wrong answers never cost anything.</p>
+      <a href="/about/#how">How it works →</a>
+    </section>
+    <section>
+      <h3>In the classroom</h3>
+      <p>See what each game covers, and share a link that sets topics and difficulty for your class.</p>
+      <a href="/about/#teachers">For teachers →</a>
+    </section>
+    <section>
+      <h3>Why this exists</h3>
+      <p>I made Cellitaire for my daughter while she studied cell biology. Then I got asked for more.</p>
+      <a href="/about/#story">The story →</a>
+    </section>
+  </div>
+
+  <ul class="promises" aria-label="Our promises">
+    <li>No ads</li><li>No paywall</li><li>No accounts</li><li>No data collected</li>
+  </ul>
+
   <footer>
-    <p>No ads · No paywall · No accounts · No data collected</p>
-    <p>Made by a mom who built Cellitaire for her daughter, then got asked for more. Built with help from AI tools. Free to share for non-commercial use (CC BY-NC-SA 4.0). <a href="https://github.com/NotThatKindOfDrLiz/cellitaire">Source and bug reports on GitHub</a>.</p>
+    <p>Questions are written with AI help and checked by automated tests. If something disagrees with a teacher or textbook, go with them.</p>
+    <p><a href="https://github.com/NotThatKindOfDrLiz/cellitaire">Open source on GitHub</a> · CC BY-NC-SA 4.0</p>
   </footer>
 </main>
 </body>
