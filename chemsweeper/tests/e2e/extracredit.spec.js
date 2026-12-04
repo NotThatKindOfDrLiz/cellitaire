@@ -62,3 +62,46 @@ test('about: axe light and dark', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });
   expect(await axe(page)).toEqual([]);
 });
+
+test('about: claims are attributed to the right game', async ({ page }) => {
+  await page.goto('/about/');
+  const items = await page.locator('#how li, #how p').allInnerTexts();
+  const free = items.find(t => /always free to read/i.test(t));
+  expect(free).toBeTruthy();
+  expect(free).not.toMatch(/Cell Atlas[^.]*always free|always free[^.]*Cell Atlas/); // Cellitaire's Atlas unlocks as you play
+  const off = items.find(t => /turn questions/i.test(t));
+  expect(off).toMatch(/ChemSweeper/);                  // only ChemSweeper can turn questions off / ask any time
+  const why = items.find(t => /wrong options/i.test(t));
+  expect(why).toMatch(/ChemSweeper/);                  // per-option feedback is ChemSweeper's
+});
+
+// Text drawn straight on the graph paper: axe can't judge contrast over a background image,
+// so compute it against both the paper and the grid-line colour, in both colour schemes.
+for (const scheme of ['light', 'dark']) {
+  for (const path of ['/', '/about/']) {
+    test(`contrast on graph paper: ${path} ${scheme}`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.setViewportSize({ width: 375, height: 800 });
+      await page.goto(path);
+      const failures = await page.evaluate(() => {
+        const rgb = (c) => c.match(/[\d.]+/g).slice(0, 3).map(Number);
+        const lum = ([r, g, b]) => { const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
+        const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
+        const probe = (v) => { const d = document.createElement('div'); d.style.color = `var(${v})`; document.body.append(d); const c = rgb(getComputedStyle(d).color); d.remove(); return c; };
+        const backs = [probe('--paper'), probe('--grid')];
+        const sel = 'h1, h1 sup, .lede, main > h2, .more, .adults h3, .adults p, .adults a, footer, footer a, article h2, article p, article li, article a';
+        const out = [];
+        for (const el of document.querySelectorAll(sel)) {
+          if (el.closest('.game, table, .example, .promises')) continue;
+          const cs = getComputedStyle(el);
+          const size = parseFloat(cs.fontSize), bold = Number(cs.fontWeight) >= 700;
+          const need = size >= 24 || (bold && size >= 18.66) ? 3 : 4.5;
+          const worst = Math.min(...backs.map(b => ratio(rgb(cs.color), b)));
+          if (worst < need) out.push(`${el.tagName.toLowerCase()}.${el.className} "${el.textContent.trim().slice(0, 20)}" ${worst.toFixed(2)} < ${need}`);
+        }
+        return out;
+      });
+      expect(failures).toEqual([]);
+    });
+  }
+}
