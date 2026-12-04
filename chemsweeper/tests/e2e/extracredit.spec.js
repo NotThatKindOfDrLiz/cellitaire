@@ -105,3 +105,27 @@ for (const scheme of ['light', 'dark']) {
     });
   }
 }
+
+test('about: precise wording', async ({ page }) => {
+  await page.goto('/about/');
+  const text = await page.locator('main').innerText();
+  expect(text).not.toMatch(/daily streaks/);                  // Cellitaire has a 3-in-a-row bonus
+  expect(text).not.toMatch(/"Report a problem" link/);        // it's a fold-out option, not a link
+  expect(text).toMatch(/In ChemSweeper[^.]*balanced equations/); // the detailed checks are ChemSweeper's
+});
+
+test('about: its own share preview and dark toolbar colour', async ({ page }) => {
+  for (const path of ['/', '/about/']) {
+    await page.goto(path);
+    await expect(page.locator('meta[name="theme-color"][media="(prefers-color-scheme: dark)"]')).toHaveAttribute('content', '#15181b');
+  }
+  await page.goto('/about/');
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', 'About Extra Credit');
+  await expect(page.locator('meta[property="og:description"]')).not.toHaveAttribute('content', 'Classic games with quick study questions between moves.');
+});
+
+test('about: phone layout', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 740 });
+  await page.goto('/about/');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+});
