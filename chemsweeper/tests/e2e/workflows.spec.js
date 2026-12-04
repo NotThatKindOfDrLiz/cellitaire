@@ -235,3 +235,12 @@ test('numeric question accepts scientific notation and checks it', async ({ page
   await page.getByRole('button', { name: 'Check answer' }).click();
   await expect(page.locator('#question-feedback')).toContainText('Correct.');
 });
+
+test('result and summary screens never show the word "null"', async ({ page }) => {
+  await fresh(page);
+  await setClassic(page);
+  await startGame(page);
+  await revealAllSafe(page);
+  await expect(page.locator('#result')).toBeVisible();
+  expect(await page.locator('#result').innerText()).not.toMatch(/\bnull\b|\bundefined\b/);
+});

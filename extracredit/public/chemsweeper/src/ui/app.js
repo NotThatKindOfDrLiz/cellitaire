@@ -15,7 +15,7 @@ import { exportText, importText } from '../persistence/transfer.js';
 import { parseShareConfig } from '../meta/share-config.js';
 import { evaluateAchievements, ACHIEVEMENTS } from '../meta/achievements.js';
 import { INSTRUMENTS } from '../meta/instruments.js';
-import { $, h, announce, setStatus, windowDialog, formatTime, dayNumber } from './dom.js';
+import { $, h, append, announce, setStatus, windowDialog, formatTime, dayNumber } from './dom.js';
 import { renderLcd } from './sevenseg.js';
 import { createBoardView } from './board-view.js';
 import { askQuestion } from './question-view.js';
@@ -521,12 +521,12 @@ function showResult(won, specimen, notes) {
   if (specimen) body.append(h('p', {}, `New specimen for your collection: `, h('b', { text: `${specimen.name} (${specimen.symbol})` }), ' — find it in the Lab Notebook’s periodic table.'));
   notes.forEach(n => body.append(h('p', { class: 'unlock', text: n })));
   const due = dueItems();
-  actions.append(
+  append(actions, [
     due.length ? h('button', { type: 'button', text: `Review ${Math.min(10, due.length)} questions`, onclick: () => { d.close(); openStudy({ keys: due.slice(0, 10).map(x => x.key) }); } }) : null,
     h('button', { type: 'button', text: 'Lab Notebook', onclick: () => { d.close(); showNotebook(); } }),
     won ? null : h('button', { type: 'button', text: 'Retry this sample', onclick: () => { d.close(); restartSample(); } }),
     h('button', { type: 'button', class: 'primary', text: 'New sample', onclick: () => { d.close(); newSample(); } }),
-  );
+  ]);
   d.showModal();
 }
 
@@ -591,7 +591,7 @@ function openStudy(preset = {}) {
 
   const back = () => { area.hidden = true; $('game-area').hidden = false; syncTimer(); board.focusTile(); };
   const setup = () => {
-    area.replaceChildren(
+    area.replaceChildren(); append(area, [
       h('h2', { id: 'study-title', text: 'Lab Review — study without a board' }),
       preset.keys ? h('p', { text: `Reviewing ${preset.keys.length} question${preset.keys.length === 1 ? '' : 's'} that are due.` }) : h('div', {},
         h('fieldset', {}, h('legend', { text: 'Chapters' }), h('div', { class: 'field-row' }, mods.map(m => h('label', { class: 'check' },
@@ -605,7 +605,7 @@ function openStudy(preset = {}) {
       h('div', { class: 'field-row' },
         h('button', { type: 'button', text: 'Back to the game', onclick: back }),
         h('button', { type: 'button', class: 'primary', text: 'Start session', onclick: () => run() })),
-    );
+    ]);
     area.querySelector('h2').focus?.();
   };
 
@@ -657,7 +657,7 @@ function openStudy(preset = {}) {
       return id;
     };
     const missedObjectives = [...new Set(missed.map(r => r.info.objective))];
-    area.replaceChildren(
+    area.replaceChildren(); append(area, [
       h('h2', { id: 'study-title', tabindex: '-1', text: 'Session summary' }),
       h('p', { text: `You answered ${answered.length} question${answered.length === 1 ? '' : 's'}${results.length > answered.length ? ` and skipped ${results.length - answered.length}` : ''}, and earned ${kJ} kJ.` }),
       missedObjectives.length
@@ -669,7 +669,7 @@ function openStudy(preset = {}) {
       h('div', { class: 'field-row' },
         h('button', { type: 'button', text: 'Another session', onclick: () => { preset = {}; setup(); } }),
         h('button', { type: 'button', class: 'primary', text: 'Back to the game', onclick: back })),
-    );
+    ]);
     area.querySelector('h2').focus();
     void modules;
   }
