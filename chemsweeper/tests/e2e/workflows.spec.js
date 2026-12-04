@@ -81,7 +81,8 @@ test('4 + 6. answering earns energy; a wrong answer explains and costs nothing',
   await page.getByRole('button', { name: 'Check answer' }).click();
   await expect(page.locator('#question-feedback')).toContainText('Not quite.');
   await expect(page.locator('#question-feedback')).toContainText('Why:');
-  await expect(page.locator('#question-feedback')).toContainText('No energy lost');
+  await expect(page.locator('#question-feedback')).not.toContainText('No energy lost');
+  await expect(page.locator('#question-feedback')).not.toContainText('come back later');
   await page.getByRole('button', { name: 'Back to the sample' }).click();
   expect(Number(await page.locator('#energy-value').textContent())).toBe(energy);
 });

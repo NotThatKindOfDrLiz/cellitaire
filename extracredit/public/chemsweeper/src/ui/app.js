@@ -351,7 +351,7 @@ async function runQuestion(item, { contextLabel, study }) {
       persist();
       renderTools();
       resultInfo = { correct: checked.correct, objective: q.objective, module: q.module, kJ: reward.kJ };
-      const rewardText = reward.kJ > 0 ? `+${reward.kJ} kJ energy. ${reward.reason}` : (checked.correct ? reward.reason : 'No energy lost — wrong answers never cost you anything. This one will come back later.');
+      const rewardText = reward.kJ > 0 ? `+${reward.kJ} kJ energy. ${reward.reason}` : (checked.correct ? reward.reason : '');
       return { rewardText, extraNotes: notes };
     },
   });

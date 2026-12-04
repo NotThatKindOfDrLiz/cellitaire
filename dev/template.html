@@ -1226,7 +1226,7 @@ function answer(value,node) {
   const fb = $('feedback');
   fb.className = 'feedback ' + (correct ? 'good' : 'bad');
   const head = el('strong',correct ? pick(['Correct!','Nice work!','Nailed it!','Exactly right!']) + ' +' + earned + ' ATP' + (progress.streak >= 3 ? ' · ' + progress.streak + ' in a row' : '') :
-    'Not quite, and that’s how learning works. This one will come back later.');
+    'Not quite.');
   if (quiz.bonus) head.append(document.createTextNode(correct ? ' · +' + BONUS_POINTS + ' bonus points!' : ' No bonus points for this one.'));
   const parts = [head];
   if (verdictDetail) parts.push(el('p',verdictDetail));
