@@ -278,3 +278,14 @@ test('accessibility: map, room and question in light and dark', async ({ page })
     expect(await axe(page), `question ${scheme}`).toEqual([]);
   }
 });
+
+test('every wall cell is drawn as wall (no flat, unpatterned patches in corners)', async ({ page }) => {
+  await fresh(page);
+  for (const unlocked of [2, 28, 41]) {
+    await page.evaluate((u) => window.expeditionDev.setSave({ unlocked: u, introsSeen: [1, 2, 3, 4, 5, 6] }), unlocked);
+    await enterRoom(page);
+    const walls = await page.evaluate(() => { const g = window.expeditionDev.game; return [...g.board.walls].filter(Boolean).length; });
+    await expect(page.locator('#board .cell.wall')).toHaveCount(walls);
+    await page.getByRole('button', { name: 'Carte' }).last().click();
+  }
+});

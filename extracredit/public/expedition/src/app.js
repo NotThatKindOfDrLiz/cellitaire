@@ -185,8 +185,7 @@ function drawBoard() {
   if (!boardEl) return;
   const cells = [];
   for (let i = 0; i < board.w * board.h; i++) {
-    let kind = cellAt(board, state, i);
-    if (kind === 'wall' && isOutside(board, i)) kind = 'void';
+    const kind = cellAt(board, state, i);
     const el = h('div', { class: `cell ${kind}` });
     if (board.pads[i]) el.append(h('div', { class: 'pad-mark' }));
     if (kind === 'exit-open' || kind === 'exit-closed') el.append(h('div', { class: 'exit-mark' }));
@@ -200,18 +199,6 @@ function drawBoard() {
   $('moves').textContent = `Pas : ${state.moves}`;
   $('pushes').textContent = `Poussées : ${state.pushes}`;
   $('undo').disabled = game.history.length === 0;
-}
-
-/** Wall cells with no floor neighbour (outside the room) are drawn as empty space. */
-function isOutside(board, i) {
-  const x = i % board.w, y = Math.floor(i / board.w);
-  for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
-    const nx = x + dx, ny = y + dy;
-    if (nx < 0 || ny < 0 || nx >= board.w || ny >= board.h) continue;
-    const j = ny * board.w + nx;
-    if (!board.walls[j]) return false;
-  }
-  return true;
 }
 
 function updateHintButton() {
