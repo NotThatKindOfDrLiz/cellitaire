@@ -103,5 +103,5 @@ check for "ChemSweeper" and the chemsweeper.com domain (not checked, not purchas
 ## Decisions made without explicit product-owner guidance
 Same repo and hosting path (extracredit.games/chemsweeper/); CC BY-NC-SA 4.0 licence; first seven
 modules; reward and cost values (config.js); question frequency defaults (Balanced); no-guess on by
-default; specimen collection as the "discovery" mechanic; About text ("made by a mom for a friend's
-son"); removal of the non-functional sound toggle.
+default; specimen collection as the "discovery" mechanic; removal of the non-functional sound toggle.
+The About text was set by the owner: Cellitaire was made for her daughter, then she got asked for more.

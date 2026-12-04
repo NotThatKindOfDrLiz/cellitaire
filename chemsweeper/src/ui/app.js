@@ -804,7 +804,7 @@ function showAbout() {
   const d = $('about');
   const { body, actions } = windowDialog(d, { title: 'About ChemSweeper', titleId: 'about-title', paper: true });
   body.append(
-    h('p', { text: 'ChemSweeper is Minesweeper with a little chemistry: a sister game to Cellitaire, made by a mom for a friend’s son studying Grade 10 chemistry.' }),
+    h('p', { text: 'A mom made Cellitaire for her daughter, who was studying cell biology, and then got asked for more. ChemSweeper is the next one: Minesweeper with a little chemistry, for students in Grade 10 chemistry.' }),
     h('h3', { text: 'Our promises' }),
     h('ul', {},
       h('li', {}, h('b', { text: 'No ads. ' }), 'Not now, not ever.'),
