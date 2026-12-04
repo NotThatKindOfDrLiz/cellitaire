@@ -13,6 +13,8 @@ test('home: tagline, tiles and links', async ({ page }) => {
   expect(await page.locator('body').innerText()).not.toContain('Free, forever');
   await expect(page.getByRole('link', { name: /ChemSweeper/ })).toHaveAttribute('href', '/chemsweeper/');
   await expect(page.getByRole('link', { name: /Cellitaire/ }).first()).toHaveAttribute('href', 'https://cellitaire.com/');
+  await expect(page.getByRole('link', { name: /Expédition SVT/ })).toHaveAttribute('href', '/expedition/');
+  await expect(page.locator('.game')).toHaveCount(3);
   for (const href of ['/about/#how', '/about/#teachers', '/about/#story']) {
     await expect(page.locator(`a[href="${href}"]`)).toHaveCount(1);
   }
@@ -141,4 +143,23 @@ test('privacy wording: no personal data, no cookies, and visit counts are disclo
   expect(privacy).toMatch(/never collect personal information/);
   expect(privacy).toMatch(/no cookies/i);
   expect(privacy).toMatch(/how many times pages are visited/);
+});
+
+test('home: three tiles sit in one row on a laptop', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name.startsWith('mobile'), 'tiles stack on phones');
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/');
+  const ys = await page.locator('.game').evaluateAll(as => as.map(a => Math.round(a.getBoundingClientRect().y)));
+  expect(new Set(ys).size).toBe(1);
+});
+
+test('about: covers Expédition SVT accurately', async ({ page }) => {
+  await page.goto('/about/');
+  const how = await page.locator('#how').innerText();
+  expect(how).toMatch(/Expédition SVT/);
+  expect(how).not.toMatch(/^Students choose how often questions appear/m);
+  await expect(page.locator('#teachers')).toContainText('Expédition SVT');
+  await expect(page.locator('#teachers')).toContainText('cinquième');
+  await expect(page.locator('#story')).toContainText('Expédition SVT');
+  await expect(page.locator('meta[name="description"]')).not.toHaveAttribute('content', /\(none\)/);
 });

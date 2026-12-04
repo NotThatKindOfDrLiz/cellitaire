@@ -16,11 +16,11 @@
   :root {
     color-scheme: light dark;
     --paper: #ffffff; --grid: #edf1f5; --ink: #111111; --muted: #3c434b; --soft: #5b636c;
-    --tile: #ffffff; --line: #111111; --accent: #e05a2b; --accent-text: #b23a0c; --chem: #2f5d62; --cell: #8e3b72; --cell-bar: #d94f7c;
+    --tile: #ffffff; --line: #111111; --accent: #e05a2b; --accent-text: #b23a0c; --chem: #2f5d62; --cell: #8e3b72; --cell-bar: #d94f7c; --svt: #2f6b2c; --svt-bar: #3d7a3a;
   }
   @media (prefers-color-scheme: dark) {
     :root { --paper: #15181b; --grid: #22272c; --ink: #f1f1f1; --muted: #c9ced4; --soft: #a9b0b8;
-            --tile: #1d2125; --line: #f1f1f1; --accent: #ff7a45; --accent-text: #ff7a45; --chem: #7fd1c6; --cell: #f19cc1; --cell-bar: #d94f7c; }
+            --tile: #1d2125; --line: #f1f1f1; --accent: #ff7a45; --accent-text: #ff7a45; --chem: #7fd1c6; --cell: #f19cc1; --cell-bar: #d94f7c; --svt: #8fd18a; --svt-bar: #3d7a3a; }
   }
   * { box-sizing: border-box; }
   html { background: var(--paper); }
@@ -38,7 +38,7 @@
   h1 sup { font-size: .4em; color: var(--accent-text); font-weight: 800; letter-spacing: 0; margin-left: .1em; }
   .lede { margin: 12px 0 28px; font-size: 1.1rem; color: var(--muted); }
 
-  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
   .game { display: flex; flex-direction: column; gap: 6px; padding: 0 18px 18px; background: var(--tile);
           border: 2.5px solid var(--line); text-decoration: none; }
   .game .bar { height: 7px; margin: 0 -18px 12px; }
@@ -84,6 +84,13 @@
       <span class="subject" style="color:var(--cell)">Biology · Cells</span>
       <span class="name">Cellitaire</span>
       <span class="desc">Solitaire on a board shaped like a cell.</span>
+      <span class="go">Play →</span>
+    </a>
+    <a class="game" href="/expedition/">
+      <span class="bar" style="background:var(--svt-bar)" aria-hidden="true"></span>
+      <span class="subject" style="color:var(--svt)">SVT · Cinquième</span>
+      <span class="name">Expédition SVT</span>
+      <span class="desc">A block-pushing puzzle adventure, in French.</span>
       <span class="go">Play →</span>
     </a>
   </div>
