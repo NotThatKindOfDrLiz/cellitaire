@@ -1,7 +1,7 @@
 # ChemSweeper for educators
 
 ChemSweeper is a free Minesweeper game with optional chemistry practice, at
-**cellitaire.com/chemsweeper/**. It needs no accounts and collects no data, so students can start
+**extracredit.games/chemsweeper/**. It needs no accounts and collects no data, so students can start
 in seconds on a Chromebook, phone or laptop.
 
 ## Who it is for
@@ -45,7 +45,7 @@ read from a link.
 | `noguess` | `1` or `0` | `noguess=1` |
 | `mode` | `play` or `study` (opens a study session) | `mode=study` |
 
-Example: `https://cellitaire.com/chemsweeper/?topics=bonding,moles&level=2,3&freq=study&mode=study`
+Example: `https://extracredit.games/chemsweeper/?topics=bonding,moles&level=2,3&freq=study&mode=study`
 
 The link changes that student's settings on that device; they can change them back in Settings.
 

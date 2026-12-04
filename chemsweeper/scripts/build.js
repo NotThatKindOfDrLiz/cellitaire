@@ -1,11 +1,11 @@
-// Build: validate content (fails on any error), then copy the static app into ../site/chemsweeper/.
+// Build: validate content (fails on any error), then copy the static app into ../extracredit/public/chemsweeper/.
 import { cpSync, rmSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = join(ROOT, '..', 'site', 'chemsweeper');
+const OUT = join(ROOT, '..', 'extracredit', 'public', 'chemsweeper');
 
 execFileSync(process.execPath, [join(ROOT, 'scripts/validate-content.js'), '--quiet'], { stdio: 'inherit' });
 

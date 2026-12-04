@@ -13,7 +13,7 @@ Requirements: Node 22+, Python 3 (only for the static file server).
 cd chemsweeper
 npm install            # dev-only: Playwright + axe for end-to-end tests
 npm test               # unit + content tests (node --test, no dependencies)
-npm run build          # validate content, then copy the app to ../site/chemsweeper/
+npm run build          # validate content, then copy the app to ../extracredit/public/chemsweeper/
 npm run serve          # http://127.0.0.1:8766/chemsweeper/
 npm run e2e            # Playwright: Chrome, Safari, Android & iPhone emulation, axe scans
 ```
@@ -26,16 +26,15 @@ Developer console hooks: `chemsweeperDev.preview('mol-010')` opens any question;
 
 ## Deploying
 
-ChemSweeper is served at `cellitaire.com/chemsweeper/` by the same Cloudflare Worker as
-Cellitaire (static assets from `../site`). From the repository root:
+ChemSweeper is served at **extracredit.games/chemsweeper/** by the `extracredit` Cloudflare Worker
+(static assets from `../extracredit/public`). Cellitaire stays on cellitaire.com with its own Worker.
 
 ```sh
-python3 dev/build.py            # Cellitaire
-(cd chemsweeper && npm run build)  # ChemSweeper (fails if any content error)
-npx wrangler deploy
+cd chemsweeper && npm run build      # validates content, copies the app to ../extracredit/public/chemsweeper/
+cd ../extracredit && npx wrangler deploy
 ```
 
-Rollback: `npx wrangler rollback` (or `npx wrangler deployments list`, then roll back to a version id).
+Rollback: `npx wrangler deployments list`, then `npx wrangler rollback <version-id>` (from `extracredit/`).
 Cloudflare serves assets with revalidation, so a new deploy reaches players on their next load.
 
 ## Architecture

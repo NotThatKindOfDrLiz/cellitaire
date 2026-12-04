@@ -92,15 +92,16 @@ in client code. No runtime dependencies; dev dependencies are Playwright and axe
 - Spectrometer reason text says "known hazard" for hazards proven by logic but not yet marked.
 
 ## Deployment status
-Built into `site/chemsweeper/`; **not deployed**. Deploying publishes it at
-cellitaire.com/chemsweeper/ — awaiting product-owner approval.
+Built into `extracredit/public/chemsweeper/` for the new extracredit.games Worker (owner asked for
+ChemSweeper at extracredit.games/chemsweeper and /cellitaire to redirect to cellitaire.com). Deploy with
+`cd extracredit && npx wrangler deploy`.
 
 ## Depends on future human review
 Chemistry teacher review of content; manual accessibility audit; school syllabus; naming/trademark
 check for "ChemSweeper" and the chemsweeper.com domain (not checked, not purchased).
 
 ## Decisions made without explicit product-owner guidance
-Same repo and hosting path (cellitaire.com/chemsweeper/); CC BY-NC-SA 4.0 licence; first seven
+Same repo and hosting path (extracredit.games/chemsweeper/); CC BY-NC-SA 4.0 licence; first seven
 modules; reward and cost values (config.js); question frequency defaults (Balanced); no-guess on by
 default; specimen collection as the "discovery" mechanic; About text ("made by a mom for a friend's
 son"); removal of the non-functional sound toggle.

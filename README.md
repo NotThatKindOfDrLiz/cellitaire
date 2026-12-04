@@ -14,7 +14,7 @@ A mom made Cellitaire for her daughter, a high school student studying cell biol
 - Auto-finish and a 3-question bonus round at the end of a won game
 
 ## Sister game: ChemSweeper (preview)
-Minesweeper with a little chemistry, for Grade 10 chemistry. Source and docs in [`chemsweeper/`](chemsweeper/README.md); it is built into `site/chemsweeper/` and served at cellitaire.com/chemsweeper/ once deployed.
+Minesweeper with a little chemistry, for Grade 10 chemistry. Source and docs in [`chemsweeper/`](chemsweeper/README.md); it is served at [extracredit.games/chemsweeper](https://extracredit.games/chemsweeper/) (the `extracredit/` folder holds that site).
 
 ## Promises
 No ads. No paywall. No data collected. The game is a single offline HTML file. Your progress stays in your own browser (localStorage) and is never sent anywhere.

@@ -1,0 +1,4 @@
+# Cellitaire lives on its own domain. 302 (temporary) so it can move under extracredit.games later
+# without browsers having cached a permanent redirect.
+/cellitaire https://cellitaire.com/ 302
+/cellitaire/* https://cellitaire.com/:splat 302

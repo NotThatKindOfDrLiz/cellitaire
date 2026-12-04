@@ -24,9 +24,11 @@ Cellitaire found:
 1. **Same repository, sibling folder.** ChemSweeper lives in `chemsweeper/` next to Cellitaire's
    `dev/`. Cellitaire's files are not restructured. *Why:* one owner, one deploy, shared licence
    and issue tracker; a package ecosystem would be speculative with two games.
-2. **Hosted at `cellitaire.com/chemsweeper/`** through the existing Worker (the build copies
-   ChemSweeper into `site/chemsweeper/`). A separate domain (e.g. chemsweeper.com) can be added
-   later as another route; no domain was purchased (needs owner approval).
+2. **Hosted at `extracredit.games/chemsweeper/`** (owner decision, 2026-12-03). extracredit.games is
+   the umbrella site for the games: its own Cloudflare Worker in `extracredit/` serves
+   `extracredit/public/`, and the ChemSweeper build copies the app into
+   `extracredit/public/chemsweeper/`. `extracredit.games/cellitaire` redirects (302) to cellitaire.com,
+   which keeps its own Worker and is unchanged.
 3. **Plain ES modules, no runtime dependencies, no bundler.** Same spirit as Cellitaire, but
    split into modules because ChemSweeper's engine, solver and chemistry validators need real unit
    tests. Browsers load the modules directly; total JS is small.

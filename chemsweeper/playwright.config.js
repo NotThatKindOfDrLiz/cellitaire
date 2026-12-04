@@ -7,7 +7,7 @@ export default defineConfig({
   reporter: [['list']],
   use: { baseURL: 'http://127.0.0.1:8767/chemsweeper/', trace: 'retain-on-failure' },
   webServer: {
-    command: 'python3 -m http.server 8767 --bind 127.0.0.1 --directory ../site',
+    command: 'python3 -m http.server 8767 --bind 127.0.0.1 --directory ../extracredit/public',
     url: 'http://127.0.0.1:8767/chemsweeper/',
     reuseExistingServer: true,
   },
