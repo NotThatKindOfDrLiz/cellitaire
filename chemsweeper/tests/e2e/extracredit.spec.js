@@ -260,3 +260,14 @@ test('no "wrong answers never cost anything" phrasing on any page', async ({ pag
     expect(await page.locator('body').innerText(), path).not.toMatch(/never cost|ne coûte jamais|ne te coûte/i);
   }
 });
+
+test('no "rewards" wording; wrong answers are described as not counting against the score', async ({ page }) => {
+  for (const path of ['/', '/about/', '/fr/', '/fr/a-propos/']) {
+    await page.goto(path);
+    expect(await page.locator('body').innerText(), path).not.toMatch(/reward|récompense/i);
+  }
+  await page.goto('/about/');
+  await expect(page.locator('#how')).toContainText("Wrong answers don't count against a player's score.");
+  await page.goto('/fr/a-propos/');
+  await expect(page.locator('#how')).toContainText('Les mauvaises réponses ne font pas baisser le score.');
+});

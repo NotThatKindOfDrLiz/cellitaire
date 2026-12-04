@@ -25,7 +25,7 @@ export function rewardFor({ question, prevRec, correct, tick, skipped = false, a
   const prev = prevRec || null;
   const t = Number.isInteger(tick) ? tick : 0;
   if (prev && Number.isInteger(prev.lastRewardTick) && t - prev.lastRewardTick < REWARDS.farmCooldown) {
-    return { kJ: 0, reason: 'Already rewarded for this one recently.' };
+    return { kJ: 0, reason: 'No energy this time: you answered this one recently.' };
   }
   const level = question && Number.isInteger(question.level) ? question.level : null;
   let kJ;

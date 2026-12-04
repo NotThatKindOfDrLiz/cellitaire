@@ -28,7 +28,7 @@ yet.** The items we'd most like a chemistry teacher to check are listed in
   gaps; the top levels need recall after 1, 3 and 7 days.
 - **Feedback:** every question has an explanation; wrong options explain the specific misconception.
 - **Autonomy:** students choose topics, difficulty and how often questions appear (or turn them off).
-- **Rewards only for correct answers:** a wrong answer earns no energy and loses no progress. Questions can't be skipped; a student who isn't sure makes their best guess and reads the explanation. Losing a game never loses learning progress.
+- **Wrong answers don't count against a player's score:** a wrong answer earns no energy and loses no progress. Questions can't be skipped; a student who isn't sure makes their best guess and reads the explanation. Losing a game never loses learning progress.
 - **Lab Notebook:** every chapter's notes, worked examples, misconceptions, glossary and an
   interactive periodic table are always free to read — nothing educational is locked.
 
