@@ -381,7 +381,7 @@ function showHelp() {
 function showAbout() {
   infoDialog({ title: 'À propos', content: [
     h('p', { text: 'Expédition SVT a été créé pour une élève de 5e, d’après le programme de sa classe : nutrition des animaux et des végétaux, alimentation, effort physique, séismes et volcans.' }),
-    h('p', {}, 'Il fait partie d’', h('a', { href: 'https://extracredit.games/', text: 'Extra Credit' }), ', des jeux classiques avec de petites questions de révision entre deux coups.'),
+    h('p', {}, 'Il fait partie d’', h('a', { href: 'https://extracredit.games/fr/', text: 'Extra Credit' }), ', des jeux classiques avec de petites questions de révision entre deux coups.'),
     h('p', { text: 'Les questions ont été écrites avec l’aide d’une IA et vérifiées par des tests automatiques, mais pas encore relues par un professeur. Si une réponse ne correspond pas à ton cours, c’est ton professeur qui a raison.' }),
     h('p', { text: 'Sans pub, sans compte, sans cookies et aucune donnée personnelle : ta progression reste dans ton navigateur. Nous regardons seulement combien de fois les pages sont visitées, grâce aux statistiques de notre hébergeur (Cloudflare).' }),
     h('p', {}, 'Une erreur, une idée ? ', h('a', { href: 'https://github.com/NotThatKindOfDrLiz/cellitaire/issues/new/choose', text: 'Écris-nous sur GitHub' }), '. Code ouvert sous licence ', h('a', { href: 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr', text: 'CC BY-NC-SA 4.0' }), '.'),

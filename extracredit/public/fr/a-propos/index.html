@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos d’Extra Credit</title>
+<meta name="description" content="Comment fonctionnent les jeux Extra Credit, comment les utiliser en classe, pourquoi ils existent, et pourquoi ils ne collectent jamais de données personnelles.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15181b" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="À propos d’Extra Credit">
+<meta property="og:description" content="Comment fonctionnent les jeux, comment les utiliser en classe, pourquoi ils existent, et pourquoi ils ne collectent jamais de données personnelles.">
+<meta property="og:url" content="https://extracredit.games/fr/a-propos/">
+<link rel="alternate" hreflang="en" href="https://extracredit.games/about/">
+<link rel="alternate" hreflang="fr" href="https://extracredit.games/fr/a-propos/">
+<link rel="alternate" hreflang="x-default" href="https://extracredit.games/about/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='31' y='44' text-anchor='middle' font-family='Arial' font-size='34' font-weight='900' fill='%23fff'%3EE%3C/text%3E%3Ctext x='52' y='24' text-anchor='middle' font-family='Arial' font-size='16' font-weight='900' fill='%23e05a2b'%3E+%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #ffffff; --grid: #edf1f5; --ink: #111111; --muted: #3c434b; --soft: #5b636c;
+    --tile: #ffffff; --line: #111111; --accent: #e05a2b; --accent-text: #b23a0c; --chem: #2f5d62; --cell: #8e3b72; --cell-bar: #d94f7c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #15181b; --grid: #22272c; --ink: #f1f1f1; --muted: #c9ced4; --soft: #a9b0b8;
+            --tile: #1d2125; --line: #f1f1f1; --accent: #ff7a45; --accent-text: #ff7a45; --chem: #7fd1c6; --cell: #f19cc1; --cell-bar: #d94f7c; }
+  }
+  * { box-sizing: border-box; }
+  main { position: relative; }
+  .lang { position: absolute; top: 18px; right: 22px; margin: 0; font-size: .85rem; font-weight: 700; color: var(--muted); }
+  .lang a { color: var(--ink); text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  .lang a:hover { color: var(--accent-text); }
+  html { background: var(--paper); }
+  body {
+    margin: 0; color: var(--ink); line-height: 1.5;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--paper);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 40px; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  h1 { margin: 0; font-size: clamp(2.6rem, 9vw, 3.6rem); font-weight: 900; letter-spacing: -.045em; line-height: .95; }
+  h1 sup { font-size: .4em; color: var(--accent-text); font-weight: 800; letter-spacing: 0; margin-left: .1em; }
+  .lede { margin: 12px 0 28px; font-size: 1.1rem; color: var(--muted); }
+
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .game { display: flex; flex-direction: column; gap: 6px; padding: 0 18px 18px; background: var(--tile);
+          border: 2.5px solid var(--line); text-decoration: none; }
+  .game .bar { height: 7px; margin: 0 -18px 12px; }
+  .game .subject { font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .game .name { font-size: 1.6rem; font-weight: 900; letter-spacing: -.03em; line-height: 1.1; }
+  .game .desc { color: var(--muted); }
+  .game .go { margin-top: auto; padding-top: 6px; font-weight: 800; }
+  .game:hover .go { color: var(--accent-text); }
+  .game:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--line); }
+  @media (prefers-reduced-motion: reduce) { .game:hover { transform: none; } }
+  .more { margin: 14px 0 0; font-size: .9rem; color: var(--soft); }
+
+  h2 { margin: 52px 0 6px; font-size: .85rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .rule { height: 2.5px; background: var(--line); margin-bottom: 16px; }
+  .adults { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 22px; }
+  .adults section { display: flex; flex-direction: column; align-items: flex-start; }
+  .adults h3 { margin: 0 0 4px; font-size: 1.05rem; letter-spacing: -.01em; }
+  .adults p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+  .adults a { margin-top: auto; font-weight: 700; text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  .adults a:hover { color: var(--accent-text); }
+
+  .promises { list-style: none; margin: 36px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .promises li { border: 2px solid var(--line); background: var(--tile); padding: 4px 12px; font-size: .85rem; font-weight: 800; }
+  footer { margin-top: 28px; font-size: .85rem; color: var(--soft); }
+  footer p { margin: 0 0 6px; }
+  .back { display: inline-block; margin-bottom: 26px; font-weight: 800; text-decoration: none; }
+  .back h1 { font-size: 2rem; }
+  article section { margin-top: 40px; scroll-margin-top: 16px; }
+  article h2 { margin: 0 0 6px; }
+  article p, article li { color: var(--muted); max-width: 40em; }
+  article ul { padding-left: 1.2em; }
+  article a { font-weight: 700; text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  table { border-collapse: collapse; margin: 10px 0; font-size: .92rem; background: var(--tile); }
+  th, td { text-align: left; padding: 6px 12px; border: 2px solid var(--line); vertical-align: top; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .88em; overflow-wrap: anywhere; }
+  .example { background: var(--tile); border: 2px solid var(--line); padding: 10px 12px; display: block; }
+  .scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang" aria-label="Langue / Language"><a href="/about/" hreflang="en" lang="en">English</a> · <span aria-current="page">Français</span></nav>
+  <a class="back" href="/fr/"><h1>Extra Credit<sup>+1</sup></h1></a>
+  <p class="lede">À propos du projet, pour les parents et les enseignants.</p>
+  <article>
+    <section id="how" aria-labelledby="how-h">
+      <h2 id="how-h">Comment ça marche</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>Chaque jeu reprend un classique que vous connaissez déjà (le solitaire, le démineur, un jeu où l’on pousse des blocs) avec de courtes questions de révision aux pauses naturelles : après quelques coups ou entre deux salles, jamais au milieu d’une action. Dans Cellitaire et ChemSweeper, les élèves choisissent la fréquence des questions ; dans ChemSweeper, ils peuvent aussi demander une question quand ils le veulent, ou désactiver les questions et simplement jouer. Expédition SVT pose une question à un point de contrôle après chaque nouvelle salle, et l’on peut répondre à d’autres questions pour gagner des indices.</p>
+      <ul>
+        <li><strong>Les questions ratées reviennent</strong> un peu plus tard, puis à intervalles plus longs une fois réussies, pour étaler l’entraînement dans le temps.</li>
+        <li><strong>Une mauvaise réponse ne coûte jamais rien.</strong> Chaque question a une explication. Dans ChemSweeper, chaque mauvaise option explique aussi l’erreur de raisonnement qui y mène.</li>
+        <li><strong>Les bonnes réponses rapportent des indices :</strong> par l’ATP dans Cellitaire et l’énergie dans ChemSweeper, et directement dans Expédition SVT. Les récompenses viennent uniquement des bonnes réponses, jamais de la vitesse ni du fait de jouer tous les jours.</li>
+        <li><strong>Le carnet de laboratoire de ChemSweeper est toujours consultable :</strong> les notes de chaque chapitre, des exemples corrigés et un tableau périodique interactif. L’atlas cellulaire de Cellitaire est plutôt une collection : la page de chaque organite se découvre en répondant à des questions sur lui.</li>
+      </ul>
+    </section>
+
+    <section id="teachers" aria-labelledby="teachers-h">
+      <h2 id="teachers-h">Pour les enseignants</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p><strong>ChemSweeper</strong> (en anglais) s’adresse à la chimie de Grade 10 (MYP, pré-IB ou niveau renforcé ; à peu près le niveau de la seconde). Il couvre sept chapitres : la matière, la structure de l’atome, le tableau périodique, les liaisons, les formules et la nomenclature, les réactions (y compris l’équilibrage des équations) et la mole. <strong>Cellitaire</strong> (en anglais) porte sur la cellule et ses organites, au niveau des premières années de high school américaine (avant l’AP). <strong>Expédition SVT</strong>, en français, suit le programme de SVT de cinquième (cycle 4) : nutrition des animaux et des végétaux, alimentation humaine, l’organisme pendant un effort, séismes et volcans. Ses questions font aussi travailler la lecture de graphiques et de tableaux, et le raisonnement « Je vois que… Or je sais que… Donc… ».</p>
+      <p>Expédition SVT n’utilise pas de lien de classe : le parcours suit les chapitres dans l’ordre, et son Carnet propose de courtes révisions des chapitres déjà atteints.</p>
+      <p>Vous pouvez envoyer aux élèves un lien ChemSweeper qui règle leurs thèmes et leurs paramètres. Seules ces valeurs publiques sont lues ; rien de personnel n’est jamais mis dans un lien ni lu depuis un lien.</p>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Paramètre</th><th scope="col">Valeurs</th></tr></thead>
+        <tbody>
+          <tr><td><code>topics</code></td><td><code>matter</code>, <code>atomic-structure</code>, <code>periodic-table</code>, <code>bonding</code>, <code>formulas</code>, <code>reactions</code>, <code>moles</code></td></tr>
+          <tr><td><code>level</code></td><td>1 mémorisation, 2 compréhension, 3 application, 4 analyse</td></tr>
+          <tr><td><code>freq</code></td><td><code>classic</code> (sans questions), <code>casual</code>, <code>balanced</code>, <code>study</code></td></tr>
+          <tr><td><code>board</code></td><td><code>introductory</code>, <code>intermediate</code>, <code>advanced</code></td></tr>
+          <tr><td><code>noguess</code></td><td><code>1</code> (chaque grille se résout par la logique) ou <code>0</code></td></tr>
+          <tr><td><code>mode</code></td><td><code>study</code> ouvre une séance de questions sans grille</td></tr>
+        </tbody>
+      </table></div>
+      <p>Exemple, pour les liaisons et la mole aux niveaux 2 et 3, avec des questions fréquentes :</p>
+      <code class="example">https://extracredit.games/chemsweeper/?topics=bonding,moles&amp;level=2,3&amp;freq=study</code>
+      <p>Les estimations de progression dans les jeux ne reflètent que les réponses à leurs questions. Ce ne sont pas des notes, et de courtes questions ne constituent pas une évaluation complète. Plus de détails dans le <a href="https://github.com/NotThatKindOfDrLiz/cellitaire/blob/main/chemsweeper/docs/educator-guide.md">guide pour les enseignants de ChemSweeper</a> (en anglais).</p>
+    </section>
+
+    <section id="story" aria-labelledby="story-h">
+      <h2 id="story-h">L’histoire</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>J’ai créé Cellitaire pour ma fille quand elle étudiait la biologie cellulaire. L’idée était simple : prendre un jeu déjà amusant et y glisser de petites questions, pour que réviser ressemble plus à une pause qu’à des devoirs. Puis on m’en a demandé d’autres. ChemSweeper est arrivé ensuite, puis Expédition SVT, en français, et d’autres matières sont en préparation.</p>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-h">
+      <h2 id="privacy-h">Confidentialité</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <ul>
+        <li>Nous ne collectons jamais d’informations personnelles. Pas de compte, pas de pub, pas de suivi et pas de cookies. Rien de ce qu’un élève tape n’est envoyé nulle part.</li>
+        <li>La progression est enregistrée uniquement dans le navigateur de l’élève. ChemSweeper permet de l’exporter dans un fichier, de l’importer sur un autre appareil ou de l’effacer complètement.</li>
+        <li>Comme tout site web, ces pages vous parviennent par un hébergeur (Cloudflare), qui traite des informations de connexion de base, comme l’adresse IP, pour les afficher. La seule chose que nous regardons, c’est combien de fois les pages sont visitées, d’après les statistiques de Cloudflare. Les jeux n’utilisent ces informations pour rien.</li>
+      </ul>
+    </section>
+
+    <section id="questions" aria-labelledby="questions-h">
+      <h2 id="questions-h">À propos des questions</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>Les questions et les notes ont été écrites avec l’aide d’outils d’IA et vérifiées par des tests automatiques. Pour chaque jeu, les tests vérifient le format de chaque question et cherchent les doublons. Dans ChemSweeper, ils vérifient aussi les formules, l’équilibrage des équations et les calculs. Elles n’ont pas encore été relues par un enseignant. Si une réponse ne correspond pas à ce que dit votre professeur ou votre manuel, ce sont eux qui ont raison.</p>
+      <p>Chaque question de ChemSweeper propose en dessous une option « Report a problem » (signaler un problème). Vous pouvez aussi <a href="https://github.com/NotThatKindOfDrLiz/cellitaire/issues/new/choose">signaler une erreur ou proposer une idée sur GitHub</a> (un compte GitHub gratuit est nécessaire ; le site est en anglais).</p>
+    </section>
+
+    <section id="open-source" aria-labelledby="open-source-h">
+      <h2 id="open-source-h">Code ouvert</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p>Tout peut être partagé et adapté librement pour un usage non commercial, sous licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr">CC BY-NC-SA 4.0</a>. Le code et les banques de questions sont sur <a href="https://github.com/NotThatKindOfDrLiz/cellitaire">GitHub</a>. Extra Credit est indépendant et n’est affilié ni à Microsoft ni à l’Organisation du Baccalauréat International.</p>
+    </section>
+  </article>
+
+  <ul class="promises" aria-label="Nos engagements">
+    <li>Sans pub</li><li>Sans abonnement</li><li>Sans compte</li><li>Aucune donnée personnelle</li>
+  </ul>
+  <footer><p><a href="/fr/">← Retour aux jeux</a></p></footer>
+</main>
+</body>
+</html>

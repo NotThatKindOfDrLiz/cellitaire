@@ -4,12 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Extra Credit</title>
-<meta name="description" content="How Extra Credit games work, how teachers can use them, why they exist, and and what they never collect: personal data.">
+<meta name="description" content="How Extra Credit games work, how teachers can use them, why they exist, and why they never collect personal data.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15181b" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="About Extra Credit">
-<meta property="og:description" content="How the games work, how teachers can use them, why they exist, and and what they never collect: personal data.">
+<meta property="og:description" content="How the games work, how teachers can use them, why they exist, and why they never collect personal data.">
 <meta property="og:url" content="https://extracredit.games/about/">
+<link rel="alternate" hreflang="en" href="https://extracredit.games/about/">
+<link rel="alternate" hreflang="fr" href="https://extracredit.games/fr/a-propos/">
+<link rel="alternate" hreflang="x-default" href="https://extracredit.games/about/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='31' y='44' text-anchor='middle' font-family='Arial' font-size='34' font-weight='900' fill='%23fff'%3EE%3C/text%3E%3Ctext x='52' y='24' text-anchor='middle' font-family='Arial' font-size='16' font-weight='900' fill='%23e05a2b'%3E+%3C/text%3E%3C/svg%3E">
 <style>
@@ -23,6 +26,10 @@
             --tile: #1d2125; --line: #f1f1f1; --accent: #ff7a45; --accent-text: #ff7a45; --chem: #7fd1c6; --cell: #f19cc1; --cell-bar: #d94f7c; }
   }
   * { box-sizing: border-box; }
+  main { position: relative; }
+  .lang { position: absolute; top: 18px; right: 22px; margin: 0; font-size: .85rem; font-weight: 700; color: var(--muted); }
+  .lang a { color: var(--ink); text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  .lang a:hover { color: var(--accent-text); }
   html { background: var(--paper); }
   body {
     margin: 0; color: var(--ink); line-height: 1.5;
@@ -80,6 +87,7 @@
 </head>
 <body>
 <main>
+  <nav class="lang" aria-label="Language / Langue"><span aria-current="page">English</span> · <a href="/fr/a-propos/" hreflang="fr" lang="fr">Français</a></nav>
   <a class="back" href="/"><h1>Extra Credit<sup>+1</sup></h1></a>
   <p class="lede">About the project, for parents and educators.</p>
   <article>
@@ -99,6 +107,7 @@
       <h2 id="teachers-h">For teachers</h2>
       <div class="rule" aria-hidden="true"></div>
       <p><strong>ChemSweeper</strong> is written for Grade 10 chemistry (MYP, pre-IB or honours level). It covers seven chapters: matter, atomic structure, the periodic table, bonding, formulas and naming, reactions (including equation balancing) and moles. <strong>Cellitaire</strong> covers the cell and its organelles at an early high school level, below AP. <strong>Expédition SVT</strong> is in French, for cinquième SVT (cycle 4): animal and plant nutrition, human diet, the body during exercise, earthquakes and volcanoes. Its questions include reading graphs and tables and the « Je vois que… Or je sais que… Donc… » reasoning.</p>
+      <p>Expédition SVT has no class link: its journey follows the chapters in order, and its Carnet offers short reviews of the chapters a student has reached.</p>
       <p>You can send students a ChemSweeper link that sets their topics and settings. Only these public values are read; nothing personal is ever put in or read from a link.</p>
       <div class="scroll"><table>
         <thead><tr><th scope="col">Setting</th><th scope="col">Values</th></tr></thead>
@@ -135,7 +144,7 @@
     <section id="questions" aria-labelledby="questions-h">
       <h2 id="questions-h">About the questions</h2>
       <div class="rule" aria-hidden="true"></div>
-      <p>The questions and notes were written with the help of AI tools and checked by automated tests. Both games check every question's format and look for duplicates. In ChemSweeper, the tests also check formulas, balanced equations and calculations. They have not yet been reviewed by a teacher. If something disagrees with your teacher or textbook, go with them.</p>
+      <p>The questions and notes were written with the help of AI tools and checked by automated tests. Each game's tests check every question's format and look for duplicates. In ChemSweeper, the tests also check formulas, balanced equations and calculations. They have not yet been reviewed by a teacher. If something disagrees with your teacher or textbook, go with them.</p>
       <p>Every ChemSweeper question has a "Report a problem" option underneath it. You can also <a href="https://github.com/NotThatKindOfDrLiz/cellitaire/issues/new/choose">report a mistake or suggest an idea on GitHub</a> (needs a free GitHub account).</p>
     </section>
 

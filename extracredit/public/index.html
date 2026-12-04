@@ -10,6 +10,9 @@
 <meta property="og:title" content="Extra Credit">
 <meta property="og:description" content="Classic games with quick study questions between moves.">
 <meta property="og:url" content="https://extracredit.games/">
+<link rel="alternate" hreflang="en" href="https://extracredit.games/">
+<link rel="alternate" hreflang="fr" href="https://extracredit.games/fr/">
+<link rel="alternate" hreflang="x-default" href="https://extracredit.games/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='31' y='44' text-anchor='middle' font-family='Arial' font-size='34' font-weight='900' fill='%23fff'%3EE%3C/text%3E%3Ctext x='52' y='24' text-anchor='middle' font-family='Arial' font-size='16' font-weight='900' fill='%23e05a2b'%3E+%3C/text%3E%3C/svg%3E">
 <style>
@@ -23,6 +26,10 @@
             --tile: #1d2125; --line: #f1f1f1; --accent: #ff7a45; --accent-text: #ff7a45; --chem: #7fd1c6; --cell: #f19cc1; --cell-bar: #d94f7c; --svt: #8fd18a; --svt-bar: #3d7a3a; }
   }
   * { box-sizing: border-box; }
+  main { position: relative; }
+  .lang { position: absolute; top: 18px; right: 22px; margin: 0; font-size: .85rem; font-weight: 700; color: var(--muted); }
+  .lang a { color: var(--ink); text-decoration: none; border-bottom: 2.5px solid var(--accent); }
+  .lang a:hover { color: var(--accent-text); }
   html { background: var(--paper); }
   body {
     margin: 0; color: var(--ink); line-height: 1.5;
@@ -68,6 +75,7 @@
 </head>
 <body>
 <main>
+  <nav class="lang" aria-label="Language / Langue"><span aria-current="page">English</span> · <a href="/fr/" hreflang="fr" lang="fr">Français</a></nav>
   <h1>Extra Credit<sup>+1</sup></h1>
   <p class="lede">Classic games with quick study questions between moves.</p>
 

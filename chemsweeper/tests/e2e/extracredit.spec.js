@@ -80,7 +80,7 @@ test('about: claims are attributed to the right game', async ({ page }) => {
 // Text drawn straight on the graph paper: axe can't judge contrast over a background image,
 // so compute it against both the paper and the grid-line colour, in both colour schemes.
 for (const scheme of ['light', 'dark']) {
-  for (const path of ['/', '/about/']) {
+  for (const path of ['/', '/about/', '/fr/', '/fr/a-propos/']) {
     test(`contrast on graph paper: ${path} ${scheme}`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: scheme });
       await page.setViewportSize({ width: 375, height: 800 });
@@ -91,7 +91,7 @@ for (const scheme of ['light', 'dark']) {
         const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
         const probe = (v) => { const d = document.createElement('div'); d.style.color = `var(${v})`; document.body.append(d); const c = rgb(getComputedStyle(d).color); d.remove(); return c; };
         const backs = [probe('--paper'), probe('--grid')];
-        const sel = 'h1, h1 sup, .lede, main > h2, .more, .adults h3, .adults p, .adults a, footer, footer a, article h2, article p, article li, article a';
+        const sel = '.lang a, .lang span, h1, h1 sup, .lede, main > h2, .more, .adults h3, .adults p, .adults a, footer, footer a, article h2, article p, article li, article a';
         const out = [];
         for (const el of document.querySelectorAll(sel)) {
           if (el.closest('.game, table, .example, .promises')) continue;
@@ -162,4 +162,85 @@ test('about: covers Expédition SVT accurately', async ({ page }) => {
   await expect(page.locator('#teachers')).toContainText('cinquième');
   await expect(page.locator('#story')).toContainText('Expédition SVT');
   await expect(page.locator('meta[name="description"]')).not.toHaveAttribute('content', /\(none\)/);
+});
+
+// ---------- French pages ----------
+const PAIRS = [['/', '/fr/'], ['/about/', '/fr/a-propos/']];
+
+test('language switch links each page to its counterpart, both ways', async ({ page }) => {
+  for (const [en, fr] of PAIRS) {
+    await page.goto(en);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+    await expect(page.locator('.lang a[hreflang="fr"]')).toHaveAttribute('href', fr);
+    await expect(page.locator('.lang [aria-current="page"]')).toHaveText('English');
+    await page.goto(fr);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
+    await expect(page.locator('.lang a[hreflang="en"]')).toHaveAttribute('href', en);
+    await expect(page.locator('.lang [aria-current="page"]')).toHaveText('Français');
+    for (const path of [en, fr]) {
+      await page.goto(path);
+      await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute('href', `https://extracredit.games${en}`);
+      await expect(page.locator('link[rel="alternate"][hreflang="fr"]')).toHaveAttribute('href', `https://extracredit.games${fr}`);
+      await expect(page.locator('link[rel="alternate"][hreflang="x-default"]')).toHaveAttribute('href', `https://extracredit.games${en}`);
+    }
+  }
+});
+
+test('fr home: French, three tiles, the English games are marked en anglais', async ({ page }) => {
+  await page.goto('/fr/');
+  await expect(page.getByText('Des jeux classiques avec de petites questions de révision entre deux coups.', { exact: true })).toBeVisible();
+  await expect(page.locator('.game')).toHaveCount(3);
+  await expect(page.locator('a.game[href="/chemsweeper/"]')).toContainText('en anglais');
+  await expect(page.locator('a.game[href="https://cellitaire.com/"]')).toContainText('en anglais');
+  await expect(page.locator('a.game[href="/expedition/"]')).not.toContainText('en anglais');
+  for (const id of ['how', 'teachers', 'story']) await expect(page.locator(`a[href="/fr/a-propos/#${id}"]`)).toHaveCount(1);
+  for (const badge of ['Sans pub', 'Sans abonnement', 'Sans compte', 'Aucune donnée personnelle']) await expect(page.getByText(badge, { exact: true })).toBeVisible();
+});
+
+test('fr about: the same sections, in the same order, as the English page', async ({ page }) => {
+  const ids = async (path) => { await page.goto(path); return page.locator('article section').evaluateAll(ss => ss.map(s => s.id)); };
+  const en = await ids('/about/');
+  expect(en.length).toBeGreaterThanOrEqual(6);
+  expect(await ids('/fr/a-propos/')).toEqual(en);
+  const count = async (path, sel) => { await page.goto(path); return page.locator(sel).count(); };
+  for (const sel of ['article li', 'article table tr', 'article a']) expect(await count('/fr/a-propos/', sel), sel).toBe(await count('/about/', sel));
+});
+
+test('fr about: privacy, AI note and back link in French', async ({ page }) => {
+  await page.goto('/fr/a-propos/');
+  const privacy = await page.locator('#privacy').innerText();
+  expect(privacy).toMatch(/jamais d.informations personnelles/);
+  expect(privacy).toMatch(/cookies/);
+  expect(privacy).toMatch(/combien de fois les pages sont visitées/);
+  await expect(page.locator('#questions')).toContainText('pas encore été relues par un enseignant');
+  await expect(page.locator('a[href="/fr/"]').first()).toBeVisible();
+  expect(await page.locator('main').innerText()).not.toMatch(/ [:;!?»]/); // French spacing uses narrow no-break spaces
+});
+
+test('fr pages: axe light and dark, and phone layout', async ({ page }) => {
+  for (const path of ['/fr/', '/fr/a-propos/']) {
+    await page.goto(path);
+    expect(await axe(page), path).toEqual([]);
+    await page.emulateMedia({ colorScheme: 'dark' });
+    expect(await axe(page), `${path} dark`).toEqual([]);
+    await page.emulateMedia({ colorScheme: 'light' });
+    await page.setViewportSize({ width: 375, height: 740 });
+    await page.goto(path);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(375);
+    await page.setViewportSize({ width: 1280, height: 800 });
+  }
+});
+
+test('fr home: adult links line up', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name.startsWith('mobile'), 'columns stack on phones');
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/fr/');
+  const ys = await page.locator('.adults a').evaluateAll(as => as.map(a => a.getBoundingClientRect().y));
+  expect(Math.max(...ys) - Math.min(...ys)).toBeLessThanOrEqual(2);
+});
+
+test('about: wording fixes (one "and", three games checked)', async ({ page }) => {
+  await page.goto('/about/');
+  await expect(page.locator('meta[name="description"]')).not.toHaveAttribute('content', /and and/);
+  await expect(page.locator('#questions')).not.toContainText('Both games');
 });

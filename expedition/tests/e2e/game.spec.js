@@ -299,3 +299,10 @@ test('privacy wording: aucune donnée personnelle, and visit counts are disclose
   expect(about).toMatch(/cookie/i);
   expect(about).toMatch(/combien de fois les pages sont visitées/);
 });
+
+test('links back to Extra Credit go to the French home page', async ({ page }) => {
+  await fresh(page);
+  await expect(page.locator('.foot a')).toHaveAttribute('href', 'https://extracredit.games/fr/');
+  await page.getByRole('button', { name: 'À propos' }).click();
+  await expect(page.locator('#info a', { hasText: 'Extra Credit' })).toHaveAttribute('href', 'https://extracredit.games/fr/');
+});
