@@ -1,0 +1,1766 @@
+{
+  "module": "formulas",
+  "questions": [
+    {
+      "id": "nom-001",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.symbol-vs-formula",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Check the capital letters carefully. Which of these formulas is a compound, made of more than one element?",
+      "choices": [
+        {
+          "text": "[[CO]]"
+        },
+        {
+          "text": "[[Co]]",
+          "why": "Co, with a lower-case o, is the symbol for one element: cobalt. A capital letter starts each new element symbol."
+        },
+        {
+          "text": "[[N]]",
+          "why": "N is the symbol for a single element, nitrogen."
+        },
+        {
+          "text": "[[O2]]",
+          "why": "O2 contains two atoms, but both are oxygen. A molecule made of only one kind of atom is still an element."
+        }
+      ],
+      "answer": 0,
+      "explanation": "[[CO]] contains two different elements (carbon and oxygen) chemically combined, so it is a compound: carbon monoxide. [[Co]] is the element cobalt.",
+      "misconceptions": [
+        "capitalisation-irrelevant"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-002",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.symbol-vs-formula",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: [[Cl2]] is a compound because each molecule contains two atoms.",
+      "answer": false,
+      "explanation": "Both atoms in [[Cl2]] are chlorine atoms. A substance made of only one element is an element, even when its atoms are joined in molecules.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-003",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.symbol-vs-formula",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which is the correctly written symbol for magnesium?",
+      "choices": [
+        {
+          "text": "mg",
+          "why": "Symbols always begin with a capital letter. 'mg' is the abbreviation for milligram, a unit."
+        },
+        {
+          "text": "Mg"
+        },
+        {
+          "text": "Ma",
+          "why": "Magnesium's symbol is Mg. Symbols have to be learned or looked up; they are not always the first two letters of the name."
+        },
+        {
+          "text": "MG",
+          "why": "Only the first letter of a symbol is a capital. MG would read as two separate symbols, M and G, which are not elements."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Element symbols start with a capital letter, and any second letter is lower case. Magnesium is Mg.",
+      "misconceptions": [
+        "capitalisation-irrelevant"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-periodic-table"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-004",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.count-atoms",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "How many oxygen atoms are shown in one formula unit of calcium nitrate, [[Ca(NO3)2]]?",
+      "answer": 6,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "The subscript 2 after the bracket multiplies everything inside it: 2 × 3 = 6 oxygen atoms.",
+      "misconceptions": [
+        "brackets-optional"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-005",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.count-atoms",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "How many atoms in total are shown in one formula unit of ammonium sulfate, [[(NH4)2SO4]]?",
+      "answer": 15,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "(NH4)2 gives 2 N and 8 H; SO4 gives 1 S and 4 O. Total = 2 + 8 + 1 + 4 = 15 atoms.",
+      "misconceptions": [
+        "brackets-optional"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-006",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.count-atoms",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "How many hydrogen atoms are represented by [[3Ca(OH)2]]?",
+      "answer": 6,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "Each [[Ca(OH)2]] contains 2 H atoms (the 2 multiplies OH). The coefficient 3 means three formula units: 3 × 2 = 6 H atoms.",
+      "misconceptions": [
+        "subscript-coefficient-same",
+        "brackets-optional"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-007",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.count-atoms",
+      "level": 3,
+      "type": "numeric",
+      "prompt": "How many oxygen atoms are represented by [[2Al2(SO4)3]]?",
+      "answer": 24,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "One [[Al2(SO4)3]] has 3 × 4 = 12 O atoms. The coefficient 2 doubles this: 2 × 12 = 24 O atoms.",
+      "misconceptions": [
+        "subscript-coefficient-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-008",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.subscript-coefficient",
+      "level": 2,
+      "type": "mc",
+      "prompt": "In [[3H2O]], what does the 3 tell you?",
+      "choices": [
+        {
+          "text": "The water has a charge of 3+.",
+          "why": "Charges are written as superscripts, after the formula. A number in front of a formula is a coefficient."
+        },
+        {
+          "text": "There are three water molecules."
+        },
+        {
+          "text": "Each water molecule contains three hydrogen atoms.",
+          "why": "The number of hydrogen atoms in each molecule is the subscript 2 written after H. The 3 in front is a coefficient that counts whole molecules."
+        },
+        {
+          "text": "Each water molecule contains three oxygen atoms.",
+          "why": "A coefficient multiplies the whole formula; it does not change what is inside one molecule. Each H2O still has one O atom."
+        }
+      ],
+      "answer": 1,
+      "explanation": "A coefficient (the large number in front) counts formula units or molecules, so [[3H2O]] means three molecules of water, containing 6 H atoms and 3 O atoms in total.",
+      "misconceptions": [
+        "subscript-coefficient-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-009",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.subscript-coefficient",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: [[H2O2]] is still water, just with an extra oxygen atom added.",
+      "answer": false,
+      "explanation": "Changing a subscript changes the substance. [[H2O2]] is hydrogen peroxide, which has different properties from water ([[H2O]]).",
+      "misconceptions": [
+        "subscript-coefficient-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-010",
+      "v": 1,
+      "module": "formulas",
+      "topic": "symbols-formulas",
+      "objective": "nom.count-atoms",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student writes the formula of calcium hydroxide as [[CaOH2]]. What is wrong with it?",
+      "choices": [
+        {
+          "text": "Nothing; [[CaOH2]] and [[Ca(OH)2]] mean the same thing.",
+          "why": "A subscript applies only to the symbol (or bracket) immediately before it. Brackets are needed to show that the whole OH group is doubled."
+        },
+        {
+          "text": "It should be [[Ca2OH]], because calcium has a 2+ charge.",
+          "why": "The charge on an ion is not written as its own subscript. Ca2+ needs two OH- ions to balance, so it is the hydroxide that appears twice."
+        },
+        {
+          "text": "Without brackets, the 2 applies only to H, so the formula shows one O atom instead of two OH groups."
+        },
+        {
+          "text": "The hydroxide should be written first: [[(OH)2Ca]].",
+          "why": "By convention the positive ion (cation) is written first in an ionic formula, so calcium comes first."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Calcium hydroxide contains one [[Ca^2+]] ion for every two [[OH^-]] ions. To show two whole OH groups the formula needs brackets: [[Ca(OH)2]].",
+      "misconceptions": [
+        "brackets-optional",
+        "polyatomic-ion-splits"
+      ],
+      "criteria": [
+        "A",
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-011",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.charge-from-group",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the charge on the ion formed by magnesium, a Group 2 metal?",
+      "choices": [
+        {
+          "text": "2-",
+          "why": "Metals lose electrons when they form ions. Losing negative electrons leaves a positive ion."
+        },
+        {
+          "text": "2+"
+        },
+        {
+          "text": "1+",
+          "why": "Group 1 metals form 1+ ions. Group 2 metals lose two outer electrons, giving 2+."
+        },
+        {
+          "text": "6-",
+          "why": "Magnesium has two outer electrons. Losing two is far easier than gaining six, so it forms Mg2+."
+        }
+      ],
+      "answer": 1,
+      "periodicTable": "allowed",
+      "explanation": "Magnesium atoms lose their two outer-shell electrons to form [[Mg^2+]]. For metals in Groups 1, 2 and 13, the ion charge usually matches the number of outer electrons.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-012",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.charge-from-group",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which ion does oxygen (Group 16) form in ionic compounds such as magnesium oxide?",
+      "choices": [
+        {
+          "text": "[[O^-]]",
+          "why": "One extra electron is not enough to fill oxygen's outer shell; it needs two, giving a 2- charge."
+        },
+        {
+          "text": "[[O^2+]]",
+          "why": "Non-metals such as oxygen gain electrons to form ions. Gaining electrons gives a negative charge."
+        },
+        {
+          "text": "[[O^6+]]",
+          "why": "Oxygen has six outer electrons. Gaining two to fill its outer shell is much easier than losing six, so oxygen forms a negative ion."
+        },
+        {
+          "text": "[[O^2-]]"
+        }
+      ],
+      "answer": 3,
+      "periodicTable": "allowed",
+      "explanation": "Oxygen gains two electrons to complete its outer shell, forming the oxide ion [[O^2-]]. For Groups 15-17 the charge is the group number minus 18.",
+      "misconceptions": [
+        "nonmetal-charge-equals-group"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-013",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.charge-from-group",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Aluminium is in Group 13. Which ion does it form?",
+      "choices": [
+        {
+          "text": "[[Al^3-]]",
+          "why": "Aluminium is a metal, so it loses electrons. Losing electrons gives a positive ion."
+        },
+        {
+          "text": "[[Al^+]]",
+          "why": "Aluminium has three outer electrons and loses all three, giving 3+, not 1+."
+        },
+        {
+          "text": "[[Al^3+]]"
+        },
+        {
+          "text": "[[Al^5-]]",
+          "why": "Gaining five electrons would be very unfavourable. Aluminium loses its three outer electrons instead."
+        }
+      ],
+      "answer": 2,
+      "periodicTable": "allowed",
+      "explanation": "Aluminium atoms have three outer-shell electrons and lose them to form [[Al^3+]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "openstax-chem2e-ch7"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-014",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.charge-from-group",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: nitrogen (Group 15) forms the nitride ion [[N^3-]] in ionic compounds such as magnesium nitride.",
+      "answer": true,
+      "periodicTable": "allowed",
+      "explanation": "Nitrogen has five outer electrons and gains three to complete its outer shell, giving [[N^3-]] (15 - 18 = -3).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-015",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.polyatomic-ions",
+      "level": 2,
+      "type": "multi",
+      "prompt": "Select all the ions that have a 1- charge.",
+      "choices": [
+        {
+          "text": "hydrogencarbonate"
+        },
+        {
+          "text": "ammonium",
+          "why": "Ammonium, [[NH4^+]], is a positive ion. It is the only common polyatomic cation."
+        },
+        {
+          "text": "hydroxide"
+        },
+        {
+          "text": "nitrate"
+        },
+        {
+          "text": "sulfate",
+          "why": "Sulfate is [[SO4^2-]]; its charge is 2-."
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Hydroxide [[OH^-]], nitrate [[NO3^-]] and hydrogencarbonate [[HCO3^-]] each carry a 1- charge. Sulfate is [[SO4^2-]] and ammonium is [[NH4^+]].",
+      "misconceptions": [
+        "polyatomic-ion-splits"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-016",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.polyatomic-ions",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the formula of the sulfate ion?",
+      "choices": [
+        {
+          "text": "[[SO4^-]]",
+          "why": "Sulfate has four oxygen atoms but its charge is 2-, not 1-."
+        },
+        {
+          "text": "[[SO4^2-]]"
+        },
+        {
+          "text": "[[SO3^2-]]",
+          "why": "SO3 2- is the sulfite ion, which has one fewer oxygen atom than sulfate."
+        },
+        {
+          "text": "[[S^2-]]",
+          "why": "S2- is the sulfide ion: a single sulfur atom with no oxygen. The -ate ending signals that oxygen is present."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Sulfate is [[SO4^2-]]: one sulfur atom and four oxygen atoms carrying an overall 2- charge.",
+      "misconceptions": [
+        "ide-ate-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-017",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.polyatomic-ions",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the formula of the ammonium ion?",
+      "choices": [
+        {
+          "text": "[[NH4^-]]",
+          "why": "Ammonium is positive. It forms when ammonia gains a hydrogen ion (H+)."
+        },
+        {
+          "text": "[[NH4^+]]"
+        },
+        {
+          "text": "[[NH3]]",
+          "why": "NH3 is ammonia, a neutral molecule. Ammonium has one more hydrogen and a positive charge."
+        },
+        {
+          "text": "[[N^3-]]",
+          "why": "N3- is the nitride ion, a single nitrogen atom. Ammonium contains hydrogen as well."
+        }
+      ],
+      "answer": 1,
+      "explanation": "The ammonium ion is [[NH4^+]]. It behaves like a metal ion in salts such as ammonium chloride, [[NH4Cl]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-018",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.polyatomic-ions",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Which formula represents the phosphate ion?",
+      "choices": [
+        {
+          "text": "[[PO4^3-]]"
+        },
+        {
+          "text": "[[PO3^3-]]",
+          "why": "PO3 3- is phosphite, which has one fewer oxygen atom than phosphate."
+        },
+        {
+          "text": "[[P^3-]]",
+          "why": "P3- is the phosphide ion, a single phosphorus atom with no oxygen."
+        },
+        {
+          "text": "[[PO4^2-]]",
+          "why": "Phosphate has four oxygen atoms, but its charge is 3-, not 2-."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Phosphate is [[PO4^3-]]. Its 3- charge means it combines with [[Ca^2+]] in the ratio 3:2, giving calcium phosphate, [[Ca3(PO4)2]].",
+      "misconceptions": [
+        "ide-ate-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-019",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.ion-naming",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the name of the ion [[Cl^-]]?",
+      "choices": [
+        {
+          "text": "chlorine",
+          "why": "Chlorine is the element (Cl2 molecules). When it forms a simple negative ion the ending changes to -ide."
+        },
+        {
+          "text": "chlorate",
+          "why": "The -ate ending is for ions that contain oxygen, such as chlorate, ClO3-. Cl- contains no oxygen."
+        },
+        {
+          "text": "chloride"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Simple negative ions take the ending -ide: [[Cl^-]] is chloride, [[O^2-]] is oxide and [[S^2-]] is sulfide.",
+      "misconceptions": [
+        "ide-ate-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-020",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ion-charges",
+      "objective": "nom.charge-from-group",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Element X is in Group 1 and element Y is in Group 16. What is the formula of the ionic compound they form? (X and Y are placeholder letters, not real symbols.)",
+      "choices": [
+        {
+          "text": "XY",
+          "why": "X forms X+ and Y forms Y2-. One X+ cannot balance a 2- charge; two are needed."
+        },
+        {
+          "text": "XY_{2}",
+          "why": "This has more of the negative ion than the positive ion. With charges +1 and -2, you need two X for every one Y."
+        },
+        {
+          "text": "X_{6}Y",
+          "why": "Group 16 elements form 2- ions, not 6- ions (16 - 18 = -2)."
+        },
+        {
+          "text": "X_{2}Y"
+        }
+      ],
+      "answer": 3,
+      "periodicTable": "allowed",
+      "explanation": "X forms X^{+} ions and Y forms Y^{2-} ions. Two X^{+} balance one Y^{2-}, so the formula is X_{2}Y, like sodium oxide, [[Na2O]].",
+      "misconceptions": [
+        "nonmetal-charge-equals-group"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-021",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.balance-charge",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the formula of magnesium oxide?",
+      "choices": [
+        {
+          "text": "[[MgO]]"
+        },
+        {
+          "text": "[[Mg2O]]",
+          "why": "Two Mg2+ ions would give 4+, but one O2- is only 2-."
+        },
+        {
+          "text": "[[Mg2O2]]",
+          "why": "Crossing over the charges gives 2:2, but ionic formulas show the simplest ratio, so this simplifies to 1:1."
+        },
+        {
+          "text": "[[MgO2]]",
+          "why": "Two O2- ions would give 4-, which one Mg2+ cannot balance."
+        }
+      ],
+      "answer": 0,
+      "explanation": "[[Mg^2+]] and [[O^2-]] have charges of equal size, so they combine 1:1. The formula is [[MgO]], in its simplest ratio.",
+      "misconceptions": [
+        "formula-not-simplified"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-022",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.balance-charge",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the formula of aluminium oxide?",
+      "choices": [
+        {
+          "text": "[[AlO]]",
+          "why": "Al3+ and O2- have different charges, so a 1:1 ratio leaves an overall charge of 1+."
+        },
+        {
+          "text": "[[Al2O3]]"
+        },
+        {
+          "text": "[[Al3O2]]",
+          "why": "This swaps the numbers. Three Al3+ (9+) and two O2- (4-) do not balance."
+        },
+        {
+          "text": "[[AlO3]]",
+          "why": "One Al3+ (3+) and three O2- (6-) do not balance."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Two [[Al^3+]] give 6+ and three [[O^2-]] give 6-, so the formula is [[Al2O3]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-023",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.brackets",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the formula of calcium hydroxide?",
+      "choices": [
+        {
+          "text": "[[Ca2OH]]",
+          "why": "This has two Ca2+ (4+) for one OH- (1-), which does not balance."
+        },
+        {
+          "text": "[[CaOH2]]",
+          "why": "Without brackets the 2 only multiplies H. Brackets are needed to show two complete OH- ions."
+        },
+        {
+          "text": "[[Ca(OH)2]]"
+        },
+        {
+          "text": "[[CaOH]]",
+          "why": "Ca2+ needs two OH- ions to balance its 2+ charge."
+        }
+      ],
+      "answer": 2,
+      "explanation": "[[Ca^2+]] needs two [[OH^-]] ions. Because hydroxide is a polyatomic ion, it goes in brackets: [[Ca(OH)2]].",
+      "misconceptions": [
+        "brackets-optional"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-024",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.brackets",
+      "level": 3,
+      "type": "mc",
+      "prompt": "What is the formula of ammonium sulfate?",
+      "choices": [
+        {
+          "text": "[[(NH4)2SO4]]"
+        },
+        {
+          "text": "[[NH4(SO4)2]]",
+          "why": "This has two sulfate ions (4-) and only one ammonium (1+), so the charges do not balance."
+        },
+        {
+          "text": "[[(NH4)2S]]",
+          "why": "S on its own is the sulfide ion. Sulfate is SO4 2-."
+        },
+        {
+          "text": "[[NH4SO4]]",
+          "why": "One NH4+ (1+) cannot balance one SO4 2- (2-). Two ammonium ions are needed."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Two [[NH4^+]] ions balance one [[SO4^2-]] ion. Ammonium is in brackets because there are two of the whole ion: [[(NH4)2SO4]].",
+      "misconceptions": [
+        "brackets-optional",
+        "ide-ate-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-025",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.brackets",
+      "level": 3,
+      "type": "mc",
+      "prompt": "What is the formula of aluminium sulfate?",
+      "choices": [
+        {
+          "text": "[[Al3(SO4)2]]",
+          "why": "Three Al3+ (9+) and two SO4 2- (4-) do not balance; the numbers are swapped."
+        },
+        {
+          "text": "[[AlSO4]]",
+          "why": "Al3+ (3+) and SO4 2- (2-) do not balance 1:1."
+        },
+        {
+          "text": "[[Al2(SO3)3]]",
+          "why": "SO3 2- is sulfite. Sulfate always has four oxygen atoms."
+        },
+        {
+          "text": "[[Al2(SO4)3]]"
+        }
+      ],
+      "answer": 3,
+      "explanation": "The lowest common multiple of 3 and 2 is 6: two [[Al^3+]] (6+) balance three [[SO4^2-]] (6-), giving [[Al2(SO4)3]].",
+      "misconceptions": [
+        "polyatomic-ion-splits"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-026",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.formula-from-name",
+      "level": 3,
+      "type": "mc",
+      "prompt": "What is the formula of iron(III) chloride?",
+      "choices": [
+        {
+          "text": "[[FeCl3]]"
+        },
+        {
+          "text": "[[Fe3Cl]]",
+          "why": "The (III) is the charge on each iron ion, not the number of iron atoms."
+        },
+        {
+          "text": "[[Fe3Cl3]]",
+          "why": "The (III) does not tell you how many iron atoms there are, and ionic formulas are written in their simplest ratio."
+        },
+        {
+          "text": "[[FeCl2]]",
+          "why": "FeCl2 contains Fe2+, so it is iron(II) chloride."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Iron(III) means [[Fe^3+]]. Three [[Cl^-]] ions balance it, so the formula is [[FeCl3]].",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-027",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.formula-from-name",
+      "level": 3,
+      "type": "mc",
+      "prompt": "What is the formula of copper(II) nitrate?",
+      "choices": [
+        {
+          "text": "[[Cu(NO3)2]]"
+        },
+        {
+          "text": "[[CuNO3]]",
+          "why": "This contains Cu+, so it would be copper(I) nitrate. Copper(II) is Cu2+."
+        },
+        {
+          "text": "[[Cu(NO2)2]]",
+          "why": "NO2- is nitrite. Nitrate is NO3-."
+        },
+        {
+          "text": "[[Cu2NO3]]",
+          "why": "The (II) is the charge on copper, not the number of copper ions."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Copper(II) is [[Cu^2+]], which needs two [[NO3^-]] ions: [[Cu(NO3)2]].",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-028",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.brackets",
+      "level": 3,
+      "type": "multi",
+      "prompt": "For which compounds does the correct formula need brackets?",
+      "choices": [
+        {
+          "text": "potassium hydroxide",
+          "why": "KOH contains one of each ion, so no brackets are needed."
+        },
+        {
+          "text": "ammonium phosphate"
+        },
+        {
+          "text": "sodium sulfate",
+          "why": "Na2SO4 has two Na+ ions but only one sulfate, and sodium is a single-atom ion, so no brackets are needed."
+        },
+        {
+          "text": "calcium carbonate",
+          "why": "CaCO3 contains one of each ion, so no brackets are needed."
+        },
+        {
+          "text": "magnesium nitrate"
+        }
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Brackets are needed only when there is more than one of a polyatomic ion: [[Mg(NO3)2]] and [[(NH4)3PO4]]. [[Na2SO4]], [[CaCO3]] and [[KOH]] need none.",
+      "misconceptions": [
+        "brackets-optional"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-029",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.balance-charge",
+      "level": 4,
+      "type": "order",
+      "prompt": "Put these steps in order to work out the formula of aluminium sulfate.",
+      "steps": [
+        "Write the ions with their charges: [[Al^3+]] and [[SO4^2-]].",
+        "Find the lowest common multiple of the charge sizes: 6.",
+        "Work out how many of each ion give 6+ and 6-: two [[Al^3+]] and three [[SO4^2-]].",
+        "Write the formula, putting the polyatomic ion in brackets: [[Al2(SO4)3]]."
+      ],
+      "explanation": "Balancing charge always starts from the ions and their charges. The total positive charge must equal the total negative charge, and polyatomic ions stay intact inside brackets.",
+      "misconceptions": [
+        "polyatomic-ion-splits"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-030",
+      "v": 1,
+      "module": "formulas",
+      "topic": "ionic-formulas",
+      "objective": "nom.balance-charge",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A metal M forms an oxide with the formula M_{2}O_{3}. Assuming M has the same charge in all its compounds, what is the formula of its chloride? (M is a placeholder letter, not a real symbol.)",
+      "choices": [
+        {
+          "text": "M_{3}Cl",
+          "why": "This would need each M to be 1/3+, which is not possible."
+        },
+        {
+          "text": "M_{2}Cl_{3}",
+          "why": "The subscripts in M2O3 came from balancing M with O2-. Chloride has a different charge (1-), so the ratio changes."
+        },
+        {
+          "text": "MCl_{2}",
+          "why": "From M2O3, the two M ions balance 6-, so each M is 3+. Two Cl- would only balance 2+."
+        },
+        {
+          "text": "MCl_{3}"
+        }
+      ],
+      "answer": 3,
+      "explanation": "In M_{2}O_{3}, three [[O^2-]] give 6-, so two M ions are 6+ and each is M^{3+}. M^{3+} combines with three [[Cl^-]]: MCl_{3} (aluminium behaves like this: [[Al2O3]] and [[AlCl3]]).",
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-031",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.name-binary-ionic",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the name of [[KBr]]?",
+      "choices": [
+        {
+          "text": "monopotassium monobromide",
+          "why": "Prefixes are used for covalent compounds. Ionic names do not use them because the charges fix the ratio."
+        },
+        {
+          "text": "potassium bromate",
+          "why": "-ate names are for ions containing oxygen. KBr has no oxygen."
+        },
+        {
+          "text": "potassium bromine",
+          "why": "Bromine is the element. In a compound, the simple negative ion takes the ending -ide."
+        },
+        {
+          "text": "potassium bromide"
+        }
+      ],
+      "answer": 3,
+      "explanation": "The metal ion keeps its element name and the non-metal ion ends in -ide: [[KBr]] is potassium bromide.",
+      "misconceptions": [
+        "prefixes-for-ionic",
+        "ide-ate-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-032",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.name-polyatomic-compound",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the name of [[Na2CO3]]?",
+      "choices": [
+        {
+          "text": "disodium carbonate",
+          "why": "Ionic compound names do not use prefixes. The charges (Na+ and CO3 2-) already fix the 2:1 ratio."
+        },
+        {
+          "text": "sodium carbonate"
+        },
+        {
+          "text": "sodium carbide",
+          "why": "Carbide is a simple ion of carbon. CO3 2- contains oxygen and is called carbonate."
+        },
+        {
+          "text": "sodium hydrogencarbonate",
+          "why": "Sodium hydrogencarbonate is NaHCO3, which contains hydrogen."
+        }
+      ],
+      "answer": 1,
+      "explanation": "[[Na2CO3]] contains [[Na^+]] and [[CO3^2-]] ions, so it is sodium carbonate.",
+      "misconceptions": [
+        "prefixes-for-ionic",
+        "ide-ate-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-033",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.name-polyatomic-compound",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the name of [[Mg(OH)2]]?",
+      "choices": [
+        {
+          "text": "magnesium dihydroxide",
+          "why": "Ionic names do not use prefixes. Mg2+ always needs two OH-, so 'di' adds no information."
+        },
+        {
+          "text": "magnesium oxide",
+          "why": "Magnesium oxide is MgO, made of O2- ions. Mg(OH)2 contains hydroxide ions, OH-."
+        },
+        {
+          "text": "magnesium hydroxide"
+        }
+      ],
+      "answer": 2,
+      "explanation": "[[Mg(OH)2]] contains [[Mg^2+]] and [[OH^-]] ions, so it is magnesium hydroxide.",
+      "misconceptions": [
+        "prefixes-for-ionic"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-034",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.roman-numerals",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the name of [[FeO]]?",
+      "choices": [
+        {
+          "text": "iron(I) oxide",
+          "why": "The Roman numeral gives the charge, not the number of iron atoms. Oxide is O2-, so Fe must be 2+."
+        },
+        {
+          "text": "iron(III) oxide",
+          "why": "Iron(III) oxide is Fe2O3. In FeO, one Fe balances one O2-, so Fe is 2+."
+        },
+        {
+          "text": "iron oxide",
+          "why": "Iron can form Fe2+ or Fe3+, so the name must say which one. Otherwise FeO and Fe2O3 would have the same name."
+        },
+        {
+          "text": "iron(II) oxide"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Oxide is [[O^2-]], so in [[FeO]] the iron must be [[Fe^2+]]. Iron has more than one common charge, so the name includes (II): iron(II) oxide.",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-035",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.roman-numerals",
+      "level": 3,
+      "type": "mc",
+      "prompt": "What is the name of [[Fe2O3]]?",
+      "choices": [
+        {
+          "text": "iron(VI) oxide",
+          "why": "The total positive charge is 6+, but it is shared between two iron ions, so each one is 3+."
+        },
+        {
+          "text": "iron(II) oxide",
+          "why": "The subscript 2 is the number of Fe ions, not their charge. Three O2- give 6-, shared between two Fe, so each is 3+."
+        },
+        {
+          "text": "iron(III) oxide"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Three [[O^2-]] give 6-. Two iron ions must give 6+, so each is [[Fe^3+]]: iron(III) oxide.",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-036",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.roman-numerals",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: the (III) in 'iron(III) chloride' means the formula contains three iron atoms.",
+      "answer": false,
+      "explanation": "The Roman numeral is the charge on the iron ion. Iron(III) chloride is [[FeCl3]], with one [[Fe^3+]] for every three [[Cl^-]].",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-037",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.roman-numerals",
+      "level": 3,
+      "type": "tf",
+      "prompt": "True or false: in [[Cu2O]] copper has a 2+ charge, so the compound is copper(II) oxide.",
+      "answer": false,
+      "explanation": "Two copper ions balance one [[O^2-]], so each copper ion is [[Cu^+]]. [[Cu2O]] is copper(I) oxide; copper(II) oxide is [[CuO]].",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-038",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.name-binary-ionic",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: sodium sulfide and sodium sulfate are two different compounds.",
+      "answer": true,
+      "explanation": "Sodium sulfide is [[Na2S]] (contains [[S^2-]]). Sodium sulfate is [[Na2SO4]] (contains [[SO4^2-]]). The -ide and -ate endings name different ions.",
+      "misconceptions": [
+        "ide-ate-same"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-039",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-ionic",
+      "objective": "nom.roman-numerals",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these steps in order to name the compound [[CuCl2]].",
+      "steps": [
+        "Identify the ions: a copper ion and chloride ions, [[Cl^-]].",
+        "Find the total negative charge: 2 × (1-) = 2-.",
+        "Deduce the charge on copper needed to balance it: [[Cu^2+]].",
+        "Write the name with the charge as a Roman numeral: copper(II) chloride."
+      ],
+      "explanation": "For metals with more than one possible charge, use the known charge of the negative ion to work out the metal's charge, then show it as a Roman numeral.",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-040",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-covalent",
+      "objective": "nom.covalent-prefixes",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What is the name of [[CO2]]?",
+      "choices": [
+        {
+          "text": "carbonate",
+          "why": "Carbonate is the ion CO3 2-. CO2 is a neutral molecule."
+        },
+        {
+          "text": "monocarbon dioxide",
+          "why": "The prefix mono- is left off the first element, so CO2 is carbon dioxide."
+        },
+        {
+          "text": "carbon dioxide"
+        },
+        {
+          "text": "carbon oxide",
+          "why": "Carbon and oxygen form more than one compound (CO and CO2), so the name needs prefixes to say which."
+        }
+      ],
+      "answer": 2,
+      "explanation": "[[CO2]] is a covalent molecule with one C and two O atoms. Prefixes show the numbers, and mono- is dropped for the first element: carbon dioxide.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-041",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-covalent",
+      "objective": "nom.covalent-prefixes",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the name of [[N2O4]]?",
+      "choices": [
+        {
+          "text": "nitrogen oxide",
+          "why": "Nitrogen forms several oxides (NO, NO2, N2O, N2O4...). The name must state the number of each atom."
+        },
+        {
+          "text": "dinitrogen dioxide",
+          "why": "The subscript on O is 4, so the prefix is tetra-, not di-."
+        },
+        {
+          "text": "dinitrogen tetroxide"
+        },
+        {
+          "text": "nitrate",
+          "why": "Nitrate is the ion NO3-. N2O4 is a neutral covalent molecule."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Two N atoms give di- and four O atoms give tetra-: dinitrogen tetroxide. (IUPAC also writes it as dinitrogen tetraoxide; both refer to [[N2O4]].)",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-042",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-covalent",
+      "objective": "nom.covalent-formula-from-name",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What is the formula of sulfur trioxide?",
+      "choices": [
+        {
+          "text": "[[SO3]]"
+        },
+        {
+          "text": "[[SO2]]",
+          "why": "SO2 is sulfur dioxide. Tri- means three."
+        },
+        {
+          "text": "[[S3O]]",
+          "why": "The prefix tri- is attached to oxide, so it is oxygen that has three atoms."
+        },
+        {
+          "text": "[[SO3^2-]]",
+          "why": "SO3 2- is the sulfite ion. Sulfur trioxide is a neutral molecule with no charge."
+        }
+      ],
+      "answer": 0,
+      "explanation": "No prefix on sulfur means one S atom; trioxide means three O atoms: [[SO3]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-043",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-covalent",
+      "objective": "nom.ionic-vs-covalent-naming",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Which compound should be named using prefixes such as mono-, di- and tri-?",
+      "choices": [
+        {
+          "text": "[[SO2]]"
+        },
+        {
+          "text": "[[Na2O]]",
+          "why": "Na2O is ionic. Its name is sodium oxide; the charges already fix the 2:1 ratio."
+        },
+        {
+          "text": "[[K2SO4]]",
+          "why": "K2SO4 is ionic, containing K+ and SO4 2-. It is potassium sulfate."
+        },
+        {
+          "text": "[[MgCl2]]",
+          "why": "MgCl2 is ionic (a metal with a non-metal). Its name is magnesium chloride, without prefixes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Prefixes are used for binary compounds of two non-metals, which are covalent. [[SO2]] is sulfur dioxide.",
+      "misconceptions": [
+        "prefixes-for-ionic"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-044",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-covalent",
+      "objective": "nom.ionic-vs-covalent-naming",
+      "level": 4,
+      "type": "multi",
+      "prompt": "Select every formula that is matched with its correct name.",
+      "choices": [
+        {
+          "text": "[[CaCl2]]: calcium dichloride",
+          "why": "CaCl2 is ionic, so no prefixes are used: calcium chloride."
+        },
+        {
+          "text": "[[CO]]: carbon monoxide"
+        },
+        {
+          "text": "[[K2O]]: potassium oxide"
+        },
+        {
+          "text": "[[NO2]]: dinitrogen oxide",
+          "why": "NO2 has one N and two O: nitrogen dioxide. Dinitrogen oxide would be N2O."
+        },
+        {
+          "text": "[[SO2]]: sulfur dioxide"
+        }
+      ],
+      "answer": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Covalent binary compounds use prefixes ([[CO]] carbon monoxide, [[SO2]] sulfur dioxide). Ionic compounds do not ([[K2O]] potassium oxide, [[CaCl2]] calcium chloride).",
+      "misconceptions": [
+        "prefixes-for-ionic"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-045",
+      "v": 1,
+      "module": "formulas",
+      "topic": "naming-covalent",
+      "objective": "nom.ionic-vs-covalent-naming",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Why do we say 'calcium chloride' (no prefix) but 'carbon dioxide' (with a prefix)?",
+      "choices": [
+        {
+          "text": "Prefixes are only used when oxygen is in the compound.",
+          "why": "Prefixes are used for many covalent compounds without oxygen, such as nitrogen trichloride (NCl3)."
+        },
+        {
+          "text": "Chlorine atoms always come in pairs, so 'di' is understood.",
+          "why": "Chlorine is diatomic as an element (Cl2), but in calcium chloride it is present as separate Cl- ions. The 1:2 ratio comes from the charges."
+        },
+        {
+          "text": "Calcium chloride is ionic, and the fixed ion charges ([[Ca^2+]], [[Cl^-]]) decide the ratio. Carbon and oxygen form covalent molecules in more than one ratio, so the prefix is needed to show which one."
+        },
+        {
+          "text": "Covalent compounds always contain more atoms than ionic compounds.",
+          "why": "The number of atoms is not the reason. Prefixes are needed because two non-metals can combine in several ratios that charges cannot predict."
+        }
+      ],
+      "answer": 2,
+      "explanation": "For ionic compounds the charges fix a single ratio, so the name needs no numbers. Two non-metals can combine in different ratios (for example [[CO]] and [[CO2]]), so covalent names state the numbers with prefixes.",
+      "misconceptions": [
+        "prefixes-for-ionic"
+      ],
+      "criteria": [
+        "A",
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch2",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-046",
+      "v": 1,
+      "module": "formulas",
+      "topic": "oxidation-states",
+      "objective": "nom.assign-oxidation-state",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: the oxidation state of an uncombined element, such as the oxygen in [[O2]] or the iron in [[Fe]], is 0.",
+      "answer": true,
+      "explanation": "Atoms in an element are bonded only to identical atoms (or to nothing), so no electrons are transferred or unequally shared. Their oxidation state is 0.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-047",
+      "v": 1,
+      "module": "formulas",
+      "topic": "oxidation-states",
+      "objective": "nom.assign-oxidation-state",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Taking oxygen as -2, what is the oxidation state of sulfur in [[SO2]]?",
+      "choices": [
+        {
+          "text": "+6",
+          "why": "+6 is sulfur's oxidation state in SO3 and sulfate. In SO2, the two O atoms total only -4."
+        },
+        {
+          "text": "-2",
+          "why": "-2 is sulfur's oxidation state in sulfides such as Na2S. In SO2, sulfur is combined with the more electronegative oxygen."
+        },
+        {
+          "text": "+2",
+          "why": "There are two oxygen atoms, giving 2 × (-2) = -4 in total. Sulfur must be +4 for the molecule to be neutral."
+        },
+        {
+          "text": "+4"
+        }
+      ],
+      "answer": 3,
+      "explanation": "The oxidation states in a neutral compound add up to 0. Two O at -2 give -4, so S is +4.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-048",
+      "v": 1,
+      "module": "formulas",
+      "topic": "oxidation-states",
+      "objective": "nom.assign-oxidation-state",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Taking hydrogen as +1 and oxygen as -2, what is the oxidation state of nitrogen in nitric acid, [[HNO3]]?",
+      "choices": [
+        {
+          "text": "+3",
+          "why": "+3 is nitrogen's oxidation state in nitrous acid, HNO2. Three O atoms give -6, plus +1 from H, so N must be +5."
+        },
+        {
+          "text": "+5"
+        },
+        {
+          "text": "-3",
+          "why": "-3 is nitrogen's oxidation state in ammonia (NH3) or nitrides. Bonded to oxygen, nitrogen has a positive oxidation state."
+        },
+        {
+          "text": "+6",
+          "why": "The total must be 0: (+1) + x + 3 × (-2) = 0, so x = +5."
+        }
+      ],
+      "answer": 1,
+      "explanation": "(+1) + x + 3 × (-2) = 0, so x = +5.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-049",
+      "v": 1,
+      "module": "formulas",
+      "topic": "oxidation-states",
+      "objective": "nom.assign-oxidation-state",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "Taking oxygen as -2, what is the oxidation state of sulfur in the sulfate ion, [[SO4^2-]]? Enter the number only (for example, enter 3 for +3).",
+      "answer": 6,
+      "tolerance": {
+        "abs": 0
+      },
+      "units": null,
+      "calculator": false,
+      "explanation": "For an ion, the oxidation states add up to the ion's charge: x + 4 × (-2) = -2, so x = +6.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "nom-050",
+      "v": 1,
+      "module": "formulas",
+      "topic": "oxidation-states",
+      "objective": "nom.oxidation-state-roman",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Manganese forms an oxide with the formula [[MnO2]]. What is its Stock name (the name with a Roman numeral)?",
+      "choices": [
+        {
+          "text": "manganese(IV) oxide"
+        },
+        {
+          "text": "manganese(II) oxide",
+          "why": "There are two O2- ions, giving 4- in total, so manganese must be +4. Manganese(II) oxide is MnO."
+        },
+        {
+          "text": "manganese(I) oxide",
+          "why": "The single Mn atom is not the charge. The Roman numeral is the oxidation state of manganese, which is +4 here."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Two oxygen atoms at -2 give -4, so manganese is +4: manganese(IV) oxide. The Roman numeral in a name equals the metal's oxidation state.",
+      "misconceptions": [
+        "roman-numeral-is-count"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "iupac-red-book-2005"
+      ],
+      "review": "auto-validated"
+    }
+  ]
+}

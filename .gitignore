@@ -6,3 +6,6 @@ node_modules/
 
 # Original prototype, not part of this project
 cellbio.html
+chemsweeper/node_modules/
+chemsweeper/test-results/
+chemsweeper/playwright-report/

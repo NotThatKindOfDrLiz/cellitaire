@@ -1,0 +1,170 @@
+{
+  "module": "reactions",
+  "topics": [
+    {
+      "id": "reactants-products",
+      "title": "Reactants, products and word equations",
+      "objectives": [
+        {
+          "id": "rxn.evidence-change",
+          "text": "Students can distinguish a chemical change from a physical change using evidence that a new substance has formed."
+        },
+        {
+          "id": "rxn.identify-reactants-products",
+          "text": "Students can identify the reactants and products in a word or symbol equation."
+        },
+        {
+          "id": "rxn.word-equations",
+          "text": "Students can write word equations from a description of a reaction."
+        }
+      ]
+    },
+    {
+      "id": "conservation-of-mass",
+      "title": "Conservation of mass",
+      "objectives": [
+        {
+          "id": "rxn.conservation-atoms",
+          "text": "Students can explain conservation of mass in terms of atoms being rearranged, not created or destroyed."
+        },
+        {
+          "id": "rxn.open-closed-systems",
+          "text": "Students can explain why the measured mass seems to change when a gas escapes from, or is taken in by, an open system."
+        },
+        {
+          "id": "rxn.mass-calc-conservation",
+          "text": "Students can use conservation of mass to calculate an unknown mass of reactant or product from experimental data."
+        }
+      ]
+    },
+    {
+      "id": "symbol-equations",
+      "title": "Symbol equations and state symbols",
+      "objectives": [
+        {
+          "id": "rxn.state-symbols",
+          "text": "Students can use the state symbols (s), (l), (g) and (aq) correctly."
+        },
+        {
+          "id": "rxn.word-to-symbol",
+          "text": "Students can convert a word equation into a balanced symbol equation with state symbols."
+        },
+        {
+          "id": "rxn.read-equation",
+          "text": "Students can interpret the coefficients in a balanced equation as numbers of particles (and moles), not masses."
+        }
+      ]
+    },
+    {
+      "id": "balancing",
+      "title": "Balancing equations",
+      "objectives": [
+        {
+          "id": "rxn.balance-equations",
+          "text": "Students can balance symbol equations using the lowest whole-number coefficients."
+        },
+        {
+          "id": "rxn.balancing-rules",
+          "text": "Students can explain why only coefficients, never subscripts, may be changed when balancing."
+        },
+        {
+          "id": "rxn.check-balanced",
+          "text": "Students can check whether an equation is balanced by counting atoms of each element on both sides."
+        }
+      ]
+    },
+    {
+      "id": "reaction-types",
+      "title": "Types of reaction",
+      "objectives": [
+        {
+          "id": "rxn.classify-type",
+          "text": "Students can classify reactions as synthesis, decomposition, single displacement, combustion, precipitation or neutralisation."
+        },
+        {
+          "id": "rxn.predict-combustion",
+          "text": "Students can predict the products of complete combustion of a hydrocarbon."
+        },
+        {
+          "id": "rxn.neutralisation-products",
+          "text": "Students can predict the salt and water formed when an acid neutralises a base."
+        }
+      ]
+    },
+    {
+      "id": "displacement",
+      "title": "Displacement and the reactivity series",
+      "objectives": [
+        {
+          "id": "rxn.reactivity-series-predict",
+          "text": "Students can use a given reactivity series to predict whether a displacement reaction will occur."
+        },
+        {
+          "id": "rxn.displacement-products",
+          "text": "Students can predict the products of a metal displacement reaction."
+        }
+      ]
+    },
+    {
+      "id": "precipitation",
+      "title": "Precipitation reactions",
+      "objectives": [
+        {
+          "id": "rxn.solubility-rules",
+          "text": "Students can use given solubility rules to predict whether a precipitate forms when two solutions are mixed."
+        },
+        {
+          "id": "rxn.precipitation-equations",
+          "text": "Students can write a balanced equation with state symbols for a precipitation reaction."
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "change-subscripts-to-balance",
+      "text": "You can balance an equation by changing the subscripts in a formula (for example writing H2O2 instead of 2H2O).",
+      "correction": "Changing a subscript changes the substance. Only the coefficients in front of formulas may be changed when balancing."
+    },
+    {
+      "id": "mass-destroyed-gas",
+      "text": "When a reaction gives off a gas and the balance reading drops, mass has been destroyed.",
+      "correction": "The gas carries its mass out of the open container. In a closed system the total mass stays the same, because atoms are only rearranged."
+    },
+    {
+      "id": "burning-mass-from-nothing",
+      "text": "When a metal is burned and gets heavier, the extra mass comes from the heat or from nowhere.",
+      "correction": "The metal combines with oxygen from the air. The mass gained is the mass of oxygen atoms that are now part of the oxide."
+    },
+    {
+      "id": "coefficients-are-masses",
+      "text": "The coefficients in an equation give the masses (in grams) of each substance that react.",
+      "correction": "Coefficients give the ratio of particles (or moles). To get masses you must multiply moles by molar mass."
+    },
+    {
+      "id": "aq-means-liquid",
+      "text": "(aq) and (l) mean the same thing: both just mean 'liquid'.",
+      "correction": "(aq) means dissolved in water (an aqueous solution). (l) means a pure substance in the liquid state, such as water itself."
+    },
+    {
+      "id": "any-metal-displaces",
+      "text": "Any metal will displace any other metal from a solution of its salt.",
+      "correction": "A metal displaces only a less reactive metal from its compounds. A less reactive metal does not react with a solution of a more reactive metal's salt."
+    },
+    {
+      "id": "combustion-makes-hydrogen",
+      "text": "Burning a hydrocarbon releases its hydrogen as hydrogen gas.",
+      "correction": "In complete combustion the hydrogen combines with oxygen to form water, and the carbon forms carbon dioxide."
+    },
+    {
+      "id": "precipitate-is-dissolved",
+      "text": "A precipitate is a product that stays dissolved in the solution.",
+      "correction": "A precipitate is an insoluble solid that forms when two solutions are mixed. It makes the mixture cloudy and can settle or be filtered off."
+    },
+    {
+      "id": "balanced-means-equal-molecules",
+      "text": "An equation is balanced when there are the same number of molecules on each side.",
+      "correction": "An equation is balanced when there are the same number of atoms of each element on each side. The number of molecules often changes."
+    }
+  ]
+}

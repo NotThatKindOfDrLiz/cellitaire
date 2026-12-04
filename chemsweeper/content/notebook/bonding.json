@@ -1,0 +1,216 @@
+{
+  "module": "bonding",
+  "title": "Chemical bonding",
+  "summary": "Atoms are held together by ionic, covalent or metallic bonding, and molecules are attracted to each other by much weaker intermolecular forces. This page links each type of bonding and structure to properties such as melting point, conductivity and polarity.",
+  "concepts": [
+    {
+      "topic": "ionic-bonding",
+      "title": "Ionic bonding",
+      "body": [
+        "When a metal reacts with a non-metal, electrons transfer from the metal atoms to the non-metal atoms. The metal forms positive ions and the non-metal forms negative ions, usually with stable outer arrangements.",
+        "The ionic bond is the strong electrostatic attraction between oppositely charged ions. It acts in all directions, so the ions build a giant lattice. There are no molecules: the formula, such as [[NaCl]] or [[MgCl2]], gives the ratio of ions.",
+        "To write a formula, balance the charges: [[Al^3+]] and [[O^2-]] give [[Al2O3]], because 2 × (+3) + 3 × (−2) = 0."
+      ]
+    },
+    {
+      "topic": "covalent-bonding",
+      "title": "Covalent bonding and dot-and-cross diagrams",
+      "body": [
+        "A covalent bond is a shared pair of electrons between two non-metal atoms. A double bond shares two pairs and a triple bond shares three pairs, as in [[N2]].",
+        "Dot-and-cross (Lewis) diagrams show outer electrons only. Electrons from one atom are drawn as dots and from the other as crosses, although in reality all electrons are identical. They are simplified models: they show how electrons are counted and paired, not where electrons actually are.",
+        "Pairs not used in bonding are lone pairs. In water, oxygen has two bonding pairs and two lone pairs; in ammonia, nitrogen has three bonding pairs and one lone pair."
+      ]
+    },
+    {
+      "topic": "metallic-bonding",
+      "title": "Metallic bonding",
+      "body": [
+        "In a metal, the outer electrons are delocalised: they are free to move through a lattice of positive ions. The metallic bond is the attraction between the ions and this sea of electrons.",
+        "Delocalised electrons explain electrical and thermal conductivity. Because the bonding is not directional, layers of ions can slide, so metals are malleable and ductile. More delocalised electrons per atom and higher ion charges generally give stronger metallic bonding."
+      ]
+    },
+    {
+      "topic": "molecular-shapes",
+      "title": "Shapes of molecules (VSEPR)",
+      "body": [
+        "Pairs of electrons around a central atom repel each other and spread as far apart as possible. Count the electron regions around the central atom (a double or triple bond counts as one region).",
+        "Two regions, no lone pairs: linear, 180° ([[CO2]]). Four bonding pairs: tetrahedral, about 109.5° ([[CH4]]). Three bonding pairs and one lone pair: trigonal pyramidal, about 107° ([[NH3]]). Two bonding pairs and two lone pairs: bent, about 104.5° ([[H2O]]).",
+        "Lone pairs repel more strongly than bonding pairs, which is why bond angles shrink as lone pairs are added. The shape name describes where the atoms are, not where the lone pairs are."
+      ]
+    },
+    {
+      "topic": "polarity",
+      "title": "Polar bonds and polar molecules",
+      "body": [
+        "When two bonded atoms have different electronegativities, the shared pair is pulled toward the more electronegative atom, which gains a partial negative charge (δ−). The bond is polar. A very large difference leads to electron transfer and ionic bonding instead.",
+        "A molecule is polar if its bond dipoles do not cancel. Symmetrical molecules such as [[CO2]] and [[CCl4]] are non-polar even though their bonds are polar; bent [[H2O]] and pyramidal [[NH3]] are polar."
+      ]
+    },
+    {
+      "topic": "intermolecular-forces",
+      "title": "Forces between molecules",
+      "body": [
+        "Intermolecular forces act between separate molecules and are much weaker than covalent bonds. London (dispersion) forces act between all molecules and grow stronger with more electrons. Polar molecules also attract by dipole–dipole forces. Hydrogen bonding is an especially strong dipole attraction between H bonded to N, O or F and a lone pair on N, O or F in another molecule.",
+        "Melting and boiling a simple molecular substance overcomes these intermolecular forces only. The covalent bonds inside the molecules are not broken: steam is still [[H2O]]."
+      ]
+    },
+    {
+      "topic": "structure-properties",
+      "title": "Structure and properties",
+      "body": [
+        "Simple molecular substances (such as [[I2]], [[CH4]], [[H2O]]) have low melting and boiling points and do not conduct electricity.",
+        "Giant covalent substances (diamond, graphite, [[SiO2]]) have very high melting points because many strong covalent bonds must be broken. Diamond and silicon dioxide do not conduct; graphite does, because each carbon has one delocalised electron.",
+        "Ionic substances have high melting points and conduct only when molten or dissolved, when their ions can move. Metals conduct as solids and liquids because of their delocalised electrons."
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "title": "Writing an ionic formula",
+      "problem": "Calcium forms [[Ca^2+]] ions and nitrogen forms [[N^3-]] ions. Write the formula of calcium nitride.",
+      "steps": [
+        "Find the lowest common multiple of the charges 2 and 3: it is 6.",
+        "Three [[Ca^2+]] ions give +6; two [[N^3-]] ions give −6.",
+        "The total charge is zero, so the ratio is 3 : 2."
+      ],
+      "answer": "[[Ca3N2]]"
+    },
+    {
+      "title": "Predicting a shape",
+      "problem": "Predict the shape and approximate bond angle of a hydrogen sulfide molecule, [[H2S]].",
+      "steps": [
+        "Sulfur is in group 16, like oxygen, so it has 6 outer electrons.",
+        "Two electrons form the two S–H bonding pairs; the remaining four form two lone pairs.",
+        "Two bonding pairs plus two lone pairs give a bent shape, like water."
+      ],
+      "answer": "Bent. The angle is less than 109.5°; in fact it is about 92°, smaller than in water. This simple model predicts the shape but not the exact angle."
+    },
+    {
+      "title": "Deciding whether a molecule is polar",
+      "problem": "Is dichloromethane, [[CH2Cl2]], polar?",
+      "steps": [
+        "Identify the polar bonds: C–Cl bonds are polar (chlorine is more electronegative than carbon); C–H bonds are only very slightly polar.",
+        "Find the shape: four bonding pairs around carbon, so it is tetrahedral.",
+        "Check the symmetry: two corners are Cl and two are H, so the bond dipoles do not cancel."
+      ],
+      "answer": "Yes, [[CH2Cl2]] is polar."
+    },
+    {
+      "title": "Using data to identify a structure",
+      "problem": "Substance Q melts at 1085 °C and conducts electricity both as a solid and as a liquid. What type of structure does it have?",
+      "steps": [
+        "Conduction in the solid rules out ionic substances (ions fixed) and simple molecular substances (no charged particles).",
+        "A high melting point plus conduction as a solid and liquid is typical of a metal, with delocalised electrons.",
+        "Graphite also conducts as a solid, but it does not melt at normal pressure, so a metal is the better fit."
+      ],
+      "answer": "Giant metallic structure (these data fit copper)."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Charge balance in an ionic compound",
+      "expression": "total positive charge + total negative charge = 0",
+      "meaning": "Used to find the ratio of ions, e.g. [[Al2O3]]: 2(+3) + 3(−2) = 0."
+    },
+    {
+      "name": "Electrons in a covalent bond",
+      "expression": "shared electrons = 2 × number of bonds between the two atoms",
+      "meaning": "Single bond: 2 electrons; double: 4; triple: 6."
+    },
+    {
+      "name": "Electronegativity difference",
+      "expression": "Δχ = |χ_{A} − χ_{B}|",
+      "meaning": "Zero means a non-polar bond; a moderate difference means a polar covalent bond; a large difference (for example a metal with a non-metal) usually means ionic bonding. The boundaries are approximate, not sharp."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Ion",
+      "definition": "An atom or group of atoms with an overall charge because it has lost or gained electrons."
+    },
+    {
+      "term": "Ionic bond",
+      "definition": "The electrostatic attraction between oppositely charged ions."
+    },
+    {
+      "term": "Ionic lattice",
+      "definition": "A giant, regular arrangement of positive and negative ions."
+    },
+    {
+      "term": "Covalent bond",
+      "definition": "A shared pair of electrons between two atoms."
+    },
+    {
+      "term": "Double bond",
+      "definition": "Two shared pairs of electrons between the same two atoms."
+    },
+    {
+      "term": "Lone pair",
+      "definition": "A pair of outer electrons on one atom that is not shared in a bond."
+    },
+    {
+      "term": "Dot-and-cross diagram",
+      "definition": "A simplified diagram showing how outer electrons are shared or transferred in bonding."
+    },
+    {
+      "term": "Metallic bond",
+      "definition": "The attraction between a lattice of positive metal ions and a sea of delocalised electrons."
+    },
+    {
+      "term": "Delocalised electrons",
+      "definition": "Electrons that are not tied to one atom or bond and can move through a structure."
+    },
+    {
+      "term": "VSEPR",
+      "definition": "Valence shell electron pair repulsion: the idea that electron pairs around a central atom spread as far apart as possible, which sets the molecule's shape."
+    },
+    {
+      "term": "Polar bond",
+      "definition": "A covalent bond in which the electrons are shared unequally, giving partial charges (δ+ and δ−)."
+    },
+    {
+      "term": "Polar molecule",
+      "definition": "A molecule with an overall dipole because its bond dipoles do not cancel."
+    },
+    {
+      "term": "Intermolecular forces",
+      "definition": "Attractions between separate molecules, much weaker than covalent bonds."
+    },
+    {
+      "term": "London (dispersion) forces",
+      "definition": "Weak attractions caused by temporary dipoles; they act between all molecules and atoms."
+    },
+    {
+      "term": "Hydrogen bonding",
+      "definition": "A strong intermolecular attraction between an H atom bonded to N, O or F and a lone pair on N, O or F in a nearby molecule."
+    },
+    {
+      "term": "Simple molecular",
+      "definition": "A structure made of small separate molecules with weak forces between them."
+    },
+    {
+      "term": "Giant covalent",
+      "definition": "A structure in which a very large number of atoms are joined by covalent bonds in a continuous network, such as diamond."
+    }
+  ],
+  "misconceptions": [
+    "ionic-compounds-are-molecules",
+    "ionic-bond-is-the-transfer",
+    "solid-ionic-conducts",
+    "electrons-carry-current-in-ionic-melts",
+    "only-metals-conduct",
+    "lone-pairs-ignored-in-shape",
+    "polar-bonds-mean-polar-molecule",
+    "boiling-breaks-covalent-bonds",
+    "hydrogen-bond-is-covalent",
+    "any-hydrogen-means-hydrogen-bonding",
+    "dispersion-only-nonpolar",
+    "all-covalent-low-melting"
+  ],
+  "sources": [
+    "openstax-chem2e-ch7",
+    "openstax-chem2e-ch10",
+    "openstax-chem2e-ch2",
+    "pubchem-periodic-table"
+  ]
+}

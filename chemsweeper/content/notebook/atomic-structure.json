@@ -1,0 +1,169 @@
+{
+  "module": "atomic-structure",
+  "title": "Atomic structure",
+  "summary": "Atoms are made of protons, neutrons and electrons. This page explains how atomic number and mass number describe an atom, how isotopes lead to relative atomic masses that are not whole numbers, how ions form, how electrons are arranged in shells, and how the model of the atom developed as new evidence appeared.",
+  "concepts": [
+    {
+      "topic": "subatomic-particles",
+      "title": "Protons, neutrons and electrons",
+      "body": [
+        "Protons (relative mass 1, relative charge +1) and neutrons (relative mass 1, relative charge 0) are found in the nucleus. Electrons (relative mass about 1/1836, relative charge −1) are found outside the nucleus. Because protons and neutrons are so much heavier than electrons, almost all of an atom's mass is in its tiny nucleus.",
+        "A neutral atom has equal numbers of protons and electrons, so their charges cancel. The nucleus is extremely small compared with the whole atom: most of an atom's volume is occupied only by its electrons."
+      ]
+    },
+    {
+      "topic": "atomic-mass-number",
+      "title": "Atomic number, mass number and nuclide notation",
+      "body": [
+        "The atomic number (Z) is the number of protons in an atom. It identifies the element: every atom with 6 protons is carbon. The mass number (A) is the number of protons plus neutrons. So the number of neutrons = A − Z, and in a neutral atom the number of electrons = Z.",
+        "Nuclide notation writes the mass number at the top left and the atomic number at the bottom left of the symbol, for example [[^{39}_{19}K]] (19 protons, 20 neutrons). Mass number is always a whole number for one particular atom; do not confuse it with the relative atomic mass shown on the periodic table."
+      ]
+    },
+    {
+      "topic": "isotopes",
+      "title": "Isotopes",
+      "body": [
+        "Isotopes are atoms of the same element with different numbers of neutrons, for example carbon-12 ([[^{12}_{6}C]]) and carbon-13 ([[^{13}_{6}C]]). Because they have the same number of protons and electrons, isotopes have the same electron arrangement and the same chemical properties. Their different masses give them slightly different physical properties, such as density.",
+        "Some isotopes are radioactive (such as carbon-14), but many are stable (such as carbon-12 and carbon-13)."
+      ]
+    },
+    {
+      "topic": "isotopes",
+      "title": "Relative atomic mass",
+      "body": [
+        "Relative atomic mass (A_{r}) is the weighted average mass of the atoms of an element, compared with 1/12 of the mass of a carbon-12 atom. It takes into account both the mass and the abundance of each naturally occurring isotope, which is why values such as 35.45 for chlorine are not whole numbers.",
+        "To calculate A_{r}, multiply each isotopic mass by its percentage abundance, add the results and divide by 100. The answer is always closer to the mass of the most abundant isotope. Isotopic masses and abundances are measured with a mass spectrometer. (For quick estimates, mass numbers can be used in place of isotopic masses.)"
+      ]
+    },
+    {
+      "topic": "ions",
+      "title": "Ions",
+      "body": [
+        "An ion is a charged particle formed when an atom (or group of atoms) gains or loses electrons. Losing electrons gives a positive ion, such as [[Na^+]] or [[Mg^2+]]; gaining electrons gives a negative ion, such as [[Cl^-]] or [[O^2-]]. The number of protons never changes when ions form in chemical reactions, so the element stays the same.",
+        "To count particles in an ion: protons = Z; neutrons = A − Z; electrons = Z − charge. For example, [[S^2-]] has 16 − (−2) = 18 electrons and [[Al^3+]] has 13 − 3 = 10 electrons."
+      ]
+    },
+    {
+      "topic": "electron-arrangement",
+      "title": "Electron shells and valence electrons",
+      "body": [
+        "In the simple shell model, electrons occupy energy levels called shells. For elements up to calcium (Z = 20), the first shell holds up to 2 electrons and the second and third shells up to 8 each before the fourth shell starts, so potassium is 2,8,8,1 and calcium is 2,8,8,2. Electrons fill the lowest available shell first.",
+        "Valence electrons are the electrons in the outermost occupied shell. They take part in chemical reactions, so elements with the same number of valence electrons (such as lithium 2,1 and sodium 2,8,1) have similar chemical properties and are in the same group of the periodic table."
+      ]
+    },
+    {
+      "topic": "electron-arrangement",
+      "title": "Shell diagrams are a model",
+      "body": [
+        "Shell diagrams draw electrons on circles, but electrons do not follow fixed circular tracks. Shells represent energy levels, and more advanced models describe the regions where electrons are likely to be found, using subshells and orbitals.",
+        "The 2,8,8 pattern also stops working after calcium: from scandium onwards, electrons start filling the third shell again, which can eventually hold 18 electrons. The simple model is still very useful for explaining bonding and the periodic table at this level."
+      ]
+    },
+    {
+      "topic": "atomic-models",
+      "title": "How the model of the atom developed",
+      "body": [
+        "Dalton (early 1800s) described atoms as tiny, indivisible spheres, with each element having its own kind of atom. Thomson discovered the electron in 1897 and proposed the plum pudding model: electrons embedded in a sphere of positive charge. In the gold foil experiment (carried out by Geiger and Marsden under Rutherford's direction), most alpha particles passed straight through thin gold foil, but a few were deflected through large angles and some bounced back.",
+        "Rutherford (1911) explained these results with a nuclear model: a tiny, dense, positively charged nucleus containing most of the mass, with electrons around it and mostly empty space. Bohr (1913) proposed that electrons occupy fixed energy levels, and Chadwick (1932) discovered the neutron. Each model explained the evidence of its time and was revised when new evidence appeared, which is how scientific models develop."
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "title": "Counting particles in an atom and its ion",
+      "problem": "Find the numbers of protons, neutrons and electrons in [[^{27}_{13}Al]] and in the ion [[^{27}_{13}Al^3+]].",
+      "steps": [
+        "Protons = atomic number = 13",
+        "Neutrons = mass number − atomic number = 27 − 13 = 14",
+        "Electrons in the neutral atom = number of protons = 13",
+        "The 3+ ion has lost 3 electrons: 13 − 3 = 10 electrons; protons and neutrons are unchanged"
+      ],
+      "answer": "Atom: 13 protons, 14 neutrons, 13 electrons. Ion: 13 protons, 14 neutrons, 10 electrons."
+    },
+    {
+      "title": "Relative atomic mass of copper",
+      "problem": "Natural copper is 69.15% copper-63 (isotopic mass 62.930) and 30.85% copper-65 (isotopic mass 64.928). Calculate the relative atomic mass of copper.",
+      "steps": [
+        "Multiply each isotopic mass by its abundance: 62.930 × 69.15 = 4351.6… and 64.928 × 30.85 = 2003.0…",
+        "Add the products: 4351.6… + 2003.0… = 6354.6…",
+        "Divide by 100: 6354.6… ÷ 100 = 63.546…",
+        "Check: the answer is closer to 63 than to 65, as expected because copper-63 is more abundant"
+      ],
+      "answer": "A_{r}(Cu) = 63.55"
+    },
+    {
+      "title": "Finding an isotope's abundance from A_{r}",
+      "problem": "Lithium has two isotopes, lithium-6 (isotopic mass 6.015) and lithium-7 (isotopic mass 7.016). Its relative atomic mass is 6.94. Calculate the percentage abundance of lithium-6.",
+      "steps": [
+        "Let x = percentage of lithium-6, so lithium-7 is (100 − x)%",
+        "6.015x + 7.016(100 − x) = 6.94 × 100",
+        "701.6 − 1.001x = 694, so 1.001x = 7.6",
+        "x = 7.6 ÷ 1.001 = 7.59…"
+      ],
+      "answer": "About 7.6% lithium-6 (and 92.4% lithium-7)"
+    },
+    {
+      "title": "Electron arrangements of an atom and an ion",
+      "problem": "Potassium has atomic number 19. Write the electron arrangements of a potassium atom and of [[K^+]], and give the number of valence electrons in the atom.",
+      "steps": [
+        "A potassium atom has 19 electrons",
+        "Fill the shells in order, up to 2, 8 and 8: 2 + 8 + 8 = 18, leaving 1 electron for the fourth shell, so the arrangement is 2,8,8,1",
+        "The outer shell holds 1 electron, so there is 1 valence electron",
+        "[[K^+]] has lost that outer electron: 18 electrons, arranged 2,8,8"
+      ],
+      "answer": "K: 2,8,8,1 (1 valence electron); [[K^+]]: 2,8,8"
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Number of neutrons",
+      "expression": "N = A − Z",
+      "meaning": "N is the number of neutrons, A is the mass number (protons + neutrons) and Z is the atomic number (protons). All are whole numbers with no units."
+    },
+    {
+      "name": "Electrons in an ion",
+      "expression": "electrons = Z − charge",
+      "meaning": "Z is the atomic number and charge is the ion's charge with its sign (for example +2 for [[Mg^2+]], −1 for [[Cl^-]])."
+    },
+    {
+      "name": "Relative atomic mass",
+      "expression": "A_{r} = Σ(isotopic mass × % abundance) ÷ 100",
+      "meaning": "Each isotope's mass (relative to 1/12 of the mass of a carbon-12 atom) is multiplied by its percentage abundance; the products are added (Σ) and divided by 100. A_{r} has no units."
+    }
+  ],
+  "glossary": [
+    { "term": "Atom", "definition": "The smallest particle of an element that has the chemical properties of that element." },
+    { "term": "Proton", "definition": "A particle in the nucleus with relative mass 1 and relative charge +1." },
+    { "term": "Neutron", "definition": "A particle in the nucleus with relative mass 1 and no charge." },
+    { "term": "Electron", "definition": "A particle outside the nucleus with relative mass about 1/1836 and relative charge −1." },
+    { "term": "Nucleus", "definition": "The tiny, dense, positively charged centre of an atom, containing protons and neutrons." },
+    { "term": "Atomic number (Z)", "definition": "The number of protons in an atom; it identifies the element." },
+    { "term": "Mass number (A)", "definition": "The total number of protons and neutrons in an atom." },
+    { "term": "Isotopes", "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons." },
+    { "term": "Relative atomic mass (A_{r})", "definition": "The weighted average mass of an element's atoms, compared with 1/12 of the mass of a carbon-12 atom." },
+    { "term": "Abundance", "definition": "The percentage of an element's atoms that are a particular isotope." },
+    { "term": "Mass spectrometer", "definition": "An instrument that measures the masses and relative abundances of isotopes." },
+    { "term": "Ion", "definition": "A charged particle formed when an atom or group of atoms gains or loses electrons." },
+    { "term": "Cation", "definition": "A positively charged ion, formed by losing electrons." },
+    { "term": "Anion", "definition": "A negatively charged ion, formed by gaining electrons." },
+    { "term": "Electron shell", "definition": "An energy level that electrons occupy in the shell model of the atom." },
+    { "term": "Electron arrangement", "definition": "The number of electrons in each shell, written for example as 2,8,7." },
+    { "term": "Valence electrons", "definition": "The electrons in the outermost occupied shell of an atom." },
+    { "term": "Alpha particle", "definition": "A small, positively charged particle (two protons and two neutrons) used in the gold foil experiment." },
+    { "term": "Scientific model", "definition": "A simplified representation that explains and predicts observations, and is revised when new evidence appears." }
+  ],
+  "misconceptions": [
+    "isotopes-different-protons",
+    "isotopes-radioactive",
+    "mass-number-is-relative-atomic-mass",
+    "ar-is-simple-average",
+    "ions-change-protons",
+    "electrons-significant-mass",
+    "neutrons-equal-protons",
+    "atom-mostly-solid",
+    "shells-are-orbits",
+    "same-electrons-same-element",
+    "old-models-useless"
+  ],
+  "sources": ["openstax-chem2e-ch2", "openstax-chem2e-ch6", "iupac-periodic-table"]
+}

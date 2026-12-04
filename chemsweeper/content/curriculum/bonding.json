@@ -1,0 +1,181 @@
+{
+  "module": "bonding",
+  "topics": [
+    {
+      "id": "ionic-bonding",
+      "title": "Ionic bonding",
+      "objectives": [
+        {
+          "id": "bond.ionic-formation",
+          "text": "Students can describe how ions form by electron transfer between metal and non-metal atoms."
+        },
+        {
+          "id": "bond.ionic-lattice",
+          "text": "Students can describe an ionic compound as a giant lattice of oppositely charged ions held by electrostatic attraction."
+        },
+        {
+          "id": "bond.ionic-formula",
+          "text": "Students can deduce the formula of an ionic compound from the charges on its ions."
+        }
+      ]
+    },
+    {
+      "id": "covalent-bonding",
+      "title": "Covalent bonding and dot-and-cross diagrams",
+      "objectives": [
+        {
+          "id": "bond.covalent-sharing",
+          "text": "Students can describe a covalent bond as a shared pair of electrons between non-metal atoms."
+        },
+        {
+          "id": "bond.multiple-bonds",
+          "text": "Students can relate single, double and triple bonds to the number of shared electron pairs."
+        },
+        {
+          "id": "bond.lewis-interpretation",
+          "text": "Students can interpret dot-and-cross (Lewis) structures to count bonding pairs and lone pairs."
+        }
+      ]
+    },
+    {
+      "id": "metallic-bonding",
+      "title": "Metallic bonding",
+      "objectives": [
+        {
+          "id": "bond.metallic-model",
+          "text": "Students can describe metallic bonding as a lattice of positive ions in a sea of delocalised electrons."
+        },
+        {
+          "id": "bond.metal-properties",
+          "text": "Students can use the metallic bonding model to explain conductivity, malleability and melting points of metals."
+        }
+      ]
+    },
+    {
+      "id": "molecular-shapes",
+      "title": "Shapes of simple molecules",
+      "objectives": [
+        {
+          "id": "bond.vsepr-shapes",
+          "text": "Students can use electron-pair repulsion to predict linear, bent, trigonal pyramidal and tetrahedral shapes."
+        },
+        {
+          "id": "bond.bond-angles",
+          "text": "Students can explain how lone pairs affect bond angles in simple molecules."
+        }
+      ]
+    },
+    {
+      "id": "polarity",
+      "title": "Polar bonds and polar molecules",
+      "objectives": [
+        {
+          "id": "bond.bond-polarity",
+          "text": "Students can use electronegativity differences to identify polar bonds and partial charges."
+        },
+        {
+          "id": "bond.molecular-polarity",
+          "text": "Students can use bond polarity and molecular shape to decide whether a molecule is polar."
+        }
+      ]
+    },
+    {
+      "id": "intermolecular-forces",
+      "title": "Intermolecular forces",
+      "objectives": [
+        {
+          "id": "bond.imf-types",
+          "text": "Students can identify London (dispersion) forces, dipole–dipole forces and hydrogen bonding between molecules."
+        },
+        {
+          "id": "bond.imf-vs-covalent",
+          "text": "Students can distinguish intermolecular forces from the covalent bonds within molecules."
+        },
+        {
+          "id": "bond.imf-boiling-points",
+          "text": "Students can explain and compare boiling points of molecular substances using intermolecular forces."
+        }
+      ]
+    },
+    {
+      "id": "structure-properties",
+      "title": "Structure and properties",
+      "objectives": [
+        {
+          "id": "bond.giant-covalent",
+          "text": "Students can explain the properties of diamond, graphite and silicon dioxide from their giant covalent structures."
+        },
+        {
+          "id": "bond.conductivity",
+          "text": "Students can explain when ionic, metallic, molecular and giant covalent substances conduct electricity."
+        },
+        {
+          "id": "bond.classify-structure",
+          "text": "Students can use data on melting point and conductivity to deduce the structure of a substance."
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "ionic-compounds-are-molecules",
+      "text": "Sodium chloride is made of separate NaCl molecules.",
+      "correction": "Sodium chloride is a giant lattice of [[Na^+]] and [[Cl^-]] ions. The formula [[NaCl]] gives the ratio of ions (1 : 1), not a molecule."
+    },
+    {
+      "id": "ionic-bond-is-the-transfer",
+      "text": "The ionic bond is the transfer of an electron from one atom to another.",
+      "correction": "Electron transfer forms the ions. The ionic bond is the strong electrostatic attraction between oppositely charged ions, acting in all directions through the lattice."
+    },
+    {
+      "id": "solid-ionic-conducts",
+      "text": "Solid ionic compounds conduct electricity because they contain charged ions.",
+      "correction": "In the solid the ions are held in fixed positions and cannot move. Ionic compounds conduct only when molten or dissolved, when the ions are free to move."
+    },
+    {
+      "id": "electrons-carry-current-in-ionic-melts",
+      "text": "Molten ionic compounds conduct because electrons are freed when they melt.",
+      "correction": "In molten or dissolved ionic compounds the current is carried by moving ions, not by free electrons."
+    },
+    {
+      "id": "only-metals-conduct",
+      "text": "Only metals can conduct electricity as solids.",
+      "correction": "Graphite, a non-metal, conducts because each carbon atom has one delocalised electron that can move along the layers."
+    },
+    {
+      "id": "lone-pairs-ignored-in-shape",
+      "text": "Only bonded atoms affect a molecule's shape, so water is linear like carbon dioxide.",
+      "correction": "Lone pairs also repel bonding pairs. Water has two lone pairs on oxygen, so the molecule is bent."
+    },
+    {
+      "id": "polar-bonds-mean-polar-molecule",
+      "text": "A molecule with polar bonds must be a polar molecule.",
+      "correction": "If the shape is symmetrical, as in [[CO2]] or [[CCl4]], the bond dipoles cancel and the molecule is non-polar."
+    },
+    {
+      "id": "boiling-breaks-covalent-bonds",
+      "text": "When a molecular substance boils, its covalent bonds break.",
+      "correction": "Boiling overcomes the weak forces between molecules. The covalent bonds inside each molecule stay intact; steam is still [[H2O]] molecules."
+    },
+    {
+      "id": "hydrogen-bond-is-covalent",
+      "text": "A hydrogen bond is the covalent bond between hydrogen and oxygen inside a water molecule.",
+      "correction": "A hydrogen bond is an intermolecular attraction between an H atom bonded to N, O or F in one molecule and a lone pair on N, O or F in a neighbouring molecule."
+    },
+    {
+      "id": "any-hydrogen-means-hydrogen-bonding",
+      "text": "Any molecule containing hydrogen forms hydrogen bonds.",
+      "correction": "Hydrogen bonding needs H bonded directly to a very electronegative atom (N, O or F). Methane, [[CH4]], has no hydrogen bonding."
+    },
+    {
+      "id": "dispersion-only-nonpolar",
+      "text": "London (dispersion) forces only act between non-polar molecules.",
+      "correction": "London forces act between all molecules and atoms. Polar molecules have them as well as dipole–dipole forces."
+    },
+    {
+      "id": "all-covalent-low-melting",
+      "text": "All covalent substances have low melting points.",
+      "correction": "Simple molecular substances do, but giant covalent substances such as diamond and silicon dioxide have very high melting points because many strong covalent bonds must be broken."
+    }
+  ]
+}

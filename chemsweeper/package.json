@@ -1,0 +1,27 @@
+{
+  "name": "chemsweeper",
+  "version": "0.1.0-preview",
+  "private": true,
+  "description": "ChemSweeper: Minesweeper with a little chemistry. Sister game to Cellitaire.",
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test 'tests/unit/*.test.js' 'tests/content/*.test.js'",
+    "validate": "node scripts/validate-content.js",
+    "build": "node scripts/build.js",
+    "serve": "python3 -m http.server 8766 --bind 127.0.0.1 --directory ../site",
+    "e2e": "playwright test",
+    "check": "npm test && npm run build && npm run e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "playwright-core": "1.65.0",
+    "playwright": "1.65.0"
+  }
+}

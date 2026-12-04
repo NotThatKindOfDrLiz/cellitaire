@@ -1,0 +1,125 @@
+{
+  "note": "Questions cite these ids. Chapter-level references only; add a new entry rather than inventing page numbers. All listed sources are openly available.",
+  "references": [
+    {
+      "id": "openstax-chem2e-ch1",
+      "title": "Chemistry 2e, Chapter 1: Essential Ideas",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch2",
+      "title": "Chemistry 2e, Chapter 2: Atoms, Molecules, and Ions",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch3",
+      "title": "Chemistry 2e, Chapter 3: Composition of Substances and Solutions",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch4",
+      "title": "Chemistry 2e, Chapter 4: Stoichiometry of Chemical Reactions",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch5",
+      "title": "Chemistry 2e, Chapter 5: Thermochemistry",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch6",
+      "title": "Chemistry 2e, Chapter 6: Electronic Structure and Periodic Properties of Elements",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch7",
+      "title": "Chemistry 2e, Chapter 7: Chemical Bonding and Molecular Geometry",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch9",
+      "title": "Chemistry 2e, Chapter 9: Gases",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch10",
+      "title": "Chemistry 2e, Chapter 10: Liquids and Solids",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch11",
+      "title": "Chemistry 2e, Chapter 11: Solutions and Colloids",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch12",
+      "title": "Chemistry 2e, Chapter 12: Kinetics",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch13",
+      "title": "Chemistry 2e, Chapter 13: Fundamental Equilibrium Concepts",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch14",
+      "title": "Chemistry 2e, Chapter 14: Acid-Base Equilibria",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch18",
+      "title": "Chemistry 2e, Chapter 18: Representative Metals, Metalloids, and Nonmetals",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch17",
+      "title": "Chemistry 2e, Chapter 17: Electrochemistry",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+    },
+    {
+      "id": "openstax-chem2e-ch20",
+      "title": "Chemistry 2e, Chapter 20: Organic Chemistry",
+      "publisher": "OpenStax, Rice University (CC BY 4.0)",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-introduction"
+    },
+    {
+      "id": "iupac-periodic-table",
+      "title": "IUPAC Periodic Table of the Elements",
+      "publisher": "International Union of Pure and Applied Chemistry",
+      "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+    },
+    {
+      "id": "iupac-red-book-2005",
+      "title": "Nomenclature of Inorganic Chemistry: IUPAC Recommendations 2005 (Red Book)",
+      "publisher": "IUPAC / RSC Publishing",
+      "url": "https://iupac.org/what-we-do/books/redbook/"
+    },
+    {
+      "id": "pubchem-periodic-table",
+      "title": "PubChem Periodic Table of Elements (dataset)",
+      "publisher": "National Center for Biotechnology Information, NIH",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+    },
+    {
+      "id": "nist-codata-avogadro",
+      "title": "CODATA value: Avogadro constant",
+      "publisher": "NIST",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na"
+    }
+  ]
+}

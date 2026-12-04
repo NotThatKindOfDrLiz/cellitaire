@@ -1,0 +1,216 @@
+{
+  "module": "periodic-table",
+  "title": "The periodic table",
+  "summary": "The periodic table arranges elements by atomic number so that elements with the same number of outer electrons line up in groups. This page covers symbols, the layout of the table, the main families of elements, and the trends in size, reactivity and electronegativity that the arrangement reveals.",
+  "concepts": [
+    {
+      "topic": "elements-symbols",
+      "title": "Symbols are precise",
+      "body": [
+        "Every element has a one- or two-letter symbol. The first letter is always a capital and any second letter is lowercase, so [[Co]] is cobalt while [[CO]] is carbon monoxide, a compound of carbon and oxygen.",
+        "Some symbols come from older Latin names: sodium [[Na]] (natrium), potassium [[K]] (kalium), iron [[Fe]] (ferrum), copper [[Cu]] (cuprum), silver [[Ag]] (argentum), gold [[Au]] (aurum) and lead [[Pb]] (plumbum)."
+      ]
+    },
+    {
+      "topic": "table-structure",
+      "title": "Groups, periods and electron arrangement",
+      "body": [
+        "Columns are groups (numbered 1–18) and rows are periods (1–7). Elements are placed in order of atomic number (the number of protons).",
+        "For main-group elements, the period number equals the number of occupied electron shells. Atoms in groups 1 and 2 have 1 and 2 outer electrons; atoms in groups 13–17 have 3–7 outer electrons, and group 18 atoms have 8 (helium has 2). For example, chlorine is 2,8,7: three shells, so period 3; seven outer electrons, so group 17.",
+        "Chemical reactions involve outer electrons, so elements in the same group behave in similar ways. Neighbours in the same period usually do not.",
+        "The '2,8,8' shell model is a simplified picture of electron arrangement. It works well for the first 20 elements and for predicting group behaviour, and later courses refine it with sub-shells and orbitals."
+      ]
+    },
+    {
+      "topic": "metals-nonmetals",
+      "title": "Metals, non-metals and metalloids",
+      "body": [
+        "Most elements are metals, found to the left of and below a 'staircase' line that runs from boron to astatine. Metals are usually shiny, malleable and good conductors; they form positive ions and basic oxides.",
+        "Non-metals (top right, plus hydrogen) are often gases or brittle solids, are usually poor conductors and tend to form negative ions or covalent compounds; their oxides are often acidic.",
+        "Metalloids such as boron, silicon and germanium sit along the staircase and have intermediate properties; silicon and germanium are semiconductors. Exactly which elements count as metalloids varies a little between sources."
+      ]
+    },
+    {
+      "topic": "alkali-metals",
+      "title": "Group 1: the alkali metals",
+      "body": [
+        "Lithium, sodium, potassium, rubidium, caesium and francium are soft metals with low densities and low melting points for metals. They are stored under oil because they react quickly with oxygen and water vapour in air.",
+        "With water they form an alkaline hydroxide solution and hydrogen gas, for example [[2K(s) + 2H2O(l) -> 2KOH(aq) + H2(g)]].",
+        "Reactivity increases down the group. Every atom has one outer electron; lower down, that electron is further from the nucleus and more shielded by inner shells, so it is lost more easily.",
+        "Hydrogen is often drawn above group 1 because it has one electron, but it is a non-metal and is not an alkali metal."
+      ]
+    },
+    {
+      "topic": "group2-noble-gases",
+      "title": "Group 2 and the noble gases",
+      "body": [
+        "The alkaline earth metals (group 2) have two outer electrons and form 2+ ions. They are less reactive than the group 1 metal in the same period, and reactivity increases down the group: magnesium reacts very slowly with cold water, calcium reacts steadily.",
+        "The noble gases (group 18) have a very stable outer electron arrangement, so they are extremely unreactive and exist as single atoms. Heavier noble gases such as xenon can form a few compounds, mainly with fluorine and oxygen.",
+        "Their uses come from their low reactivity and other properties: argon provides an unreactive atmosphere for welding and in some lamps, helium is used in balloons because it has a low density, and neon glows red in discharge signs."
+      ]
+    },
+    {
+      "topic": "halogens",
+      "title": "Group 17: the halogens",
+      "body": [
+        "The halogens exist as diatomic molecules ([[F2]], [[Cl2]], [[Br2]], [[I2]]). Down the group their colours darken and their melting and boiling points increase, because larger molecules have stronger London forces between them. At room temperature fluorine and chlorine are gases, bromine is a liquid and iodine is a solid.",
+        "Halogen atoms react by gaining one electron. Reactivity decreases down the group because the incoming electron is further from the nucleus and more shielded.",
+        "A more reactive halogen displaces a less reactive halogen from a solution of its salt: [[Cl2(aq) + 2KI(aq) -> 2KCl(aq) + I2(aq)]]. A less reactive halogen cannot displace a more reactive one."
+      ]
+    },
+    {
+      "topic": "periodic-trends",
+      "title": "Trends in radius and electronegativity",
+      "body": [
+        "Atomic radius decreases across a period (greater nuclear charge, same outer shell) and increases down a group (more shells).",
+        "Electronegativity is the ability of an atom to attract a bonding pair of electrons. On the Pauling scale it generally increases across a period and decreases down a group, so fluorine (about 4.0) is the most electronegative element and caesium and francium are among the least. Helium, neon and argon are usually given no value because they do not form ordinary bonds.",
+        "Trends are general patterns for main-group elements, not laws for every element. Real data sometimes show small irregularities, and reactivity trends run in opposite directions for metals (groups 1 and 2) and for halogens (group 17)."
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "title": "From electron arrangement to position",
+      "problem": "An atom has the electron arrangement 2,8,6. Find its group and period and name the element.",
+      "steps": [
+        "Count the occupied shells: 3, so the element is in period 3.",
+        "Count the outer electrons: 6. For groups 13–18, add 10 to the outer-electron count: group 16.",
+        "Add up all the electrons: 2 + 8 + 6 = 16, so the atomic number is 16."
+      ],
+      "answer": "Period 3, group 16: sulfur, [[S]]."
+    },
+    {
+      "title": "Predicting a halogen displacement",
+      "problem": "Will bromine water react with potassium chloride solution? Will it react with potassium iodide solution?",
+      "steps": [
+        "Recall that halogen reactivity decreases down group 17: chlorine > bromine > iodine.",
+        "Bromine is less reactive than chlorine, so it cannot displace chloride: no reaction with potassium chloride.",
+        "Bromine is more reactive than iodine, so it displaces iodide: [[Br2(aq) + 2KI(aq) -> 2KBr(aq) + I2(aq)]]. The solution darkens to brown as iodine forms."
+      ],
+      "answer": "No reaction with potassium chloride; displacement with potassium iodide."
+    },
+    {
+      "title": "Predicting the properties of an unfamiliar alkali metal",
+      "problem": "Caesium is below rubidium in group 1. Predict how it reacts with water and write the equation.",
+      "steps": [
+        "Caesium is an alkali metal, so with water it forms a hydroxide and hydrogen gas.",
+        "It is lower in the group than rubidium, so its outer electron is further from the nucleus and more shielded, and it is lost more easily.",
+        "Write the equation by analogy with sodium: [[2Cs(s) + 2H2O(l) -> 2CsOH(aq) + H2(g)]]."
+      ],
+      "answer": "Caesium reacts even more vigorously than rubidium, forming caesium hydroxide (alkaline) and hydrogen."
+    },
+    {
+      "title": "Reading a data table",
+      "problem": "Boiling points: fluorine −188 °C, chlorine −34 °C, bromine 59 °C, iodine 184 °C. Describe the trend and explain it.",
+      "steps": [
+        "Describe: boiling point increases down group 17.",
+        "Identify what boiling overcomes: the forces between the halogen molecules, not the covalent bond inside each molecule.",
+        "Explain: larger molecules with more electrons have stronger London (dispersion) forces between them, so more energy is needed to separate them."
+      ],
+      "answer": "Boiling points increase down the group because the London forces between the larger molecules are stronger."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Period from electron arrangement",
+      "expression": "period number = number of occupied electron shells",
+      "meaning": "For example, 2,8,1 has three occupied shells, so sodium is in period 3."
+    },
+    {
+      "name": "Group from outer electrons (groups 1–2)",
+      "expression": "group number = number of outer-shell electrons",
+      "meaning": "Magnesium (2,8,2) has 2 outer electrons and is in group 2."
+    },
+    {
+      "name": "Group from outer electrons (groups 13–18)",
+      "expression": "group number = number of outer-shell electrons + 10",
+      "meaning": "Chlorine (2,8,7) has 7 outer electrons and is in group 17. Helium, with 2 electrons, is the exception in group 18."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Group",
+      "definition": "A vertical column of the periodic table; its main-group elements have the same number of outer electrons."
+    },
+    {
+      "term": "Period",
+      "definition": "A horizontal row of the periodic table; its atoms have the same number of occupied electron shells."
+    },
+    {
+      "term": "Atomic number",
+      "definition": "The number of protons in the nucleus of an atom; elements are arranged in order of atomic number."
+    },
+    {
+      "term": "Electron arrangement",
+      "definition": "The number of electrons in each shell of an atom, written for example as 2,8,7 for chlorine."
+    },
+    {
+      "term": "Outer-shell electrons",
+      "definition": "The electrons in the highest occupied shell; they take part in bonding and reactions."
+    },
+    {
+      "term": "Metalloid",
+      "definition": "An element with properties between those of metals and non-metals, such as silicon."
+    },
+    {
+      "term": "Alkali metals",
+      "definition": "The group 1 metals (lithium to francium), which react with water to form alkaline hydroxides."
+    },
+    {
+      "term": "Alkaline earth metals",
+      "definition": "The group 2 metals (beryllium to radium), which form 2+ ions."
+    },
+    {
+      "term": "Halogens",
+      "definition": "The group 17 elements, which exist as diatomic molecules and react by gaining one electron."
+    },
+    {
+      "term": "Noble gases",
+      "definition": "The group 18 elements, which are very unreactive and exist as single atoms."
+    },
+    {
+      "term": "Transition metals",
+      "definition": "The metals in groups 3–12, in the central block of the table."
+    },
+    {
+      "term": "Displacement reaction",
+      "definition": "A reaction in which a more reactive element takes the place of a less reactive one in a compound."
+    },
+    {
+      "term": "Atomic radius",
+      "definition": "A measure of the size of an atom, usually given in picometres (pm). Different measurement methods give different values."
+    },
+    {
+      "term": "Electronegativity",
+      "definition": "The ability of an atom to attract the bonding pair of electrons in a covalent bond, often given on the Pauling scale."
+    },
+    {
+      "term": "Shielding",
+      "definition": "The reduction in attraction between the nucleus and outer electrons caused by electrons in inner shells."
+    },
+    {
+      "term": "Nuclear charge",
+      "definition": "The total positive charge of the nucleus, equal to the number of protons."
+    }
+  ],
+  "misconceptions": [
+    "symbol-case-ignored",
+    "symbols-from-english-names",
+    "hydrogen-is-alkali-metal",
+    "same-period-similar-properties",
+    "more-electrons-more-reactive",
+    "reactivity-increases-down-every-group",
+    "any-halogen-displaces",
+    "noble-gases-never-react",
+    "radius-increases-across-period",
+    "noble-gases-most-electronegative"
+  ],
+  "sources": [
+    "openstax-chem2e-ch2",
+    "openstax-chem2e-ch4",
+    "openstax-chem2e-ch6",
+    "openstax-chem2e-ch7",
+    "iupac-periodic-table",
+    "pubchem-periodic-table"
+  ]
+}

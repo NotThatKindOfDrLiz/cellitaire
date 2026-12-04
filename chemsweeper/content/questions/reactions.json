@@ -1,0 +1,1702 @@
+{
+  "module": "reactions",
+  "questions": [
+    {
+      "id": "rxn-001",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reactants-products",
+      "objective": "rxn.evidence-change",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Which observation is the clearest evidence that a chemical reaction has happened?",
+      "choices": [
+        {
+          "text": "Ice melts to form water on a warm bench.",
+          "why": "Melting is a change of state. The substance is still water, so it is a physical change."
+        },
+        {
+          "text": "Water boils and steam rises from the pan.",
+          "why": "Boiling changes liquid water into water vapour. No new substance is made."
+        },
+        {
+          "text": "Sugar dissolves in tea and disappears from view.",
+          "why": "Dissolving is a physical change: the sugar is still there and can be recovered by evaporating the water."
+        },
+        {
+          "text": "Two clear, colourless solutions are mixed and a yellow solid appears."
+        }
+      ],
+      "answer": 3,
+      "explanation": "A chemical reaction makes a new substance with different properties. A new coloured solid forming from two clear solutions shows a new substance; melting, dissolving and boiling do not.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-002",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reactants-products",
+      "objective": "rxn.identify-reactants-products",
+      "level": 1,
+      "type": "mc",
+      "prompt": "In the reaction [[Zn + CuSO4 -> ZnSO4 + Cu]], which substances are the reactants?",
+      "choices": [
+        {
+          "text": "[[Zn]] and [[CuSO4]]"
+        },
+        {
+          "text": "[[CuSO4]] only",
+          "why": "Zinc is also on the left of the arrow; it is a reactant too."
+        },
+        {
+          "text": "[[Zn]] and [[Cu]]",
+          "why": "Reactants are everything on the left of the arrow, not just the metals. Cu is a product."
+        },
+        {
+          "text": "[[ZnSO4]] and [[Cu]]",
+          "why": "These are on the right of the arrow, so they are the products: what the reaction makes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reactants are written on the left of the arrow and products on the right. Here zinc and copper(II) sulfate react to form zinc sulfate and copper.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-003",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reactants-products",
+      "objective": "rxn.word-equations",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Magnesium ribbon burns in air with a bright white flame and forms a white powder, magnesium oxide. Which word equation is correct?",
+      "choices": [
+        {
+          "text": "magnesium + air → magnesium oxide",
+          "why": "Air is a mixture. The substance that reacts with magnesium is the oxygen in the air, so the word equation names oxygen."
+        },
+        {
+          "text": "magnesium → magnesium oxide",
+          "why": "Magnesium oxide contains oxygen, which must come from a reactant. Oxygen is missing from the left side."
+        },
+        {
+          "text": "magnesium + oxygen → magnesium oxide"
+        },
+        {
+          "text": "magnesium oxide → magnesium + oxygen",
+          "why": "This is written backwards. Magnesium oxide is made, so it is the product, on the right."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Magnesium reacts with oxygen from the air to make magnesium oxide: magnesium + oxygen → magnesium oxide.",
+      "misconceptions": [
+        "burning-mass-from-nothing"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-004",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reactants-products",
+      "objective": "rxn.word-equations",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Hydrochloric acid reacts with sodium hydroxide solution. Which word equation is correct?",
+      "choices": [
+        {
+          "text": "hydrochloric acid + sodium hydroxide → sodium chloride + water"
+        },
+        {
+          "text": "hydrochloric acid + sodium hydroxide → sodium chloride",
+          "why": "The H+ from the acid and the OH- from the hydroxide combine to make water, which must be shown as a product."
+        },
+        {
+          "text": "hydrochloric acid + sodium hydroxide → sodium + chlorine + water",
+          "why": "Sodium and chlorine are not released as elements. They stay together as the salt sodium chloride."
+        },
+        {
+          "text": "hydrochloric acid + sodium hydroxide → sodium chloride + hydrogen",
+          "why": "Hydrogen gas forms when an acid reacts with a reactive metal. An acid and a hydroxide form a salt and water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An acid and a base (here a hydroxide) neutralise each other to form a salt and water. Hydrochloric acid gives a chloride salt.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-005",
+      "v": 1,
+      "module": "reactions",
+      "topic": "conservation-of-mass",
+      "objective": "rxn.conservation-atoms",
+      "level": 1,
+      "type": "mc",
+      "prompt": "Why is the total mass the same before and after a reaction in a sealed container?",
+      "choices": [
+        {
+          "text": "Reactions can only happen inside sealed containers.",
+          "why": "Reactions happen in open containers too. Sealing the container just stops gases escaping, so the balance shows the true total."
+        },
+        {
+          "text": "Energy released by the reaction balances out the mass.",
+          "why": "Energy changes in school chemistry reactions do not measurably change mass. Mass is conserved because the atoms are conserved."
+        },
+        {
+          "text": "Atoms are rearranged into new substances, but no atoms are created or destroyed."
+        },
+        {
+          "text": "The molecules do not change during a reaction.",
+          "why": "In a reaction molecules do change: bonds break and new bonds form. It is the atoms that are conserved."
+        }
+      ],
+      "answer": 2,
+      "explanation": "In a chemical reaction the same atoms are present before and after; they are just joined differently. Same atoms means same total mass.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch1"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-006",
+      "v": 1,
+      "module": "reactions",
+      "topic": "conservation-of-mass",
+      "objective": "rxn.mass-calc-conservation",
+      "level": 2,
+      "type": "numeric",
+      "prompt": "When 12.35 g of copper(II) carbonate is heated, it decomposes completely into 7.95 g of copper(II) oxide and carbon dioxide gas. What mass of carbon dioxide is produced?",
+      "answer": 4.4,
+      "tolerance": {
+        "abs": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Mass of reactant = total mass of products, so mass of [[CO2]] = 12.35 g − 7.95 g = 4.40 g.",
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-007",
+      "v": 1,
+      "module": "reactions",
+      "topic": "conservation-of-mass",
+      "objective": "rxn.open-closed-systems",
+      "level": 3,
+      "type": "mc",
+      "prompt": "A student heats magnesium ribbon in an open crucible until it has all turned into a white powder. The mass of the contents increases. What is the best explanation?",
+      "choices": [
+        {
+          "text": "Heating adds mass to substances.",
+          "why": "Heat is energy, not matter. The extra mass comes from oxygen atoms that have joined the magnesium."
+        },
+        {
+          "text": "The magnesium expands when it is hot, so it weighs more.",
+          "why": "Expanding changes volume, not mass. The number of atoms in the magnesium does not change by expanding."
+        },
+        {
+          "text": "Magnesium combines with oxygen from the air, so the product includes the mass of the oxygen atoms."
+        },
+        {
+          "text": "Mass is created during the reaction.",
+          "why": "Mass is never created in a chemical reaction. The crucible is open, so oxygen from the air can enter and react."
+        }
+      ],
+      "answer": 2,
+      "explanation": "In [[2Mg + O2 -> 2MgO]] oxygen from the air becomes part of the product. Because the crucible is open, that oxygen was never weighed at the start, so the mass appears to increase.",
+      "misconceptions": [
+        "burning-mass-from-nothing"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-008",
+      "v": 1,
+      "module": "reactions",
+      "topic": "conservation-of-mass",
+      "objective": "rxn.open-closed-systems",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Marble chips (calcium carbonate) are added to hydrochloric acid in an open beaker on a balance. The reading falls steadily while the mixture fizzes. What is the main reason?",
+      "choices": [
+        {
+          "text": "The products are less dense than the reactants.",
+          "why": "Density does not affect mass. Changing how tightly packed a substance is does not change how much matter there is."
+        },
+        {
+          "text": "Carbon dioxide gas is produced and escapes into the air."
+        },
+        {
+          "text": "The marble chips dissolve, and dissolved substances have no mass.",
+          "why": "Dissolved substances still have mass. The fall in mass matches the gas that escapes."
+        },
+        {
+          "text": "Mass is destroyed when bonds break.",
+          "why": "Atoms are not destroyed in a reaction. The atoms are still there; some have left the beaker as a gas."
+        }
+      ],
+      "answer": 1,
+      "explanation": "[[CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)]]. The [[CO2]] bubbles out of the open beaker, carrying its mass away, so the balance reading falls.",
+      "misconceptions": [
+        "mass-destroyed-gas"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-009",
+      "v": 1,
+      "module": "reactions",
+      "topic": "conservation-of-mass",
+      "objective": "rxn.open-closed-systems",
+      "level": 3,
+      "type": "mc",
+      "prompt": "The marble chips and hydrochloric acid reaction is repeated with small amounts inside a sealed plastic bottle on a balance. What will the balance show as the reaction happens?",
+      "choices": [
+        {
+          "text": "The mass decreases, because a gas is produced.",
+          "why": "Producing a gas only lowers the reading when the gas can leave. In a sealed bottle the gas, and its mass, stays on the balance."
+        },
+        {
+          "text": "The mass increases, because gas pressure pushes down on the balance.",
+          "why": "The gas pushes equally on all inside walls of the bottle, so it does not add an extra downward force beyond its own mass."
+        },
+        {
+          "text": "The mass decreases at first and then returns to the start value.",
+          "why": "Nothing leaves the bottle at any time, so there is no dip in the reading."
+        },
+        {
+          "text": "The mass stays the same, because the carbon dioxide cannot escape."
+        }
+      ],
+      "answer": 3,
+      "explanation": "In a closed system nothing can enter or leave, so the total mass of the bottle and its contents stays constant. This supports conservation of mass.",
+      "misconceptions": [
+        "mass-destroyed-gas"
+      ],
+      "criteria": [
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-010",
+      "v": 1,
+      "module": "reactions",
+      "topic": "conservation-of-mass",
+      "objective": "rxn.mass-calc-conservation",
+      "level": 4,
+      "type": "numeric",
+      "prompt": "A beaker containing hydrochloric acid has a mass of 85.20 g. A student adds 2.50 g of marble chips. When the fizzing stops, the beaker and contents have a total mass of 86.60 g. What mass of carbon dioxide escaped?",
+      "answer": 1.1,
+      "tolerance": {
+        "abs": 0.01
+      },
+      "units": "g",
+      "sigFigs": {
+        "n": 3,
+        "mode": "advise"
+      },
+      "calculator": true,
+      "explanation": "Starting total = 85.20 g + 2.50 g = 87.70 g. Mass lost = 87.70 g − 86.60 g = 1.10 g, which is the carbon dioxide that left the open beaker.",
+      "misconceptions": [
+        "mass-destroyed-gas"
+      ],
+      "criteria": [
+        "B",
+        "C"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-011",
+      "v": 1,
+      "module": "reactions",
+      "topic": "conservation-of-mass",
+      "objective": "rxn.conservation-atoms",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: when wood burns, the ash has much less mass than the wood, so mass has been destroyed.",
+      "answer": false,
+      "explanation": "Most of the atoms in the wood leave as carbon dioxide and water vapour. If all the gases were collected, the total mass of products would equal the mass of wood plus the oxygen used.",
+      "misconceptions": [
+        "mass-destroyed-gas"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-012",
+      "v": 1,
+      "module": "reactions",
+      "topic": "symbol-equations",
+      "objective": "rxn.state-symbols",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What does the state symbol (aq) mean?",
+      "choices": [
+        {
+          "text": "Dissolved in water (an aqueous solution)"
+        },
+        {
+          "text": "Liquid",
+          "why": "A pure liquid uses (l). (aq) means the substance is dissolved in water."
+        },
+        {
+          "text": "Gas",
+          "why": "Gases use (g)."
+        },
+        {
+          "text": "Acidic",
+          "why": "State symbols describe physical state, not whether something is an acid. Many (aq) solutions are neutral or alkaline."
+        }
+      ],
+      "answer": 0,
+      "explanation": "(s) solid, (l) liquid, (g) gas, (aq) aqueous: dissolved in water. For example, [[NaCl(aq)]] is salt solution while [[H2O(l)]] is liquid water.",
+      "misconceptions": [
+        "aq-means-liquid"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-013",
+      "v": 1,
+      "module": "reactions",
+      "topic": "symbol-equations",
+      "objective": "rxn.state-symbols",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Solid calcium carbonate reacts with hydrochloric acid to form calcium chloride solution, water and carbon dioxide gas. Which equation has the correct state symbols?",
+      "choices": [
+        {
+          "text": "[[CaCO3(aq) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(aq)]]",
+          "why": "Calcium carbonate is an insoluble solid (s), and the carbon dioxide escapes as a gas (g)."
+        },
+        {
+          "text": "[[CaCO3(s) + 2HCl(l) -> CaCl2(aq) + H2O(l) + CO2(g)]]",
+          "why": "Hydrochloric acid is hydrogen chloride dissolved in water, so it is (aq), not (l)."
+        },
+        {
+          "text": "[[CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)]]"
+        },
+        {
+          "text": "[[CaCO3(s) + 2HCl(aq) -> CaCl2(s) + H2O(l) + CO2(g)]]",
+          "why": "Calcium chloride is soluble and the question says it forms a solution, so it is (aq)."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Each state symbol must match the description: solid [[CaCO3]], acid as a solution (aq), soluble [[CaCl2]] (aq), water (l) and carbon dioxide gas (g).",
+      "misconceptions": [
+        "aq-means-liquid"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-014",
+      "v": 1,
+      "module": "reactions",
+      "topic": "symbol-equations",
+      "objective": "rxn.read-equation",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What does the equation [[2H2 + O2 -> 2H2O]] tell you?",
+      "choices": [
+        {
+          "text": "2 g of hydrogen reacts with 1 g of oxygen.",
+          "why": "Coefficients count particles (or moles), not grams. Molecules of different substances have different masses."
+        },
+        {
+          "text": "Each water molecule contains two hydrogen molecules.",
+          "why": "Water contains hydrogen atoms, not H2 molecules. The H2 molecules break apart and their atoms join with oxygen."
+        },
+        {
+          "text": "Hydrogen and oxygen react in equal masses.",
+          "why": "The coefficients are 2 and 1, and they are particle ratios, not masses. In fact about 8 g of oxygen reacts per 1 g of hydrogen."
+        },
+        {
+          "text": "Two molecules of hydrogen react with one molecule of oxygen to form two molecules of water."
+        }
+      ],
+      "answer": 3,
+      "explanation": "Coefficients give the ratio of particles: 2 H2 : 1 O2 : 2 H2O. The same ratio applies to moles, but not to masses.",
+      "misconceptions": [
+        "coefficients-are-masses"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-015",
+      "v": 1,
+      "module": "reactions",
+      "topic": "symbol-equations",
+      "objective": "rxn.word-to-symbol",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Sodium reacts with water to form sodium hydroxide solution and hydrogen gas. Which is the correct balanced symbol equation?",
+      "choices": [
+        {
+          "text": "[[2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g)]]"
+        },
+        {
+          "text": "[[Na(s) + H2O(l) -> NaOH(aq) + H2(g)]]",
+          "why": "The formulas are right but it is not balanced: there are 2 H atoms on the left and 3 on the right."
+        },
+        {
+          "text": "[[2Na(s) + H2O(l) -> Na2OH(aq) + H2(g)]]",
+          "why": "Na2OH is not a real substance. Sodium hydroxide is NaOH; balance with coefficients instead of changing formulas."
+        },
+        {
+          "text": "[[Na(s) + H2O(l) -> NaOH(aq) + H(g)]]",
+          "why": "Hydrogen gas exists as H2 molecules, not single H atoms. The formula must be H2."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Using correct formulas ([[NaOH]], [[H2]]) and then balancing with coefficients gives 2Na + 2H2O → 2NaOH + H2: 2 Na, 4 H and 2 O on each side.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-016",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balancing-rules",
+      "level": 2,
+      "type": "mc",
+      "prompt": "The equation [[H2 + O2 -> H2O]] is not balanced. Which change would balance it correctly?",
+      "choices": [
+        {
+          "text": "Change [[H2O]] to [[H2O2]].",
+          "why": "This balances the atoms but changes the product to hydrogen peroxide, a different substance. Only coefficients may be changed."
+        },
+        {
+          "text": "Put a 2 in front of [[H2]] and a 2 in front of [[H2O]]."
+        },
+        {
+          "text": "Put a 2 in front of [[H2O]] only.",
+          "why": "That balances oxygen (2 = 2) but makes 4 H on the right and only 2 H on the left."
+        },
+        {
+          "text": "Change [[O2]] to O.",
+          "why": "Oxygen gas exists as O2 molecules. Changing the formula describes something that is not the reactant."
+        }
+      ],
+      "answer": 1,
+      "explanation": "[[2H2 + O2 -> 2H2O]] has 4 H and 2 O on each side. Coefficients change the amounts while keeping the substances the same.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-017",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balancing-rules",
+      "level": 1,
+      "type": "tf",
+      "prompt": "True or false: when balancing an equation, you may change the small numbers (subscripts) inside a formula.",
+      "answer": false,
+      "explanation": "Subscripts define the substance; changing them changes what substance you are describing. Balance only by changing coefficients.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-018",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.check-balanced",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Which equation is correctly balanced and uses correct formulas?",
+      "choices": [
+        {
+          "text": "[[2Al + 3Cl2 -> AlCl3]]",
+          "why": "There are 2 Al and 6 Cl on the left but only 1 Al and 3 Cl on the right."
+        },
+        {
+          "text": "[[Al + Cl2 -> AlCl3]]",
+          "why": "Count chlorine: 2 on the left and 3 on the right. It is not balanced."
+        },
+        {
+          "text": "[[Al + 3Cl -> AlCl3]]",
+          "why": "The atoms balance, but chlorine exists as Cl2 molecules, so writing 3Cl misrepresents the reactant."
+        },
+        {
+          "text": "[[2Al + 3Cl2 -> 2AlCl3]]"
+        }
+      ],
+      "answer": 3,
+      "explanation": "[[2Al + 3Cl2 -> 2AlCl3]] has 2 Al and 6 Cl on each side, and every formula is a real substance.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-019",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.check-balanced",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Ammonia burns in a catalytic process: [[NH3 + O2 -> NO + H2O]]. Which set of coefficients, in order, balances it with the lowest whole numbers?",
+      "choices": [
+        {
+          "text": "2, 3, 2, 3",
+          "why": "Check oxygen: 3 × 2 = 6 on the left but 2 + 3 = 5 on the right."
+        },
+        {
+          "text": "4, 6, 4, 6",
+          "why": "N and H balance, but oxygen is 12 on the left and 4 + 6 = 10 on the right."
+        },
+        {
+          "text": "1, 1, 1, 1",
+          "why": "Nitrogen and oxygen happen to balance, but hydrogen does not: 3 H atoms on the left and 2 on the right."
+        },
+        {
+          "text": "4, 5, 4, 6"
+        }
+      ],
+      "answer": 3,
+      "explanation": "With 4, 5, 4, 6: N 4 = 4; H 12 = 12; O 10 = 4 + 6 = 10. These numbers have no common factor, so they are the lowest whole numbers.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-020",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balancing-rules",
+      "level": 4,
+      "type": "mc",
+      "prompt": "A student 'balances' [[Mg + O2 -> MgO]] by writing [[Mg + O2 -> MgO2]]. What is wrong with this?",
+      "choices": [
+        {
+          "text": "The student should have written Mg + O → MgO.",
+          "why": "Oxygen gas is made of O2 molecules, so the reactant must be written O2."
+        },
+        {
+          "text": "The student should just put a 2 in front of Mg.",
+          "why": "That gives 2 Mg on the left and 1 Mg on the right; MgO also needs a 2."
+        },
+        {
+          "text": "Nothing is wrong: the atoms are balanced, so the equation is correct.",
+          "why": "Equal atoms are not enough. Every formula must be the real substance, and magnesium oxide is MgO (Mg2+ and O2-)."
+        },
+        {
+          "text": "The student changed the product into a different substance. Magnesium oxide is MgO, so the correct answer is 2Mg + O2 → 2MgO."
+        }
+      ],
+      "answer": 3,
+      "explanation": "Balancing must keep every formula correct. [[2Mg + O2 -> 2MgO]] has 2 Mg and 2 O on each side and keeps magnesium oxide as [[MgO]].",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A",
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-021",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 3,
+      "type": "order",
+      "prompt": "Put these steps in order to balance the combustion of propane, [[C3H8 + O2 -> CO2 + H2O]].",
+      "steps": [
+        "Check that every formula is correct; do not change them from now on.",
+        "Balance carbon: put 3 in front of [[CO2]].",
+        "Balance hydrogen: put 4 in front of [[H2O]].",
+        "Balance oxygen last: 6 + 4 = 10 O atoms on the right, so put 5 in front of [[O2]].",
+        "Recount every element and check the coefficients are the lowest whole numbers."
+      ],
+      "explanation": "Balancing elements that appear in only one substance on each side (C, then H) first, and the free element (O2) last, avoids undoing earlier work. Result: [[C3H8 + 5O2 -> 3CO2 + 4H2O]].",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-022",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.check-balanced",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: an equation is balanced when it has the same number of molecules on each side.",
+      "answer": false,
+      "explanation": "Balancing is about atoms of each element. For example, [[2H2 + O2 -> 2H2O]] has 3 molecules on the left and 2 on the right, but it is balanced.",
+      "misconceptions": [
+        "balanced-means-equal-molecules"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-023",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.classify-type",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What type of reaction is [[CaCO3 -> CaO + CO2]]?",
+      "choices": [
+        {
+          "text": "combustion",
+          "why": "Combustion is a reaction with oxygen. There is no oxygen gas as a reactant here."
+        },
+        {
+          "text": "neutralisation",
+          "why": "Neutralisation is an acid reacting with a base. There is only one reactant here."
+        },
+        {
+          "text": "synthesis",
+          "why": "Synthesis joins two or more reactants into one product. Here one reactant breaks down into two products."
+        },
+        {
+          "text": "decomposition"
+        }
+      ],
+      "answer": 3,
+      "explanation": "One compound breaks down into two simpler substances, so it is a decomposition (this one needs strong heating: thermal decomposition).",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-024",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.classify-type",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What type of reaction is [[2Na + Cl2 -> 2NaCl]]?",
+      "choices": [
+        {
+          "text": "decomposition",
+          "why": "Decomposition breaks one substance into several. Here two elements combine into one compound."
+        },
+        {
+          "text": "synthesis"
+        },
+        {
+          "text": "single displacement",
+          "why": "In single displacement, an element replaces another element in a compound. Neither reactant here is a compound."
+        },
+        {
+          "text": "precipitation",
+          "why": "Precipitation happens when two solutions are mixed and an insoluble solid forms. Sodium and chlorine are not solutions."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Two elements combine to make a single product, so it is a synthesis reaction.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-025",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.classify-type",
+      "level": 1,
+      "type": "mc",
+      "prompt": "What type of reaction is [[HNO3(aq) + KOH(aq) -> KNO3(aq) + H2O(l)]]?",
+      "choices": [
+        {
+          "text": "precipitation",
+          "why": "No solid forms: potassium nitrate is soluble and stays (aq)."
+        },
+        {
+          "text": "decomposition",
+          "why": "There are two reactants. Decomposition starts from one."
+        },
+        {
+          "text": "neutralisation"
+        },
+        {
+          "text": "synthesis",
+          "why": "There are two products, not one. An acid and a base react to form a salt and water."
+        }
+      ],
+      "answer": 2,
+      "explanation": "An acid (nitric acid) reacts with a base (potassium hydroxide) to give a salt (potassium nitrate) and water: neutralisation.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-026",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.classify-type",
+      "level": 3,
+      "type": "multi",
+      "prompt": "Select every reaction that is a single displacement reaction.",
+      "choices": [
+        {
+          "text": "[[Cl2 + 2KBr -> 2KCl + Br2]]"
+        },
+        {
+          "text": "[[AgNO3 + NaCl -> AgCl + NaNO3]]",
+          "why": "Here two compounds swap partners and an insoluble solid forms: this is precipitation, not single displacement."
+        },
+        {
+          "text": "[[Mg + 2HCl -> MgCl2 + H2]]"
+        },
+        {
+          "text": "[[2H2O2 -> 2H2O + O2]]",
+          "why": "One compound breaks down; this is decomposition."
+        },
+        {
+          "text": "[[Zn + CuSO4 -> ZnSO4 + Cu]]"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "In single displacement, an element replaces another element in a compound: zinc replaces copper, chlorine replaces bromine, and magnesium replaces hydrogen.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-027",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.predict-combustion",
+      "level": 2,
+      "type": "mc",
+      "prompt": "What are the products of the complete combustion of methane, [[CH4]]?",
+      "choices": [
+        {
+          "text": "[[CO]] and [[H2O]]",
+          "why": "Carbon monoxide forms in incomplete combustion, when there is not enough oxygen. Complete combustion gives CO2."
+        },
+        {
+          "text": "[[CO2]] and [[H2O]]"
+        },
+        {
+          "text": "[[C]] and [[H2]]",
+          "why": "Burning is a reaction with oxygen; it does not just split methane into its elements."
+        },
+        {
+          "text": "[[CO2]] and [[H2]]",
+          "why": "The hydrogen in a fuel combines with oxygen to form water; it is not released as hydrogen gas."
+        }
+      ],
+      "answer": 1,
+      "explanation": "In complete combustion the carbon forms carbon dioxide and the hydrogen forms water: [[CH4 + 2O2 -> CO2 + 2H2O]].",
+      "misconceptions": [
+        "combustion-makes-hydrogen"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-028",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.predict-combustion",
+      "level": 2,
+      "type": "tf",
+      "prompt": "True or false: the complete combustion of a hydrocarbon such as butane produces hydrogen gas as one of its products.",
+      "answer": false,
+      "explanation": "Complete combustion of any hydrocarbon gives only carbon dioxide and water; the hydrogen atoms end up in [[H2O]].",
+      "misconceptions": [
+        "combustion-makes-hydrogen"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-029",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.neutralisation-products",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Sulfuric acid is neutralised by potassium hydroxide solution. What are the products?",
+      "choices": [
+        {
+          "text": "potassium sulfate and water"
+        },
+        {
+          "text": "potassium sulfate and hydrogen",
+          "why": "Hydrogen forms when an acid reacts with a reactive metal. With a hydroxide, the H+ and OH- form water."
+        },
+        {
+          "text": "potassium, sulfur and water",
+          "why": "The metal and the acid's negative ion stay together as a salt; elements are not released."
+        },
+        {
+          "text": "potassium sulfide and water",
+          "why": "Sulfuric acid (H2SO4) contains the sulfate ion, so it forms sulfate salts. Sulfide (S2-) contains no oxygen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "acid + base → salt + water. [[H2SO4 + 2KOH -> K2SO4 + 2H2O]]: the salt is potassium sulfate.",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-030",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.neutralisation-products",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Which acid and base react together to make the salt calcium nitrate?",
+      "choices": [
+        {
+          "text": "hydrochloric acid and calcium hydroxide",
+          "why": "Hydrochloric acid gives chloride salts, so this makes calcium chloride."
+        },
+        {
+          "text": "nitric acid and calcium hydroxide"
+        },
+        {
+          "text": "nitric acid and sodium hydroxide",
+          "why": "The metal in the salt comes from the base. This pair makes sodium nitrate."
+        },
+        {
+          "text": "sulfuric acid and calcium hydroxide",
+          "why": "Sulfuric acid gives sulfate salts, so this makes calcium sulfate."
+        }
+      ],
+      "answer": 1,
+      "explanation": "The metal ion in the salt comes from the base and the negative ion comes from the acid. Calcium from calcium hydroxide, nitrate from nitric acid: [[2HNO3 + Ca(OH)2 -> Ca(NO3)2 + 2H2O]].",
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-031",
+      "v": 1,
+      "module": "reactions",
+      "topic": "reaction-types",
+      "objective": "rxn.classify-type",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Which reaction can correctly be described as both synthesis and combustion?",
+      "choices": [
+        {
+          "text": "[[2H2O -> 2H2 + O2]]",
+          "why": "One substance breaks down into two, so it is decomposition."
+        },
+        {
+          "text": "[[2Mg + O2 -> 2MgO]]"
+        },
+        {
+          "text": "[[CH4 + 2O2 -> CO2 + 2H2O]]",
+          "why": "This is combustion, but it gives two products, so it is not synthesis."
+        },
+        {
+          "text": "[[CaO + H2O -> Ca(OH)2]]",
+          "why": "This is synthesis (one product), but nothing is burning in oxygen, so it is not combustion."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Magnesium burns in oxygen (combustion) and two reactants form one product (synthesis). Reaction types are labels for patterns, and one reaction can fit more than one.",
+      "criteria": [
+        "A",
+        "D"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-032",
+      "v": 1,
+      "module": "reactions",
+      "topic": "displacement",
+      "objective": "rxn.reactivity-series-predict",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Reactivity series (most reactive first): K > Na > Ca > Mg > Al > Zn > Fe > Cu > Ag. Which mixture will react?",
+      "choices": [
+        {
+          "text": "copper added to magnesium sulfate solution",
+          "why": "Copper is below magnesium, so it is less reactive and cannot displace magnesium."
+        },
+        {
+          "text": "silver added to zinc sulfate solution",
+          "why": "Silver is the least reactive metal in this list, so it cannot displace zinc."
+        },
+        {
+          "text": "magnesium added to copper(II) sulfate solution"
+        },
+        {
+          "text": "iron added to zinc sulfate solution",
+          "why": "Iron is below zinc, so it cannot displace zinc from its compounds."
+        }
+      ],
+      "answer": 2,
+      "explanation": "A metal displaces another metal from its compound only if it is higher in the reactivity series. Magnesium is above copper.",
+      "misconceptions": [
+        "any-metal-displaces"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch17"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-033",
+      "v": 1,
+      "module": "reactions",
+      "topic": "displacement",
+      "objective": "rxn.displacement-products",
+      "level": 2,
+      "type": "tf",
+      "prompt": "Reactivity series (most reactive first): K > Na > Ca > Mg > Al > Zn > Fe > Cu > Ag. True or false: a copper wire placed in silver nitrate solution becomes coated with silver.",
+      "answer": true,
+      "explanation": "Copper is above silver, so it displaces silver: [[Cu(s) + 2AgNO3(aq) -> Cu(NO3)2(aq) + 2Ag(s)]].",
+      "misconceptions": [
+        "any-metal-displaces"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch17"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-034",
+      "v": 1,
+      "module": "reactions",
+      "topic": "displacement",
+      "objective": "rxn.reactivity-series-predict",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Reactivity series (most reactive first): K > Na > Ca > Mg > Al > Zn > Fe > Cu > Ag. Metal X displaces copper from copper(II) sulfate solution, but has no reaction with zinc sulfate solution. Where does X fit in the series?",
+      "choices": [
+        {
+          "text": "It cannot be placed from this information.",
+          "why": "Two results are enough: X is more reactive than copper and less reactive than zinc."
+        },
+        {
+          "text": "Between zinc and copper"
+        },
+        {
+          "text": "Above zinc",
+          "why": "If X were above zinc, it would displace zinc from zinc sulfate. It does not."
+        },
+        {
+          "text": "Below copper",
+          "why": "If X were below copper, it could not displace copper. It does."
+        }
+      ],
+      "answer": 1,
+      "explanation": "Displacing copper shows X is more reactive than Cu; not displacing zinc shows it is less reactive than Zn. So X lies between them, like iron.",
+      "misconceptions": [
+        "any-metal-displaces"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch17"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-035",
+      "v": 1,
+      "module": "reactions",
+      "topic": "precipitation",
+      "objective": "rxn.solubility-rules",
+      "level": 2,
+      "type": "mc",
+      "prompt": "Solubility rules: all nitrates are soluble; all sodium, potassium and ammonium compounds are soluble; most chlorides are soluble, except silver chloride; most sulfates are soluble, except barium sulfate; most carbonates and hydroxides are insoluble, except those of sodium, potassium and ammonium. Silver nitrate solution is mixed with sodium chloride solution. What is the precipitate?",
+      "choices": [
+        {
+          "text": "silver chloride"
+        },
+        {
+          "text": "There is no precipitate.",
+          "why": "Silver chloride is listed as insoluble, so it forms a white solid."
+        },
+        {
+          "text": "sodium nitrate",
+          "why": "All nitrates and all sodium compounds are soluble, so sodium nitrate stays dissolved."
+        },
+        {
+          "text": "silver sodium",
+          "why": "Two metals do not combine in this reaction. The ions swap partners: Ag+ with Cl-, Na+ with NO3-."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The ions swap partners to give silver chloride and sodium nitrate. Silver chloride is insoluble, so it forms a white precipitate: [[AgNO3(aq) + NaCl(aq) -> AgCl(s) + NaNO3(aq)]].",
+      "misconceptions": [
+        "precipitate-is-dissolved"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-036",
+      "v": 1,
+      "module": "reactions",
+      "topic": "precipitation",
+      "objective": "rxn.solubility-rules",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Solubility rules: all nitrates are soluble; all sodium, potassium and ammonium compounds are soluble; most chlorides are soluble, except silver chloride; most sulfates are soluble, except barium sulfate; most carbonates and hydroxides are insoluble, except those of sodium, potassium and ammonium. Which pair of solutions will form a precipitate when mixed?",
+      "choices": [
+        {
+          "text": "barium chloride and sodium sulfate"
+        },
+        {
+          "text": "sodium chloride and potassium nitrate",
+          "why": "Every possible product (sodium nitrate, potassium chloride) contains Na+, K+ or nitrate, so all are soluble."
+        },
+        {
+          "text": "sodium nitrate and potassium chloride",
+          "why": "Swapping partners gives sodium chloride and potassium nitrate. Both are soluble."
+        },
+        {
+          "text": "potassium sulfate and ammonium chloride",
+          "why": "Possible products are potassium chloride and ammonium sulfate. Both are soluble."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Swapping partners gives barium sulfate and sodium chloride. Barium sulfate is insoluble, so it precipitates: [[BaCl2(aq) + Na2SO4(aq) -> BaSO4(s) + 2NaCl(aq)]].",
+      "misconceptions": [
+        "precipitate-is-dissolved"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-037",
+      "v": 1,
+      "module": "reactions",
+      "topic": "precipitation",
+      "objective": "rxn.precipitation-equations",
+      "level": 3,
+      "type": "mc",
+      "prompt": "Solubility rules: all nitrates are soluble; all sodium, potassium and ammonium compounds are soluble; most chlorides are soluble, except silver chloride; most sulfates are soluble, except barium sulfate; most carbonates and hydroxides are insoluble, except those of sodium, potassium and ammonium. Copper(II) sulfate solution is mixed with sodium hydroxide solution and a blue solid forms. Which equation is correct?",
+      "choices": [
+        {
+          "text": "[[CuSO4(aq) + 2NaOH(aq) -> Cu(OH)2(s) + Na2SO4(aq)]]"
+        },
+        {
+          "text": "[[CuSO4(aq) + NaOH(aq) -> CuOH(s) + NaSO4(aq)]]",
+          "why": "The formulas are wrong. Cu2+ needs two OH-, and two Na+ are needed to balance SO4 2-."
+        },
+        {
+          "text": "[[CuSO4(aq) + 2NaOH(aq) -> Cu(OH)2(aq) + Na2SO4(aq)]]",
+          "why": "If everything stayed (aq) there would be no blue solid. Copper(II) hydroxide is the precipitate."
+        },
+        {
+          "text": "[[CuSO4(aq) + 2NaOH(aq) -> Cu(OH)2(aq) + Na2SO4(s)]]",
+          "why": "The state symbols are swapped. Copper(II) hydroxide is insoluble (s); sodium sulfate is soluble (aq)."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hydroxides are insoluble except those of sodium, potassium and ammonium, so [[Cu(OH)2]] is the blue precipitate (s) and [[Na2SO4]] stays in solution (aq).",
+      "misconceptions": [
+        "precipitate-is-dissolved",
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-038",
+      "v": 1,
+      "module": "reactions",
+      "topic": "precipitation",
+      "objective": "rxn.solubility-rules",
+      "level": 4,
+      "type": "mc",
+      "prompt": "Solubility rules: all nitrates are soluble; all sodium, potassium and ammonium compounds are soluble; most chlorides are soluble, except silver chloride; most sulfates are soluble, except barium sulfate; most carbonates and hydroxides are insoluble, except those of sodium, potassium and ammonium. An unknown solution of a single sodium compound forms a precipitate with silver nitrate solution, but no precipitate with barium chloride solution. Which compound could it be?",
+      "choices": [
+        {
+          "text": "sodium nitrate",
+          "why": "All nitrates are soluble, so there would be no precipitate with silver nitrate."
+        },
+        {
+          "text": "sodium carbonate",
+          "why": "Carbonates are insoluble (except Na, K, NH4), so it would form a precipitate with barium chloride as well."
+        },
+        {
+          "text": "sodium chloride"
+        },
+        {
+          "text": "sodium sulfate",
+          "why": "Sulfate would form insoluble barium sulfate with barium chloride, so there would be a precipitate in the second test."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Chloride gives insoluble silver chloride with silver nitrate, but barium chloride and sodium chloride are both soluble, so there is no precipitate with barium chloride.",
+      "misconceptions": [
+        "precipitate-is-dissolved"
+      ],
+      "criteria": [
+        "A",
+        "B"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4",
+        "openstax-chem2e-ch11"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-039",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 1,
+      "type": "balance",
+      "prompt": "Balance the equation for the reaction of hydrogen with chlorine. Use the lowest whole-number coefficients.",
+      "equation": "H2 + Cl2 -> HCl",
+      "answer": [
+        1,
+        1,
+        2
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[H2 + Cl2 -> 2HCl]]. Check: H 2 = 2, Cl 2 = 2.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-040",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 2,
+      "type": "balance",
+      "prompt": "Balance the equation for lithium burning in oxygen. Use the lowest whole-number coefficients.",
+      "equation": "Li + O2 -> Li2O",
+      "answer": [
+        4,
+        1,
+        2
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[4Li + O2 -> 2Li2O]]. Check: Li 4 = 4, O 2 = 2.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-041",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 2,
+      "type": "balance",
+      "prompt": "Balance the equation for making ammonia from nitrogen and hydrogen. Use the lowest whole-number coefficients.",
+      "equation": "N2 + H2 -> NH3",
+      "answer": [
+        1,
+        3,
+        2
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[N2 + 3H2 -> 2NH3]]. Check: N 2 = 2, H 6 = 6.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-042",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 1,
+      "type": "balance",
+      "prompt": "Balance the equation for sodium reacting with chlorine. Use the lowest whole-number coefficients.",
+      "equation": "Na + Cl2 -> NaCl",
+      "answer": [
+        2,
+        1,
+        2
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[2Na + Cl2 -> 2NaCl]]. Check: Na 2 = 2, Cl 2 = 2.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-043",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 2,
+      "type": "balance",
+      "prompt": "Balance the equation for the complete combustion of ethene. Use the lowest whole-number coefficients.",
+      "equation": "C2H4 + O2 -> CO2 + H2O",
+      "answer": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[C2H4 + 3O2 -> 2CO2 + 2H2O]]. Check: C 2 = 2, H 4 = 4, O 6 = 6. Balance C, then H, then O last.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-044",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 3,
+      "type": "balance",
+      "prompt": "Balance the equation for aluminium reacting with oxygen. Use the lowest whole-number coefficients.",
+      "equation": "Al + O2 -> Al2O3",
+      "answer": [
+        4,
+        3,
+        2
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[4Al + 3O2 -> 2Al2O3]]. Check: Al 4 = 4, O 6 = 6. The lowest common multiple of 2 and 3 (oxygen) is 6.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-045",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 2,
+      "type": "balance",
+      "prompt": "Balance the equation for zinc reacting with hydrochloric acid. Use the lowest whole-number coefficients.",
+      "equation": "Zn + HCl -> ZnCl2 + H2",
+      "answer": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[Zn + 2HCl -> ZnCl2 + H2]]. Check: Zn 1 = 1, H 2 = 2, Cl 2 = 2.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-046",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 3,
+      "type": "balance",
+      "prompt": "Balance the equation for the thermal decomposition of potassium chlorate. Use the lowest whole-number coefficients.",
+      "equation": "KClO3 -> KCl + O2",
+      "answer": [
+        2,
+        2,
+        3
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[2KClO3 -> 2KCl + 3O2]]. Check: K 2 = 2, Cl 2 = 2, O 6 = 6.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-047",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 2,
+      "type": "balance",
+      "prompt": "Balance the equation for the neutralisation of sulfuric acid by sodium hydroxide. Use the lowest whole-number coefficients.",
+      "equation": "H2SO4 + NaOH -> Na2SO4 + H2O",
+      "answer": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[H2SO4 + 2NaOH -> Na2SO4 + 2H2O]]. Check: H 4 = 4, S 1 = 1, O 6 = 6, Na 2 = 2.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-048",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 4,
+      "type": "balance",
+      "prompt": "Balance the equation for the complete combustion of ethane. Use the lowest whole-number coefficients.",
+      "equation": "C2H6 + O2 -> CO2 + H2O",
+      "answer": [
+        2,
+        7,
+        4,
+        6
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[2C2H6 + 7O2 -> 4CO2 + 6H2O]]. Check: C 4 = 4, H 12 = 12, O 14 = 14. If you reach a half (3.5 O2), double every coefficient.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-049",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 3,
+      "type": "balance",
+      "prompt": "Balance the equation for aluminium displacing copper from copper(II) sulfate. Use the lowest whole-number coefficients.",
+      "equation": "Al + CuSO4 -> Al2(SO4)3 + Cu",
+      "answer": [
+        2,
+        3,
+        1,
+        3
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[2Al + 3CuSO4 -> Al2(SO4)3 + 3Cu]]. Check: Al 2 = 2, Cu 3 = 3, S 3 = 3, O 12 = 12. Treat sulfate as one unit.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    },
+    {
+      "id": "rxn-050",
+      "v": 1,
+      "module": "reactions",
+      "topic": "balancing",
+      "objective": "rxn.balance-equations",
+      "level": 4,
+      "type": "balance",
+      "prompt": "Balance the equation for the neutralisation of phosphoric acid by calcium hydroxide. Use the lowest whole-number coefficients.",
+      "equation": "Ca(OH)2 + H3PO4 -> Ca3(PO4)2 + H2O",
+      "answer": [
+        3,
+        2,
+        1,
+        6
+      ],
+      "lowestTerms": true,
+      "explanation": "Balanced: [[3Ca(OH)2 + 2H3PO4 -> Ca3(PO4)2 + 6H2O]]. Check: Ca 3 = 3, O 14 = 14, H 12 = 12, P 2 = 2. Balance Ca and PO4 as units first, then H and O.",
+      "misconceptions": [
+        "change-subscripts-to-balance"
+      ],
+      "criteria": [
+        "A"
+      ],
+      "sources": [
+        "openstax-chem2e-ch4"
+      ],
+      "review": "auto-validated"
+    }
+  ]
+}

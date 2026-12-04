@@ -1,0 +1,166 @@
+{
+  "module": "matter",
+  "title": "Matter and its properties",
+  "summary": "Everything around you is matter: anything that has mass and takes up space. This page covers how chemists classify matter, how the particle model explains states and changes of state, how to calculate density, and how to separate and analyse mixtures.",
+  "concepts": [
+    {
+      "topic": "classifying-matter",
+      "title": "Elements, compounds and mixtures",
+      "body": [
+        "An element contains only one kind of atom, for example sulfur, copper or oxygen gas ([[O2]]). A compound contains two or more elements chemically bonded in a fixed ratio, for example water ([[H2O]]) or carbon dioxide ([[CO2]]). A compound is a new substance: its properties are usually very different from those of the elements it is made from.",
+        "A mixture contains two or more substances that are not chemically bonded to each other. The proportions can vary, each component keeps its own properties, and the components can be separated by physical methods such as filtration or distillation."
+      ]
+    },
+    {
+      "topic": "classifying-matter",
+      "title": "Pure substances and types of mixture",
+      "body": [
+        "In chemistry, a pure substance is a single element or a single compound. This is different from everyday language, where 'pure' often means 'natural' or 'nothing added'. A pure substance melts and boils at fixed, sharp temperatures; impurities usually lower the melting point and make it melt over a range of temperatures.",
+        "A homogeneous mixture has the same composition throughout, and you cannot see separate parts, for example salt water, clean air or brass. A heterogeneous mixture has visibly different parts, for example sand in water, granite or oil floating on vinegar. A clear, colourless liquid can still be a mixture, because dissolved substances are invisible."
+      ]
+    },
+    {
+      "topic": "properties-changes",
+      "title": "Physical and chemical properties and changes",
+      "body": [
+        "Physical properties can be observed or measured without changing what the substance is: colour, density, melting point, boiling point, hardness and electrical conductivity. Chemical properties describe how a substance reacts to form new substances: flammability, reaction with acids, or tendency to rust.",
+        "In a physical change, no new substance forms; examples are changes of state and dissolving. In a chemical change, new substances form; examples are burning, rusting and cooking an egg. Gas production, colour change, temperature change, light and the formation of a precipitate are evidence of a chemical change, but no single observation proves it: dissolving a coloured solid changes colour, and boiling makes bubbles, without any reaction."
+      ]
+    },
+    {
+      "topic": "particle-theory",
+      "title": "The particle model of solids, liquids and gases",
+      "body": [
+        "In a solid, particles are closely packed, usually in a regular pattern, and vibrate about fixed positions. In a liquid, particles are still close together but randomly arranged and able to slide past each other. In a gas, particles are far apart and move quickly in random directions. The space between particles is empty: it is not filled with air.",
+        "When a substance is heated, its particles gain energy and move or vibrate more, so on average they take up more space and the substance expands. The particles themselves do not get bigger. Gas pressure comes from particles colliding with the walls of their container; faster particles collide harder and more often. Diffusion is the spreading of particles caused by their random movement."
+      ]
+    },
+    {
+      "topic": "particle-theory",
+      "title": "Changes of state",
+      "body": [
+        "Melting (solid to liquid), boiling and evaporation (liquid to gas) and sublimation (solid to gas) need energy to overcome the attractions between particles. Freezing (liquid to solid) and condensation (gas to liquid) release energy. During melting or boiling of a pure substance, the temperature stays constant until the change of state is complete, because the energy supplied is used to overcome attractions rather than to make the particles move faster.",
+        "Evaporation happens only at the surface of a liquid and can happen at any temperature, because some surface particles always have enough energy to escape. Boiling happens throughout the liquid at the boiling point. A substance is a solid below its melting point, a liquid between its melting and boiling points, and a gas above its boiling point."
+      ]
+    },
+    {
+      "topic": "density",
+      "title": "Density",
+      "body": [
+        "Density is the mass of a substance per unit volume: density = mass ÷ volume. In school chemistry it is usually given in g/cm^{3}. Water has a density of about 1.00 g/cm^{3}. Density is a property of the material, so cutting a sample in half does not change it.",
+        "Whether something floats depends on density, not on mass or size alone: an object less dense than a liquid floats on it. The volume of a regular solid can be calculated from its dimensions; the volume of an irregular solid is found by displacement, by measuring how much the water level in a measuring cylinder rises when the object is lowered in."
+      ]
+    },
+    {
+      "topic": "separation-techniques",
+      "title": "Choosing a separation technique",
+      "body": [
+        "Filtration separates an insoluble solid (the residue) from a liquid or solution (the filtrate). Evaporation removes a solvent to leave a dissolved solid behind. Crystallisation concentrates a solution by heating and then cools it so crystals form; it is used when a solid would decompose or lose its water of crystallisation if heated to dryness, as with blue copper(II) sulfate crystals.",
+        "Simple distillation separates a solvent from a solution, for example pure water from seawater: the solvent boils, its vapour is cooled in a condenser and the liquid (the distillate) is collected. Fractional distillation separates liquids that mix completely but have different boiling points, such as ethanol (78 °C) and water (100 °C), using a fractionating column. Other methods include a separating funnel for liquids that do not mix and a magnet for magnetic solids such as iron."
+      ]
+    },
+    {
+      "topic": "chromatography",
+      "title": "Paper chromatography and R_{f} values",
+      "body": [
+        "Paper chromatography separates dissolved substances, such as the dyes in an ink, because they travel up the paper with the solvent at different rates. A pencil baseline is drawn near the bottom of the paper (pencil, because graphite does not dissolve), small spots of the samples are placed on it, and the paper is stood in solvent with the solvent level below the baseline. When the solvent has nearly reached the top, the paper is removed and the solvent front is marked.",
+        "The R_{f} value = distance moved by the substance ÷ distance moved by the solvent front, both measured from the baseline. It is always between 0 and 1 and has no units. In the same solvent and paper, a substance always has the same R_{f}, so matching R_{f} values can identify substances. One spot suggests but does not prove a pure substance, because two substances can share an R_{f} value in one solvent."
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "title": "Density of a regular block",
+      "problem": "A metal block measures 5.00 cm × 2.00 cm × 1.50 cm and has a mass of 118 g. Calculate its density.",
+      "steps": [
+        "Volume = 5.00 cm × 2.00 cm × 1.50 cm = 15.0 cm^{3}",
+        "Density = mass ÷ volume = 118 g ÷ 15.0 cm^{3}",
+        "Density = 7.866… g/cm^{3}, which rounds to 7.87 g/cm^{3} (3 significant figures)"
+      ],
+      "answer": "7.87 g/cm^{3} (a close match for iron)"
+    },
+    {
+      "title": "Density of an irregular object by displacement",
+      "problem": "A pebble has a mass of 45.0 g. When it is lowered into a measuring cylinder, the water level rises from 30.0 cm^{3} to 47.0 cm^{3}. Calculate the density of the pebble.",
+      "steps": [
+        "Volume of pebble = volume of water displaced = 47.0 cm^{3} − 30.0 cm^{3} = 17.0 cm^{3}",
+        "Density = 45.0 g ÷ 17.0 cm^{3} = 2.647… g/cm^{3}",
+        "Round to 3 significant figures, matching the data"
+      ],
+      "answer": "2.65 g/cm^{3}"
+    },
+    {
+      "title": "Finding mass from density",
+      "problem": "Olive oil has a density of 0.910 g/cm^{3}. What is the mass of 500 cm^{3} of olive oil?",
+      "steps": [
+        "Rearrange density = mass ÷ volume to give mass = density × volume",
+        "Mass = 0.910 g/cm^{3} × 500 cm^{3} = 455 g"
+      ],
+      "answer": "455 g"
+    },
+    {
+      "title": "Calculating an R_{f} value",
+      "problem": "On a chromatogram, the solvent front is 7.5 cm above the baseline and a blue spot is 4.5 cm above the baseline. Calculate the R_{f} value of the blue substance.",
+      "steps": [
+        "R_{f} = distance moved by substance ÷ distance moved by solvent front",
+        "R_{f} = 4.5 cm ÷ 7.5 cm = 0.60",
+        "The units cancel, so R_{f} has no units; check that the value is between 0 and 1"
+      ],
+      "answer": "R_{f} = 0.60"
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Density",
+      "expression": "ρ = m ÷ V",
+      "meaning": "ρ is density (g/cm^{3}), m is mass (g) and V is volume (cm^{3}). Rearranged: m = ρ × V and V = m ÷ ρ."
+    },
+    {
+      "name": "Volume by displacement",
+      "expression": "V_{object} = V_{final} − V_{initial}",
+      "meaning": "V_{initial} and V_{final} are the measuring-cylinder readings (cm^{3}) before and after the object is fully submerged."
+    },
+    {
+      "name": "Retention factor",
+      "expression": "R_{f} = distance moved by substance ÷ distance moved by solvent front",
+      "meaning": "Both distances are measured from the baseline in the same units (for example cm). R_{f} has no units and lies between 0 and 1."
+    }
+  ],
+  "glossary": [
+    { "term": "Matter", "definition": "Anything that has mass and takes up space." },
+    { "term": "Element", "definition": "A substance made of only one kind of atom; it cannot be broken down into simpler substances by chemical reactions." },
+    { "term": "Compound", "definition": "A substance made of two or more elements chemically bonded together in a fixed ratio." },
+    { "term": "Mixture", "definition": "Two or more substances that are together but not chemically bonded; the proportions can vary." },
+    { "term": "Pure substance", "definition": "A single element or a single compound, with nothing else mixed in." },
+    { "term": "Homogeneous mixture", "definition": "A mixture with the same composition throughout, such as a solution." },
+    { "term": "Heterogeneous mixture", "definition": "A mixture whose different parts can be seen or that varies from place to place." },
+    { "term": "Physical change", "definition": "A change in which no new substance is formed, such as melting or dissolving." },
+    { "term": "Chemical change", "definition": "A change in which one or more new substances are formed, such as burning." },
+    { "term": "Diffusion", "definition": "The spreading out of particles from where they are more concentrated to where they are less concentrated, caused by their random movement." },
+    { "term": "Sublimation", "definition": "A change of state directly from solid to gas without becoming a liquid." },
+    { "term": "Density", "definition": "Mass per unit volume of a substance, often measured in g/cm^{3}." },
+    { "term": "Solute", "definition": "The substance that dissolves in a solvent to form a solution." },
+    { "term": "Solvent", "definition": "The liquid in which a solute dissolves." },
+    { "term": "Filtrate", "definition": "The liquid that passes through the filter paper during filtration." },
+    { "term": "Residue", "definition": "The solid left on the filter paper during filtration." },
+    { "term": "Distillate", "definition": "The liquid collected after its vapour has been condensed during distillation." },
+    { "term": "Water of crystallisation", "definition": "Water molecules that are part of the structure of some crystals, such as blue copper(II) sulfate." },
+    { "term": "Solvent front", "definition": "The furthest point the solvent has reached on a chromatogram." },
+    { "term": "R_{f} value", "definition": "The ratio of the distance moved by a substance to the distance moved by the solvent front in chromatography." }
+  ],
+  "misconceptions": [
+    "particles-expand-when-heated",
+    "space-between-particles-is-air",
+    "dissolving-is-melting",
+    "dissolved-substance-disappears",
+    "boiling-breaks-molecules",
+    "pure-means-natural",
+    "clear-liquid-is-pure",
+    "compound-keeps-element-properties",
+    "heavy-objects-sink",
+    "colour-change-proves-reaction",
+    "one-spot-means-pure",
+    "solid-particles-still"
+  ],
+  "sources": ["openstax-chem2e-ch1", "openstax-chem2e-ch9", "openstax-chem2e-ch10", "openstax-chem2e-ch11"]
+}
