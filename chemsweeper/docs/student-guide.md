@@ -12,8 +12,8 @@ tile you think hides a hazard. Click a number whose hazards are all marked to cl
 
 **No-guess samples** (on by default) can always be solved by logic — you never need to guess.
 
-**Energy:** Lab questions pop up at natural pauses. Correct answers earn energy (kJ). Wrong answers
-never cost anything — if you're not sure, make your best guess and read the explanation. Press *Lab question* whenever you like.
+**Energy:** Lab questions pop up at natural pauses. Correct answers earn energy (kJ); a wrong answer
+earns none. If you're not sure, make your best guess and read the explanation. Press *Lab question* whenever you like.
 
 **Instruments:** spend energy on the **Spectrometer** (proves one tile safe and explains why) or the
 **Probe** (tests a tile you pick). Wins with instruments count as assisted.

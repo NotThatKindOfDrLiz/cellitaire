@@ -4,7 +4,7 @@ A block-pushing puzzle adventure with French SVT questions for **cinquième** (c
 
 - 6 regions (one per chapter), 7 rooms each, played in order as one journey.
 - Push every block onto a circle to open the exit. Undo and restart are free; hints (play the next moves up to the next push) cost one.
-- A checkpoint question after each new room (three at the end of a region). A correct answer earns a hint; a wrong one costs nothing. Missed questions come back (Leitner boxes).
+- A checkpoint question after each new room (three at the end of a region). A correct answer earns a hint; a wrong one earns none. Missed questions come back (Leitner boxes).
 - The Carnet shows progress per chapter and offers 5-question reviews of chapters already reached.
 - Plain ES modules, no runtime dependencies, no build step beyond copying. Progress stays in `localStorage` (`expedition.save`).
 

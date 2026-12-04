@@ -253,3 +253,10 @@ test('language switch: the language being shown is underlined, the other is not'
     expect(await border('.lang a'), path).toBe(0);
   }
 });
+
+test('no "wrong answers never cost anything" phrasing on any page', async ({ page }) => {
+  for (const path of ['/', '/about/', '/fr/', '/fr/a-propos/']) {
+    await page.goto(path);
+    expect(await page.locator('body').innerText(), path).not.toMatch(/never cost|ne coûte jamais|ne te coûte/i);
+  }
+});

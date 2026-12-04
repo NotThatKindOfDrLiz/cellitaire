@@ -306,3 +306,11 @@ test('links back to Extra Credit go to the French home page', async ({ page }) =
   await page.getByRole('button', { name: 'À propos' }).click();
   await expect(page.locator('#info a', { hasText: 'Extra Credit' })).toHaveAttribute('href', 'https://extracredit.games/fr/');
 });
+
+test('help explains wrong answers plainly (no "ne te coûte rien")', async ({ page }) => {
+  await fresh(page);
+  await page.getByRole('button', { name: 'Aide' }).click();
+  const help = await page.locator('#info').innerText();
+  expect(help).not.toMatch(/coûte/);
+  expect(help).toMatch(/explication/);
+});

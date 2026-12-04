@@ -783,7 +783,7 @@ function showHelp() {
       h('li', { text: 'Touch: tap reveals, long-press marks. Use the “Tap: reveal / mark” button to swap them. Drag to scroll big boards; +/− change tile size.' }),
       h('li', { text: 'Keyboard: Tab to the board, arrow keys to move, Enter or Space to reveal, F to mark, C to clear around a number.' })),
     h('h3', { text: 'Chemistry and energy' }),
-    p('Now and then a Lab question appears at a natural pause. Correct answers earn energy (kJ). Wrong answers never cost you anything — if you’re not sure, make your best guess and read the explanation. Missed questions come back later so you can check you’ve got them. You can also press “Lab question” any time.'),
+    p('Now and then a Lab question appears at a natural pause. Correct answers earn energy (kJ); a wrong answer earns none. If you’re not sure, make your best guess and read the explanation. Missed questions come back later so you can check you’ve got them. You can also press “Lab question” any time.'),
     p('Spend energy on instruments: the Spectrometer proves one tile safe (and explains why), and the Probe tests a tile you choose. Using instruments marks a sample as assisted.'),
     h('h3', { text: 'No-guess samples' }),
     p('With no-guess on, every sample is checked by a solver before you play, so it can be finished by logic alone — no coin-flips needed.'),

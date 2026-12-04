@@ -66,7 +66,7 @@ Measured: 100% success for all three presets; Advanced p95 ≈ 30 ms.
 ### The learning engine
 Leitner boxes counted in questions answered (`intervals: [2, 5, 12, 30, 70, 150]`), with day gates for
 the top boxes (1, 3 and 7 days) so mastery needs recall after a real gap. A correct answer straight
-after seeing the explanation only moves an item from box 0 to 1. Wrong answers never cost anything,
+after seeing the explanation only moves an item from box 0 to 1. Wrong answers earn nothing and lose nothing,
 and questions have no skip button (owner decision): students answer, guessing if unsure, and see the explanation.
 Generated variants share one record per template, so mastery generalises across variants. All tunable
 numbers live in `src/learning/config.js`.

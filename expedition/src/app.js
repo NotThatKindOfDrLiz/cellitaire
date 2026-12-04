@@ -373,7 +373,7 @@ function showHelp() {
     h('p', { text: 'Déplace l’explorateur avec les flèches du clavier ou Z Q S D (sur téléphone : glisse le doigt sur le plateau, ou utilise les flèches à l’écran).' }),
     h('p', { text: 'Tu peux pousser un bloc, jamais le tirer, et un seul à la fois. Quand tous les blocs sont sur les cercles, la sortie s’ouvre : rejoins-la.' }),
     h('p', { text: 'Coincé ? « Annuler » (touche U) revient d’un pas, « Recommencer » (touche R) remet la salle à zéro. Un indice (touche I) joue les prochains pas à ta place.' }),
-    h('p', { text: 'Entre deux salles, un point de contrôle te pose une question sur le chapitre de la région. Chaque bonne réponse te donne un indice. Une mauvaise réponse ne te coûte rien : lis l’explication, la question reviendra plus tard.' }),
+    h('p', { text: 'Entre deux salles, un point de contrôle te pose une question sur le chapitre de la région. Chaque bonne réponse te donne un indice. Après une mauvaise réponse, lis l’explication : la question reviendra plus tard.' }),
     h('p', { text: 'Étoiles : 3 si tu termines en autant de pas que l’objectif ou moins, 2 jusqu’à une fois et demie l’objectif, 1 au-delà. Avec un indice, 2 étoiles au plus.' }),
   ] });
 }
