@@ -196,7 +196,8 @@ test('notebook: per-chapter progress, review only for chapters reached, reset as
   await fresh(page);
   await page.evaluate(() => window.expeditionDev.setSave({ unlocked: 8, introsSeen: [1, 2] }));
   await page.getByRole('button', { name: 'Carnet' }).click();
-  await expect(page.locator('.chapter')).toHaveCount(6);
+  await expect(page.locator('.chapter')).toHaveCount(7);
+  await expect(page.locator('.chapter').nth(6).getByRole('button', { name: 'Réviser' })).toBeVisible();
   await expect(page.locator('.chapter').nth(1).getByRole('button', { name: 'Réviser' })).toBeVisible();
   await expect(page.locator('.chapter').nth(2)).toContainText('Pas encore atteint');
   await page.locator('.chapter').nth(1).getByRole('button', { name: 'Réviser' }).click();
@@ -209,6 +210,45 @@ test('notebook: per-chapter progress, review only for chapters reached, reset as
   await page.getByRole('button', { name: 'Effacer ma progression' }).click();
   await page.getByRole('button', { name: 'Tout effacer' }).click();
   expect(await page.evaluate(() => window.expeditionDev.save.unlocked)).toBe(0);
+});
+
+const ocean = (page) => page.locator('.region', { hasText: 'L’océan et le ciel' });
+
+test('open region: playable from the start, keeps its own progress', async ({ page }) => {
+  await fresh(page);
+  await expect(ocean(page).getByRole('button', { name: /^Salle 1/ })).toBeEnabled();
+  await expect(ocean(page).getByRole('button', { name: 'Salle 2, verrouillée' })).toBeDisabled();
+  await ocean(page).getByRole('button', { name: /^Salle 1/ }).click();
+  await expect(page.locator('#info')).toContainText('bouées météo');
+  await page.getByRole('button', { name: 'C’est parti' }).click();
+  await expect(page.locator('.region-tag')).toContainText('L’océan et le ciel · Ch. 7');
+  await solveRoom(page);
+  await page.getByRole('button', { name: 'Au point de contrôle' }).click();
+  await answer(page, true);
+  await expect(page.locator('h1')).toHaveText('Salle 2 sur 7');
+  await expect(page.locator('.region-tag')).toContainText('L’océan et le ciel');
+  const s = await page.evaluate(() => window.expeditionDev.save);
+  expect(s.open).toEqual({ 7: 1 });
+  expect(s.unlocked).toBe(0);
+  expect(Object.keys(s.learning.records)[0]).toMatch(/^c7-/);
+  await page.getByRole('button', { name: 'Carte' }).last().click();
+  await expect(page.locator('.continue')).toHaveText('Commencer l’expédition');
+});
+
+test('open region: the last room ends with three questions and the story, then the map', async ({ page }) => {
+  await fresh(page);
+  await page.evaluate(() => window.expeditionDev.setSave({ open: { 7: 6 }, introsSeen: [7] }));
+  await ocean(page).getByRole('button', { name: /^Salle 7/ }).click();
+  await solveRoom(page);
+  await page.getByRole('button', { name: 'Au point de contrôle' }).click();
+  for (let k = 1; k <= 3; k++) { await expect(page.locator('#question .tag')).toContainText(`${k} sur 3`); await answer(page, true); }
+  await expect(page.locator('#info')).toContainText('L’océan et le ciel : terminé');
+  await page.locator('#info button.primary').click();
+  await expect(page.locator('h1')).toHaveText('Ta carte d’expédition');
+  const s = await page.evaluate(() => window.expeditionDev.save);
+  expect(s.open[7]).toBe(7);
+  expect(s.finished).toBe(false);
+  await expect(ocean(page).getByRole('button', { name: /^Salle 7, \d étoile/ })).toBeEnabled();
 });
 
 test('figures render: a graph, a table and a document', async ({ page }) => {

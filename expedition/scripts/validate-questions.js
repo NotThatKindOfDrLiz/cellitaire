@@ -17,6 +17,7 @@ export const CHAPTERS = {
   4: "L'organisme pendant un effort physique",
   5: 'Séismes et risques sismiques',
   6: 'Volcans',
+  7: 'La dynamique des fluides sur Terre',
 };
 const TYPES = new Set(['qcm', 'vf', 'ordre', 'raisonnement']);
 const SKILLS = new Set(['connaissance', 'graphique', 'document', 'raisonnement', 'schema']);
@@ -27,8 +28,8 @@ export function validateQuestion(q, file) {
   const e = (m) => errs.push(`${file} ${q?.id ?? '?'}: ${m}`);
   const str = (v, max) => typeof v === 'string' && v.trim().length > 0 && v.length <= max;
   if (!q || typeof q !== 'object') return [`${file}: entry is not an object`];
-  if (!/^c[1-6]-\d{3}$/.test(q.id ?? '')) e('id must look like c1-001');
-  if (!CHAPTERS[q.chapter]) e('chapter must be 1-6');
+  if (!/^c[1-7]-\d{3}$/.test(q.id ?? '')) e('id must look like c1-001');
+  if (!CHAPTERS[q.chapter]) e('chapter must be 1-7');
   else if (!q.id?.startsWith(`c${q.chapter}-`)) e('id prefix must match chapter');
   if (![1, 2, 3].includes(q.level)) e('level must be 1, 2 or 3');
   if (!TYPES.has(q.type)) e(`type must be one of ${[...TYPES]}`);

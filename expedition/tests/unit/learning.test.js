@@ -69,6 +69,17 @@ test('save: normalise repairs junk and keeps valid data', () => {
   assert.equal(s.learning.correct, 0);
 });
 
+test('save: open regions keep their own progress, journey progress stays within 42', () => {
+  const s = normalise({ unlocked: 42, open: { 7: 3, 2: 5, 8: 1 }, introsSeen: [1, 7, 9] }, 49);
+  assert.equal(s.unlocked, 42);
+  assert.deepEqual(s.open, { 7: 3 });
+  assert.deepEqual(s.introsSeen, [1, 7]);
+  assert.deepEqual(normalise({ open: { 7: 9 } }, 49).open, {});
+  assert.equal(normalise({ unlocked: 43 }, 49).unlocked, 0);
+  assert.deepEqual(normalise({ learning: { records: { 'c7-001': { box: 1 }, 'c8-001': {} } } }, 49).learning.records['c7-001'].box, 1);
+  assert.deepEqual(newSave().open, {});
+});
+
 test('stars: par gives 3, within 1.5x gives 2, hints cap at 2', () => {
   assert.equal(starsFor(20, 20, false), 3);
   assert.equal(starsFor(30, 20, false), 2);

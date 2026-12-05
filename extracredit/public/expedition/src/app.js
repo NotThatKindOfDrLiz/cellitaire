@@ -2,7 +2,7 @@
 import { parseLevel, move, isWon, cellAt, allOnPads } from './engine/puzzle.js';
 import { solve } from './engine/solver.js';
 import { pickQuestion, recordAnswer, chapterStats } from './learning/learning.js';
-import { load, store, newSave, starsFor, MAX_HINTS } from './save.js';
+import { load, store, newSave, starsFor, MAX_HINTS, JOURNEY_LEVELS, OPEN_REGIONS } from './save.js';
 import { EXPEDITIONS, REGIONS, LEVELS_PER_REGION } from './regions.js';
 import { $, h, frame, open, announce, dayNumber } from './ui/dom.js';
 import { askQuestion } from './ui/question.js';
@@ -19,7 +19,12 @@ const screenEl = () => $('screen');
 const regionOf = (i) => Math.floor(i / LEVELS_PER_REGION) + 1;
 const roomOf = (i) => (i % LEVELS_PER_REGION) + 1;
 const persist = () => store(storage, save);
-const unlockedChapters = () => { const top = save.finished ? 6 : Math.min(6, regionOf(Math.min(save.unlocked, LEVELS.length - 1))); return [1, 2, 3, 4, 5, 6].filter(c => c <= top); };
+const isOpen = (r) => OPEN_REGIONS.includes(r);
+const firstOf = (r) => (r - 1) * LEVELS_PER_REGION;
+/** The furthest level the player may play in level i's part of the game (journey or open region). */
+const frontierFor = (i) => { const r = regionOf(i); return isOpen(r) ? firstOf(r) + Math.min(save.open[r] || 0, LEVELS_PER_REGION - 1) : save.unlocked; };
+const playable = (i) => i >= 0 && i < LEVELS.length && i <= frontierFor(i);
+const unlockedChapters = () => { const top = save.finished ? 6 : Math.min(6, regionOf(Math.min(save.unlocked, JOURNEY_LEVELS - 1))); return [1, 2, 3, 4, 5, 6].filter(c => c <= top).concat(OPEN_REGIONS); };
 const setRegionVars = (el, r) => { el.style.setProperty('--rc', REGIONS[r].color); el.style.setProperty('--wall', REGIONS[r].wall); el.style.setProperty('--region', REGIONS[r].color); };
 const starText = (n) => '★'.repeat(n) + '☆'.repeat(3 - n);
 
@@ -78,10 +83,10 @@ function renderMap() {
   screen = 'map';
   game = null;
   const root = screenEl();
-  const next = Math.min(save.unlocked, LEVELS.length - 1);
+  const next = Math.min(save.unlocked, JOURNEY_LEVELS - 1);
   const parts = [
     h('h1', { text: save.finished ? 'Expédition terminée !' : 'Ta carte d’expédition' }),
-    h('p', { class: 'lede', text: 'Résous les salles dans l’ordre. Entre deux salles, un point de contrôle te pose une question de SVT. Chaque bonne réponse te donne un indice.' }),
+    h('p', { class: 'lede', text: 'Résous les salles dans l’ordre. Entre deux salles, un point de contrôle te pose une question de SVT. Chaque bonne réponse te donne un indice. La région « Vents et courants » est ouverte dès le départ.' }),
     h('p', {}, h('button', { type: 'button', class: 'primary continue', onclick: () => startLevel(next), text: save.unlocked === 0 ? 'Commencer l’expédition' : save.finished ? 'Rejouer la dernière salle' : `Continuer : ${REGIONS[regionOf(next)].name}, salle ${roomOf(next)}` }),
       ' ', h('span', { class: 'hint-count', text: `Indices : ${save.hints}` })),
   ];
@@ -89,8 +94,8 @@ function renderMap() {
     const regions = h('div', { class: 'regions' });
     for (const r of ex.regions) {
       const R = REGIONS[r];
-      const first = (r - 1) * LEVELS_PER_REGION;
-      const locked = first > save.unlocked;
+      const first = firstOf(r);
+      const locked = !playable(first);
       const card = h('section', { class: `region${locked ? ' locked' : ''}`, 'aria-label': `Région ${r} : ${R.name}${locked ? ' (verrouillée)' : ''}` },
         h('div', { class: 'bar', 'aria-hidden': 'true' }), h('h3', { text: R.name }), h('div', { class: 'chap', text: `Ch. ${r} · ${R.chapter}` }));
       setRegionVars(card, r);
@@ -98,17 +103,18 @@ function renderMap() {
       for (let k = 0; k < LEVELS_PER_REGION; k++) {
         const i = first + k;
         const st = save.stars[i] || 0;
-        const playable = i <= save.unlocked && i < LEVELS.length;
+        const can = playable(i);
+        const current = isOpen(r) ? i === frontierFor(i) && (save.open[r] || 0) < LEVELS_PER_REGION : i === save.unlocked && !save.finished;
         rooms.append(h('button', {
-          type: 'button', class: `room${i === save.unlocked && !save.finished ? ' current' : ''}`, disabled: !playable,
-          'aria-label': `Salle ${k + 1}${st ? `, ${st} étoile${st > 1 ? 's' : ''}` : playable ? '' : ', verrouillée'}`,
+          type: 'button', class: `room${current ? ' current' : ''}`, disabled: !can,
+          'aria-label': `Salle ${k + 1}${st ? `, ${st} étoile${st > 1 ? 's' : ''}` : can ? '' : ', verrouillée'}`,
           onclick: () => startLevel(i),
         }, h('span', { text: String(k + 1) }), st ? h('span', { class: 'st', 'aria-hidden': 'true', text: starText(st) }) : null));
       }
       card.append(rooms);
       regions.append(card);
     }
-    parts.push(h('section', { class: 'expedition' }, h('h2', { text: ex.title }), h('div', { class: 'rule', 'aria-hidden': 'true' }), regions));
+    parts.push(h('section', { class: 'expedition' }, h('h2', { text: ex.title }), ex.open ? h('p', { class: 'nums', text: 'Ouverte dès le départ : joue-la quand tu veux.' }) : null, h('div', { class: 'rule', 'aria-hidden': 'true' }), regions));
   }
   root.replaceChildren(...parts);
 }
@@ -116,7 +122,8 @@ function renderMap() {
 /* ---------- puzzle ---------- */
 
 async function startLevel(i) {
-  i = Math.max(0, Math.min(i, LEVELS.length - 1, save.unlocked));
+  i = Math.max(0, Math.min(i, LEVELS.length - 1));
+  if (!playable(i)) i = Math.min(save.unlocked, JOURNEY_LEVELS - 1);
   const r = regionOf(i);
   await showIntro(r);
   const { board, state } = parseLevel(LEVELS[i].rows);
@@ -277,15 +284,16 @@ async function roomSolved() {
   const R = REGIONS[r];
   const { moves } = game.state;
   const stars = starsFor(moves, LEVELS[i].par.moves, game.usedHint);
-  const firstTime = i === save.unlocked;
+  const open = isOpen(r);
+  const firstTime = open ? roomOf(i) > (save.open[r] || 0) : i === save.unlocked;
   save.stars[i] = Math.max(save.stars[i] || 0, stars);
   save.best[i] = Math.min(save.best[i] || Infinity, moves);
-  if (firstTime) save.unlocked = Math.min(LEVELS.length, i + 1);
+  if (firstTime) { if (open) save.open[r] = roomOf(i); else save.unlocked = Math.min(JOURNEY_LEVELS, i + 1); }
   persist();
   game.busy = true;
   announce(`Salle réussie en ${moves} pas. ${stars} étoile${stars > 1 ? 's' : ''}.`);
   const lastInRegion = roomOf(i) === LEVELS_PER_REGION;
-  const lastOfAll = i === LEVELS.length - 1;
+  const lastOfAll = i === JOURNEY_LEVELS - 1;
   await infoDialog({
     title: 'Salle réussie !', tag: `${R.name} · salle ${roomOf(i)}`,
     content: [h('p', { class: 'end-stars', 'aria-label': `${stars} étoile${stars > 1 ? 's' : ''} sur 3`, text: starText(stars) }),
@@ -298,6 +306,7 @@ async function roomSolved() {
     for (let k = 0; k < n; k++) await runQuestion({ tag: lastInRegion ? `Épreuve · ${k + 1} sur 3` : 'Point de contrôle', focus: r, regionColor: R.color });
     if (lastInRegion) await infoDialog({ title: `${R.name} : terminé !`, tag: `Chapitre ${r}`, content: h('p', { class: 'story', text: R.outro }), buttons: [{ text: 'Continuer', primary: true }] });
     if (lastOfAll) { save.finished = true; persist(); return renderEnding(); }
+    if (open && lastInRegion) { game.busy = false; return renderMap(); }
     return startLevel(i + 1);
   }
   game.busy = false;
@@ -307,12 +316,12 @@ async function roomSolved() {
 function renderEnding() {
   screen = 'end';
   game = null;
-  const total = Object.values(save.stars).reduce((a, b) => a + b, 0);
+  const total = Object.entries(save.stars).filter(([k]) => Number(k) < JOURNEY_LEVELS).reduce((a, [, b]) => a + b, 0);
   const L = save.learning;
   screenEl().replaceChildren(
     h('h1', { text: 'Expédition terminée !' }),
-    h('p', { class: 'story', text: 'Du tube digestif jusqu’au cratère du volcan, tu as traversé tout le programme de SVT de 5e. Bravo !' }),
-    h('p', { class: 'end-stars', text: `${total} ★ sur ${LEVELS.length * 3}` }),
+    h('p', { class: 'story', text: 'Du tube digestif jusqu’au cratère du volcan, tu as terminé le grand voyage. Bravo !' }),
+    h('p', { class: 'end-stars', text: `${total} ★ sur ${JOURNEY_LEVELS * 3}` }),
     h('p', { text: `${L.answered} questions, ${L.correct} bonnes réponses.` }),
     h('p', { text: 'Tu peux rejouer les salles pour gagner plus d’étoiles, ou réviser chaque chapitre dans le Carnet.' }),
     h('p', {}, h('button', { type: 'button', class: 'primary', onclick: renderNotebook, text: 'Ouvrir le Carnet' }), ' ', h('button', { type: 'button', onclick: renderMap, text: 'Carte' })),
@@ -327,7 +336,7 @@ function renderNotebook() {
   game = null;
   const allowed = unlockedChapters();
   const list = h('div', { class: 'chapters' });
-  for (let c = 1; c <= 6; c++) {
+  for (const c of Object.keys(REGIONS).map(Number)) {
     const R = REGIONS[c];
     const st = chapterStats(QUESTIONS, save.learning.records, c);
     const pct = st.total ? Math.round(100 * st.mastered / st.total) : 0;
@@ -380,7 +389,7 @@ function showHelp() {
 
 function showAbout() {
   infoDialog({ title: 'À propos', content: [
-    h('p', { text: 'Expédition SVT a été créé pour une élève de 5e, d’après le programme de sa classe : nutrition des animaux et des végétaux, alimentation, effort physique, séismes et volcans.' }),
+    h('p', { text: 'Expédition SVT a été créé pour une élève de 5e, d’après le programme de sa classe : nutrition des animaux et des végétaux, alimentation, effort physique, séismes, volcans, et la dynamique des fluides sur Terre (vents et courants).' }),
     h('p', {}, 'Il fait partie d’', h('a', { href: 'https://extracredit.games/fr/', text: 'Extra Credit' }), ', des jeux classiques avec de petites questions de révision entre deux coups.'),
     h('p', { text: 'Les questions ont été écrites avec l’aide d’une IA et vérifiées par des tests automatiques, mais pas encore relues par un professeur. Si une réponse ne correspond pas à ton cours, c’est ton professeur qui a raison.' }),
     h('p', { text: 'Sans pub, sans compte, sans cookies et aucune donnée personnelle : ta progression reste dans ton navigateur. Nous regardons seulement combien de fois les pages sont visitées, grâce aux statistiques de notre hébergeur (Cloudflare).' }),

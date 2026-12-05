@@ -10,12 +10,12 @@ const levels = JSON.parse(readFileSync(new URL('../../content/levels.json', impo
 test('question bank: no validation errors, every chapter has at least 35 questions', () => {
   const { questions, errors } = loadAll();
   assert.deepEqual(errors, []);
-  for (let c = 1; c <= 6; c++) assert.ok(questions.filter(q => q.chapter === c).length >= 35, `chapter ${c}`);
+  for (let c = 1; c <= 7; c++) assert.ok(questions.filter(q => q.chapter === c).length >= 35, `chapter ${c}`);
 });
 
 test('question bank: every chapter mixes all four types and has figures', () => {
   const { questions } = loadAll();
-  for (let c = 1; c <= 6; c++) {
+  for (let c = 1; c <= 7; c++) {
     const qs = questions.filter(q => q.chapter === c);
     for (const t of ['qcm', 'vf', 'ordre', 'raisonnement']) assert.ok(qs.some(q => q.type === t), `chapter ${c} lacks ${t}`);
     assert.ok(qs.filter(q => q.figure).length >= 6, `chapter ${c} figures`);
@@ -42,10 +42,17 @@ test('validator rejects malformed questions', () => {
   assert.ok(validateQuestion({ ...ok, figure: { kind: 'line', title: 't', x: { label: 'x' }, y: { label: 'y' }, points: [[0, 1]] } }, 't').length);
 });
 
-test('levels: 42 rooms, 7 per region, all distinct', () => {
-  assert.equal(levels.length, 42);
-  for (let r = 1; r <= 6; r++) assert.equal(levels.filter(l => l.region === r).length, 7);
-  assert.equal(new Set(levels.map(l => l.rows.join('/'))).size, 42);
+test('levels: 49 rooms (journey 1-6, open region 7), 7 per region in order, all distinct', () => {
+  assert.equal(levels.length, 49);
+  for (let r = 1; r <= 7; r++) assert.equal(levels.filter(l => l.region === r).length, 7);
+  levels.forEach((l, i) => { assert.equal(l.region, Math.floor(i / 7) + 1, `room ${i} region`); assert.equal(l.index, i % 7, `room ${i} index`); });
+  assert.equal(new Set(levels.map(l => l.rows.join('/'))).size, 49);
+});
+
+test('levels: the open region starts easy and gets harder', () => {
+  const r7 = levels.filter(l => l.region === 7).map(l => l.par.pushes);
+  assert.ok(r7[0] <= 6, `first room ${r7[0]} pushes`);
+  for (let k = 1; k < r7.length; k++) assert.ok(r7[k] >= r7[k - 1], `room ${k + 1}`);
 });
 
 test('levels: every room is solvable and its par replays to a win', () => {

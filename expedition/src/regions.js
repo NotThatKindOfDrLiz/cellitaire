@@ -1,6 +1,8 @@
 // The journey: two expeditions, six regions (one per chapter of the 5e SVT course), in class order.
+// Open expeditions (open: true) sit beside the journey and are playable from the start.
 
 export const EXPEDITIONS = [
+  { id: 'fluides', title: 'Vents et courants', regions: [7], open: true },
   { id: 'vivant', title: 'Voyage dans le vivant', regions: [1, 2, 3, 4] },
   { id: 'terre', title: 'Au cœur de la Terre', regions: [5, 6] },
 ];
@@ -41,6 +43,12 @@ export const REGIONS = {
     block: 'bloc de basalte', blocks: 'blocs de basalte', pad: 'capteur',
     intro: 'Le volcan se réveille. Pose les blocs de basalte sur les capteurs pour surveiller l’éruption.',
     outro: 'Le volcan est sous surveillance. Ton expédition est terminée !',
+  },
+  7: {
+    name: 'L’océan et le ciel', chapter: 'La dynamique des fluides sur Terre', color: '#1f6f86', wall: '#a9d3df',
+    block: 'bouée météo', blocks: 'bouées météo', pad: 'point de mesure',
+    intro: 'Une tempête a dispersé les bouées météo de l’Atlantique. Replace-les sur leurs points de mesure pour suivre à nouveau les vents et les courants.',
+    outro: 'Les bouées mesurent de nouveau la pression, le vent et la température de l’eau. Tu sais maintenant pourquoi l’air et l’eau bougent sur Terre !',
   },
 };
 

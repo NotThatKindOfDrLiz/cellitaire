@@ -15,3 +15,4 @@ chemsweeper/playwright-report/
 extracredit/*.pdf
 expedition/test-results/
 expedition/playwright-report/
+expedition/*.pdf

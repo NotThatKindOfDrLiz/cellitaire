@@ -1,0 +1,1104 @@
+[
+ {
+  "id": "c7-001",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Qu'est-ce qu'un fluide ?",
+  "choices": [
+   "Une matière liquide ou gazeuse qui peut s'écouler",
+   "Une matière solide qui ne change jamais de forme",
+   "Uniquement l'eau, sous toutes ses formes",
+   "Un mélange de roches fondues"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : un solide garde sa forme, il ne s'écoule pas.",
+   "Non : l'air est aussi un fluide, car un gaz peut s'écouler.",
+   "Non : le magma s'écoule, mais la définition d'un fluide est bien plus large."
+  ],
+  "explanation": "Un fluide est une matière qui peut s'écouler : un liquide ou un gaz. L'air de l'atmosphère et l'eau des océans sont deux fluides en mouvement."
+ },
+ {
+  "id": "c7-002",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Quels sont les deux grands fluides en mouvement à la surface de la Terre étudiés dans ce chapitre ?",
+  "choices": [
+   "Le sable des déserts et la glace des pôles",
+   "L'air de l'atmosphère et l'eau des océans",
+   "Le magma et la lave",
+   "La sève et le sang"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : le sable et la glace sont des solides.",
+   "",
+   "Non : le magma est étudié avec les volcans, pas dans ce chapitre.",
+   "Non : ce sont des liquides du vivant, pas des fluides de la planète."
+  ],
+  "explanation": "À la surface de la Terre, l'air de l'atmosphère et l'eau des océans sont des fluides en mouvement : on étudie les masses d'air (vents) et les masses d'eau (courants)."
+ },
+ {
+  "id": "c7-003",
+  "chapter": 7,
+  "level": 1,
+  "type": "vf",
+  "skill": "connaissance",
+  "prompt": "Vrai ou faux : l'air est un fluide.",
+  "vrai": true,
+  "explanation": "Vrai : un fluide est un liquide ou un gaz. L'air est un mélange de gaz, il peut s'écouler : c'est donc un fluide."
+ },
+ {
+  "id": "c7-004",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "D'où vient l'essentiel de l'énergie qui met en mouvement l'air et l'eau à la surface de la Terre ?",
+  "choices": [
+   "Des volcans",
+   "De la Lune",
+   "Du Soleil",
+   "Du centre de la Terre"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : les volcans libèrent de l'énergie très localement, ce n'est pas le moteur des vents et des courants.",
+   "Non : la Lune joue sur les marées, mais ce n'est pas elle qui fournit l'énergie des vents et des courants.",
+   "",
+   "Non : la chaleur interne explique les séismes et les volcans, pas les vents."
+  ],
+  "explanation": "Le Soleil fournit l'essentiel de l'énergie à l'origine des mouvements de l'air et de l'eau. Il chauffe la surface de la Terre de façon inégale."
+ },
+ {
+  "id": "c7-005",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Qu'est-ce que l'atmosphère ?",
+  "choices": [
+   "La partie solide de la surface terrestre",
+   "La couche d'eau qui recouvre les océans",
+   "L'ensemble des nuages au-dessus d'un pays",
+   "L'enveloppe gazeuse qui entoure la Terre"
+  ],
+  "answer": 3,
+  "why": [
+   "Non : la partie solide, ce sont les roches.",
+   "Non : l'eau des océans forme l'hydrosphère, pas l'atmosphère.",
+   "Non : les nuages sont dans l'atmosphère, mais l'atmosphère est bien plus que cela.",
+   ""
+  ],
+  "explanation": "L'atmosphère est l'enveloppe gazeuse qui entoure la Terre. C'est l'air de l'atmosphère qui se déplace et forme les vents."
+ },
+ {
+  "id": "c7-006",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Quelle phrase décrit la météorologie ?",
+  "choices": [
+   "L'étude du temps qu'il fait sur une courte période",
+   "L'étude des conditions sur au moins 30 ans",
+   "L'étude des roches et des séismes",
+   "L'étude des courants au fond des océans"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : sur au moins 30 ans, c'est la climatologie.",
+   "Non : ce sont les sciences de la Terre solide.",
+   "Non : la météorologie s'intéresse surtout à l'atmosphère."
+  ],
+  "explanation": "La météorologie décrit et prévoit le temps qu'il fait dans un lieu sur une courte période : température, vent, précipitations, pression atmosphérique."
+ },
+ {
+  "id": "c7-007",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Sur quelle durée, en général, étudie-t-on les conditions météorologiques pour décrire un climat ?",
+  "choices": [
+   "Une journée",
+   "Une semaine",
+   "Une année",
+   "Au moins 30 ans"
+  ],
+  "answer": 3,
+  "why": [
+   "Non : une journée, c'est la météo.",
+   "Non : une semaine reste beaucoup trop court pour un climat.",
+   "Non : une seule année peut être exceptionnelle ; il faut beaucoup plus longtemps.",
+   ""
+  ],
+  "explanation": "La climatologie étudie les conditions météorologiques sur de longues périodes, généralement au moins 30 ans. Cela permet de distinguer de grandes zones climatiques."
+ },
+ {
+  "id": "c7-008",
+  "chapter": 7,
+  "level": 2,
+  "type": "vf",
+  "skill": "raisonnement",
+  "prompt": "Vrai ou faux : une journée très froide en juillet prouve que le climat de la région se refroidit.",
+  "vrai": false,
+  "explanation": "Faux : une journée froide relève de la météo. Pour caractériser un climat ou montrer qu'il change, il faut étudier les conditions sur de longues périodes, au moins 30 ans."
+ },
+ {
+  "id": "c7-009",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Laquelle de ces phrases parle du climat, et non de la météo ?",
+  "choices": [
+   "Demain, il pleuvra sur Nantes",
+   "En moyenne, sur 30 ans, il tombe environ 800 mm de pluie par an à Nantes",
+   "Ce matin, le vent souffle fort sur la côte",
+   "Cet après-midi, il fait 28 °C à Lyon"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : c'est une prévision pour demain, donc de la météo.",
+   "",
+   "Non : c'est le temps qu'il fait ce matin, donc de la météo.",
+   "Non : c'est le temps qu'il fait cet après-midi, donc de la météo."
+  ],
+  "explanation": "Une moyenne calculée sur de nombreuses années décrit le climat. Les trois autres phrases décrivent le temps qu'il fait sur une courte période : c'est la météo."
+ },
+ {
+  "id": "c7-010",
+  "chapter": 7,
+  "level": 2,
+  "type": "raisonnement",
+  "skill": "document",
+  "prompt": "Lis le tableau, puis complète le raisonnement.",
+  "figure": {
+   "kind": "table",
+   "headers": [
+    "Ville (données arrondies)",
+    "Température le 12 janvier",
+    "Moyenne de janvier sur 30 ans"
+   ],
+   "rows": [
+    [
+     "Lyon",
+     "−6 °C",
+     "4 °C"
+    ]
+   ]
+  },
+  "vois": "le 12 janvier, il a fait −6 °C à Lyon, alors que la moyenne de janvier sur 30 ans est de 4 °C",
+  "sais": "le climat se définit à partir des conditions météorologiques sur au moins 30 ans",
+  "choices": [
+   "le climat de Lyon est en train de se refroidir",
+   "la moyenne sur 30 ans est fausse",
+   "ce jour froid est un événement météo : il ne suffit pas pour décrire le climat ou montrer qu'il change",
+   "il fera −6 °C tous les 12 janvier"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : un seul jour ne permet pas de conclure sur le climat.",
+   "Non : rien n'indique une erreur ; un jour peut s'écarter beaucoup de la moyenne.",
+   "",
+   "Non : la météo change d'une année à l'autre."
+  ],
+  "explanation": "Je vois qu'un seul jour a été bien plus froid que la moyenne, or le climat se définit sur au moins 30 ans, donc ce jour froid ne suffit pas à dire que le climat change : c'est un événement météo."
+ },
+ {
+  "id": "c7-011",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Où l'énergie solaire reçue est-elle la plus concentrée, en moyenne ?",
+  "choices": [
+   "Aux pôles",
+   "Au sommet des montagnes",
+   "Partout pareil",
+   "Près de l'équateur"
+  ],
+  "answer": 3,
+  "why": [
+   "Non : aux pôles, la même énergie est répartie sur une plus grande surface.",
+   "Non : ce n'est pas l'altitude qui explique la répartition de l'énergie solaire sur le globe.",
+   "Non : la Terre est ronde, l'énergie est reçue de façon inégale.",
+   ""
+  ],
+  "explanation": "En moyenne, l'énergie solaire est davantage concentrée près de l'équateur qu'aux pôles. Aux pôles, les rayons arrivent inclinés et la même énergie se répartit sur une plus grande surface."
+ },
+ {
+  "id": "c7-012",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "schema",
+  "prompt": "Pourquoi fait-il plus froid aux pôles qu'à l'équateur ?",
+  "choices": [
+   "Parce qu'à cause de la courbure de la Terre, la même énergie y est répartie sur une plus grande surface",
+   "Parce que les pôles sont plus loin du Soleil",
+   "Parce que la glace fabrique du froid",
+   "Parce que le Soleil ne se lève jamais aux pôles"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : la différence de distance au Soleil entre pôles et équateur est minuscule.",
+   "Non : la glace renvoie une partie de la lumière, mais elle n'est pas la cause première du froid.",
+   "Non : aux pôles, il y a des mois de jour continu en été."
+  ],
+  "explanation": "À cause de la courbure de la Terre, les rayons du Soleil arrivent inclinés aux pôles : la même quantité d'énergie est répartie sur une plus grande surface. Chaque mètre carré reçoit donc moins d'énergie."
+ },
+ {
+  "id": "c7-013",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "graphique",
+  "prompt": "Le graphique donne l'énergie solaire reçue en moyenne selon la latitude. Que montre-t-il ?",
+  "figure": {
+   "kind": "bar",
+   "title": "Énergie solaire reçue en moyenne sur une année (valeurs arrondies)",
+   "x": {
+    "label": "Latitude"
+   },
+   "y": {
+    "label": "Énergie reçue",
+    "unit": "W/m²"
+   },
+   "points": [
+    [
+     "Équateur (0°)",
+     420
+    ],
+    [
+     "30°",
+     380
+    ],
+    [
+     "60°",
+     250
+    ],
+    [
+     "Pôle (90°)",
+     175
+    ]
+   ]
+  },
+  "choices": [
+   "L'énergie reçue augmente vers les pôles",
+   "L'énergie reçue diminue de l'équateur vers les pôles",
+   "L'énergie reçue est la même à toutes les latitudes",
+   "Les pôles ne reçoivent aucune énergie"
+  ],
+  "answer": 1,
+  "why": [
+   "C'est l'inverse : les barres baissent vers le pôle.",
+   "",
+   "Non : les barres n'ont pas la même hauteur.",
+   "Non : le pôle reçoit environ 175 W/m², pas zéro."
+  ],
+  "explanation": "Les barres diminuent de l'équateur vers le pôle : plus on s'éloigne de l'équateur, moins chaque mètre carré reçoit d'énergie solaire. C'est cette répartition inégale qui met l'air et l'eau en mouvement."
+ },
+ {
+  "id": "c7-014",
+  "chapter": 7,
+  "level": 1,
+  "type": "vf",
+  "skill": "connaissance",
+  "prompt": "Vrai ou faux : l'air réchauffé devient moins dense et tend à s'élever.",
+  "vrai": true,
+  "explanation": "Vrai : en se réchauffant, l'air devient moins dense et monte. L'air plus froid, plus dense, tend à descendre."
+ },
+ {
+  "id": "c7-015",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Que fait, en général, l'air froid par rapport à l'air chaud ?",
+  "choices": [
+   "Il monte, car il est plus léger",
+   "Il reste toujours immobile",
+   "Il descend, car il est plus dense",
+   "Il disparaît"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : c'est l'air chaud, moins dense, qui monte.",
+   "Non : l'air froid se déplace aussi, il tend à descendre.",
+   "",
+   "Non : l'air ne disparaît pas, il se déplace."
+  ],
+  "explanation": "L'air froid est plus dense que l'air chaud : il tend à descendre, tandis que l'air chaud tend à s'élever. Ces déplacements participent à la convection."
+ },
+ {
+  "id": "c7-016",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Comment appelle-t-on un mouvement de matière provoqué par des différences de température et de densité ?",
+  "choices": [
+   "La digestion",
+   "La photosynthèse",
+   "L'érosion",
+   "La convection"
+  ],
+  "answer": 3,
+  "why": [
+   "Non : la digestion transforme les aliments.",
+   "Non : la photosynthèse est la fabrication de matière par les plantes.",
+   "Non : l'érosion est l'usure des roches.",
+   ""
+  ],
+  "explanation": "La convection est un mouvement de matière favorisé par des différences de température et de densité : le fluide chaud monte, le fluide froid descend."
+ },
+ {
+  "id": "c7-017",
+  "chapter": 7,
+  "level": 2,
+  "type": "ordre",
+  "skill": "schema",
+  "prompt": "Remets dans l'ordre les étapes d'un mouvement de convection dans l'air.",
+  "steps": [
+   "Le Soleil chauffe le sol, qui réchauffe l'air au-dessus de lui",
+   "L'air réchauffé devient moins dense et s'élève",
+   "En altitude, l'air se refroidit et devient plus dense",
+   "L'air refroidi redescend vers le sol"
+  ],
+  "explanation": "Le sol chauffé réchauffe l'air au-dessus de lui. Cet air devient moins dense et monte. En altitude, il se refroidit, devient plus dense et redescend : la boucle recommence."
+ },
+ {
+  "id": "c7-018",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "document",
+  "prompt": "Lis le document. Que montre cette expérience ?",
+  "figure": {
+   "kind": "doc",
+   "text": "Expérience : on remplit un bécher d'eau froide et on pose quelques grains de colorant au fond, sur un côté. On chauffe doucement ce côté avec une bougie. On observe que l'eau colorée monte au-dessus de la flamme, se déplace en surface vers l'autre côté, puis redescend le long de la paroi la plus froide. Une boucle se forme."
+  },
+  "choices": [
+   "L'eau chauffée monte, puis redescend en refroidissant : c'est un mouvement de convection",
+   "L'eau chaude descend et l'eau froide monte",
+   "Le colorant se déplace tout seul, sans lien avec la chaleur",
+   "L'eau ne bouge que si on la remue"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "C'est l'inverse : l'eau chauffée monte.",
+   "Non : l'eau colorée monte justement au-dessus de la flamme.",
+   "Non : ici, personne ne remue l'eau, et pourtant elle bouge."
+  ],
+  "explanation": "L'eau chauffée devient moins dense et monte ; en se refroidissant, elle redescend. C'est un mouvement de convection, comme dans l'air de l'atmosphère."
+ },
+ {
+  "id": "c7-019",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Avec quel instrument mesure-t-on la pression atmosphérique ?",
+  "choices": [
+   "Un thermomètre",
+   "Un baromètre",
+   "Un pluviomètre",
+   "Un sismographe"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : le thermomètre mesure la température.",
+   "",
+   "Non : le pluviomètre mesure la quantité de pluie.",
+   "Non : le sismographe enregistre les vibrations du sol."
+  ],
+  "explanation": "Le baromètre est l'instrument de mesure de la pression atmosphérique. Le thermomètre mesure la température et l'anémomètre la vitesse du vent."
+ },
+ {
+  "id": "c7-020",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Qu'est-ce que la pression atmosphérique ?",
+  "choices": [
+   "La quantité de pluie tombée en un jour",
+   "La température de l'air",
+   "La pression exercée par l'air sur une surface",
+   "La vitesse des nuages"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : ça, on le mesure avec un pluviomètre.",
+   "Non : la température se mesure avec un thermomètre.",
+   "",
+   "Non : ce n'est pas une vitesse."
+  ],
+  "explanation": "La pression atmosphérique est la pression exercée par l'air sur une surface. On la mesure avec un baromètre."
+ },
+ {
+  "id": "c7-021",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Qu'est-ce qu'un vent ?",
+  "choices": [
+   "Une baisse de la température",
+   "Un nuage qui se déplace",
+   "Un mouvement de l'eau dans l'océan",
+   "Un mouvement de l'air lié notamment à des différences de pression"
+  ],
+  "answer": 3,
+  "why": [
+   "Non : le vent peut être chaud ou froid.",
+   "Non : le nuage est poussé par le vent, mais le vent, c'est l'air qui bouge.",
+   "Non : ça, c'est un courant océanique.",
+   ""
+  ],
+  "explanation": "Le vent est un mouvement de l'air, lié notamment à des différences de pression. Sa direction est aussi influencée par la rotation de la Terre."
+ },
+ {
+  "id": "c7-022",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Comment appelle-t-on une zone de pression atmosphérique relativement élevée ?",
+  "choices": [
+   "Un anticyclone",
+   "Une dépression",
+   "Un courant",
+   "Un front"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : une dépression est une zone de basse pression.",
+   "Non : un courant est un déplacement d'eau.",
+   "Non : ce mot n'est pas défini dans ce chapitre."
+  ],
+  "explanation": "Un anticyclone est une zone de pression relativement élevée. Une dépression est une zone de pression relativement basse."
+ },
+ {
+  "id": "c7-023",
+  "chapter": 7,
+  "level": 1,
+  "type": "vf",
+  "skill": "connaissance",
+  "prompt": "Vrai ou faux : dans une dépression, la pression atmosphérique est relativement basse.",
+  "vrai": true,
+  "explanation": "Vrai : une dépression est une zone de pression atmosphérique relativement basse. Les mouvements ascendants de l'air y favorisent souvent les nuages et la pluie."
+ },
+ {
+  "id": "c7-024",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Quel temps l'anticyclone favorise-t-il souvent ?",
+  "choices": [
+   "Des orages et de fortes pluies",
+   "Un temps plus stable, souvent sec",
+   "Des chutes de neige en été",
+   "Un séisme"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : les nuages et la pluie sont plutôt favorisés dans une dépression.",
+   "",
+   "Non : ça n'a rien à voir avec un anticyclone.",
+   "Non : un séisme n'a rien à voir avec la pression atmosphérique."
+  ],
+  "explanation": "Dans un anticyclone, la pression est relativement élevée et l'air descend. Ces mouvements descendants favorisent souvent un temps plus stable, souvent sec et ensoleillé."
+ },
+ {
+  "id": "c7-025",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "schema",
+  "prompt": "Dans une dépression, pourquoi se forme-t-il souvent des nuages et des précipitations ?",
+  "choices": [
+   "Parce que l'air descend et se réchauffe",
+   "Parce que la pression y est très élevée",
+   "Parce que l'air chaud et humide monte, puis se refroidit en altitude",
+   "Parce que le vent y est toujours nul"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : l'air qui descend, c'est dans un anticyclone ; il favorise le beau temps.",
+   "Non : dans une dépression, la pression est relativement basse.",
+   "",
+   "Non : le vent souffle justement vers les basses pressions."
+  ],
+  "explanation": "Dans une dépression, l'air chaud et humide monte. En altitude, il se refroidit : la vapeur d'eau forme des nuages, qui peuvent donner des précipitations."
+ },
+ {
+  "id": "c7-026",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "schema",
+  "prompt": "D'après le schéma du cours, dans quel sens le vent souffle-t-il au niveau du sol ?",
+  "choices": [
+   "De la dépression vers l'anticyclone",
+   "Seulement vers le haut",
+   "Toujours du nord vers le sud",
+   "De l'anticyclone (haute pression) vers la dépression (basse pression)"
+  ],
+  "answer": 3,
+  "why": [
+   "C'est l'inverse : l'air va des hautes pressions vers les basses pressions.",
+   "Non : le vent est surtout un déplacement horizontal de l'air.",
+   "Non : c'est la différence de pression qui compte, pas un point cardinal fixe.",
+   ""
+  ],
+  "explanation": "Le vent circule sous l'effet des différences de pression : près du sol, l'air va de l'anticyclone (haute pression) vers la dépression (basse pression). La rotation de la Terre dévie aussi sa direction."
+ },
+ {
+  "id": "c7-027",
+  "chapter": 7,
+  "level": 3,
+  "type": "vf",
+  "skill": "connaissance",
+  "prompt": "Vrai ou faux : la direction du vent dépend seulement des différences de pression.",
+  "vrai": false,
+  "explanation": "Faux : le vent circule sous l'effet des différences de pression, mais sa direction est aussi influencée par la rotation de la Terre."
+ },
+ {
+  "id": "c7-028",
+  "chapter": 7,
+  "level": 2,
+  "type": "raisonnement",
+  "skill": "graphique",
+  "prompt": "Le graphique montre la pression mesurée chaque jour par un baromètre (données fictives). Complète le raisonnement sur le temps du jeudi.",
+  "figure": {
+   "kind": "line",
+   "title": "Pression atmosphérique relevée chaque jour (données fictives)",
+   "x": {
+    "label": "Jour (1 = lundi)"
+   },
+   "y": {
+    "label": "Pression",
+    "unit": "hPa"
+   },
+   "points": [
+    [
+     1,
+     1030
+    ],
+    [
+     2,
+     1024
+    ],
+    [
+     3,
+     1012
+    ],
+    [
+     4,
+     995
+    ],
+    [
+     5,
+     1002
+    ]
+   ]
+  },
+  "vois": "la pression baisse de 1 030 hPa le lundi à 995 hPa le jeudi",
+  "sais": "une zone de basse pression est une dépression, où les mouvements ascendants favorisent les nuages et les précipitations",
+  "choices": [
+   "le jeudi risque d'être nuageux et pluvieux",
+   "le jeudi sera sûrement très ensoleillé et calme",
+   "la pression n'a aucun lien avec le temps qu'il fait",
+   "le climat de la région a changé en une semaine"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : le temps stable et sec est plutôt lié aux hautes pressions.",
+   "Non : le cours montre au contraire un lien entre pression et temps.",
+   "Non : une semaine, c'est de la météo, pas du climat."
+  ],
+  "explanation": "Je vois que la pression baisse fortement jusqu'au jeudi, or une basse pression signale une dépression, où l'air monte et forme des nuages, donc le jeudi risque d'être nuageux et pluvieux."
+ },
+ {
+  "id": "c7-029",
+  "chapter": 7,
+  "level": 3,
+  "type": "raisonnement",
+  "skill": "schema",
+  "prompt": "Un ballon météo est lâché au-dessus d'une région où l'air chaud et humide s'élève. Complète le raisonnement.",
+  "vois": "dans cette région, l'air chaud et humide s'élève",
+  "sais": "dans une dépression, les mouvements ascendants de l'air favorisent les nuages et les précipitations",
+  "choices": [
+   "la région est sous un anticyclone, il fera beau",
+   "la région est probablement sous une dépression, avec des nuages et de la pluie",
+   "la pression y est forcément très élevée",
+   "l'air va redescendre aussitôt et il n'y aura aucun nuage"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : dans un anticyclone, l'air descend.",
+   "",
+   "Non : une dépression est une zone de basse pression.",
+   "Non : l'air qui monte se refroidit et forme des nuages."
+  ],
+  "explanation": "Je vois que l'air chaud et humide s'élève, or les mouvements ascendants caractérisent une dépression, donc la région est probablement sous une dépression, avec nuages et pluie."
+ },
+ {
+  "id": "c7-030",
+  "chapter": 7,
+  "level": 2,
+  "type": "ordre",
+  "skill": "connaissance",
+  "prompt": "Remets dans l'ordre la chaîne qui va du Soleil au vent.",
+  "steps": [
+   "Le Soleil chauffe inégalement la surface de la Terre",
+   "L'air n'a pas la même température partout",
+   "Des différences de pression apparaissent",
+   "L'air se déplace : c'est le vent"
+  ],
+  "explanation": "Le Soleil chauffe inégalement la surface. L'air ne se réchauffe donc pas partout pareil, ce qui crée des différences de pression. L'air se déplace alors des hautes vers les basses pressions : c'est le vent."
+ },
+ {
+  "id": "c7-031",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Qu'est-ce qu'un courant océanique ?",
+  "choices": [
+   "Une vague qui se brise sur la plage",
+   "La montée de la mer pendant une tempête",
+   "Un déplacement durable d'une masse d'eau dans l'océan",
+   "Un mouvement de l'air au-dessus de la mer"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : une vague est un mouvement bref de la surface.",
+   "Non : ce n'est pas un déplacement durable.",
+   "",
+   "Non : un mouvement de l'air, c'est un vent."
+  ],
+  "explanation": "Un courant océanique est un déplacement durable, relativement continu, d'une masse d'eau dans l'océan. Une vague, elle, ne déplace presque pas l'eau sur de longues distances."
+ },
+ {
+  "id": "c7-032",
+  "chapter": 7,
+  "level": 1,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Qu'est-ce que la salinité de l'eau ?",
+  "choices": [
+   "La température de l'eau",
+   "La vitesse d'un courant",
+   "La profondeur de l'océan",
+   "La quantité de sels dissous dans l'eau"
+  ],
+  "answer": 3,
+  "why": [
+   "Non : la température se mesure avec un thermomètre.",
+   "Non : ce n'est pas une vitesse.",
+   "Non : ce n'est pas une profondeur.",
+   ""
+  ],
+  "explanation": "La salinité est la quantité de sels dissous dans l'eau. Avec la température, elle fait varier la densité de l'eau de mer."
+ },
+ {
+  "id": "c7-033",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "document",
+  "prompt": "Sur la carte du cours, le Gulf Stream est dessiné en rouge. Que fait ce courant ?",
+  "choices": [
+   "Il transporte de l'eau chaude vers les hautes latitudes de l'Atlantique Nord",
+   "Il transporte de l'eau froide du pôle vers l'équateur",
+   "Il reste immobile au milieu de l'océan",
+   "Il transporte du sable vers les plages"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : les courants froids sont en bleu, comme le courant du Labrador.",
+   "Non : un courant est par définition un déplacement d'eau.",
+   "Non : un courant océanique déplace une masse d'eau."
+  ],
+  "explanation": "Le Gulf Stream est un courant chaud : il transporte de l'eau chaude depuis le golfe du Mexique vers le nord-est, jusqu'aux hautes latitudes de l'Atlantique Nord. Il prolonge sa route par la dérive nord-atlantique."
+ },
+ {
+  "id": "c7-034",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "document",
+  "prompt": "Sur la carte du cours de l'Atlantique Nord, lequel de ces courants est un courant froid ?",
+  "choices": [
+   "Le Gulf Stream",
+   "Le courant du Labrador",
+   "La dérive nord-atlantique",
+   "Le courant nord-équatorial"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : le Gulf Stream est un courant chaud.",
+   "",
+   "Non : la dérive nord-atlantique prolonge le Gulf Stream, elle apporte de l'eau chaude.",
+   "Non : il est représenté en rouge sur la carte du cours."
+  ],
+  "explanation": "Le courant du Labrador descend du nord, le long de l'Amérique : il apporte de l'eau froide (en bleu sur la carte). Le Gulf Stream, la dérive nord-atlantique et le courant nord-équatorial sont représentés en rouge."
+ },
+ {
+  "id": "c7-035",
+  "chapter": 7,
+  "level": 1,
+  "type": "vf",
+  "skill": "connaissance",
+  "prompt": "Vrai ou faux : les courants océaniques participent aux échanges de chaleur à l'échelle de la planète.",
+  "vrai": true,
+  "explanation": "Vrai : certains courants transportent de l'eau chaude vers les hautes latitudes, d'autres déplacent des eaux froides. Ils redistribuent ainsi une partie de la chaleur à la surface du globe."
+ },
+ {
+  "id": "c7-036",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Qu'est-ce qui forme les courants de surface ?",
+  "choices": [
+   "Les volcans sous-marins",
+   "Les poissons, qui poussent l'eau en nageant",
+   "Les vents, qui entraînent l'eau en surface",
+   "Les bateaux"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : ils ne sont pas à l'origine des grands courants.",
+   "Non : les poissons ne peuvent pas déplacer d'aussi grandes masses d'eau.",
+   "",
+   "Non : les bateaux ne créent pas de courants durables."
+  ],
+  "explanation": "Les vents entraînent une partie de l'eau en surface : ils contribuent aux courants de surface. En profondeur, ce sont surtout les différences de densité qui font circuler l'eau."
+ },
+ {
+  "id": "c7-037",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "En profondeur, qu'est-ce qui fait circuler les masses d'eau ?",
+  "choices": [
+   "Les marées uniquement",
+   "Le vent, qui souffle jusqu'au fond de l'océan",
+   "La lumière du Soleil, qui pousse l'eau",
+   "Les différences de densité liées à la température et à la salinité"
+  ],
+  "answer": 3,
+  "why": [
+   "Non : le cours cite la densité, la température et la salinité.",
+   "Non : le vent agit surtout sur l'eau de surface.",
+   "Non : la lumière ne pousse pas l'eau ; c'est la chaleur qui modifie sa densité.",
+   ""
+  ],
+  "explanation": "En profondeur, les différences de densité, liées notamment à la température et à la salinité, font circuler les masses d'eau. Une eau froide et salée, plus dense, a tendance à couler."
+ },
+ {
+  "id": "c7-038",
+  "chapter": 7,
+  "level": 3,
+  "type": "raisonnement",
+  "skill": "document",
+  "prompt": "Lis le document, puis complète le raisonnement.",
+  "figure": {
+   "kind": "doc",
+   "text": "Expérience : on remplit un aquarium d'eau douce à température ambiante. Avec une paille, on ajoute doucement un peu d'eau très salée, colorée en bleu, à la même température. L'eau bleue descend aussitôt et s'étale au fond de l'aquarium, sous l'eau douce."
+  },
+  "vois": "l'eau salée colorée descend et s'étale au fond, sous l'eau douce",
+  "sais": "une eau plus dense tend à descendre sous une eau moins dense",
+  "choices": [
+   "l'eau salée est plus dense que l'eau douce : la salinité peut faire circuler l'eau en profondeur",
+   "l'eau salée est plus chaude que l'eau douce",
+   "le colorant bleu rend l'eau plus lourde",
+   "l'eau douce et l'eau salée ont la même densité"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : les deux eaux sont à la même température dans l'expérience.",
+   "Non : il n'y a que quelques gouttes de colorant ; c'est le sel qui change la densité.",
+   "Non : si c'était le cas, l'eau bleue ne coulerait pas."
+  ],
+  "explanation": "Je vois que l'eau salée colorée coule sous l'eau douce, or une eau plus dense tend à descendre, donc l'eau salée est plus dense : la salinité modifie la densité, ce qui fait circuler les masses d'eau en profondeur."
+ },
+ {
+  "id": "c7-039",
+  "chapter": 7,
+  "level": 3,
+  "type": "vf",
+  "skill": "connaissance",
+  "prompt": "Vrai ou faux : les courants marins s'expliquent par un seul mécanisme, le vent.",
+  "vrai": false,
+  "explanation": "Faux : les vents forment les courants de surface, mais en profondeur ce sont les différences de densité (température, salinité) qui font circuler l'eau, et la rotation de la Terre modifie leur trajectoire."
+ },
+ {
+  "id": "c7-040",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Quel effet la rotation de la Terre a-t-elle sur les courants océaniques ?",
+  "choices": [
+   "Elle les chauffe",
+   "Elle modifie leur trajectoire",
+   "Elle les arrête la nuit",
+   "Elle augmente la salinité"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : c'est le Soleil qui chauffe l'eau.",
+   "",
+   "Non : les courants sont des déplacements durables, de jour comme de nuit.",
+   "Non : la salinité dépend des sels dissous, pas de la rotation."
+  ],
+  "explanation": "La rotation de la Terre modifie la trajectoire des courants (comme celle des vents). Elle ne fournit pas l'énergie : c'est le Soleil."
+ },
+ {
+  "id": "c7-041",
+  "chapter": 7,
+  "level": 3,
+  "type": "raisonnement",
+  "skill": "document",
+  "prompt": "Lis le tableau, puis complète le raisonnement.",
+  "figure": {
+   "kind": "table",
+   "headers": [
+    "Ville (valeurs arrondies)",
+    "Latitude",
+    "Température moyenne de janvier",
+    "Courant près de la côte"
+   ],
+   "rows": [
+    [
+     "Brest (France)",
+     "48° N",
+     "7 °C",
+     "Dérive nord-atlantique (chaude)"
+    ],
+    [
+     "Saint-Jean de Terre-Neuve (Canada)",
+     "48° N",
+     "−5 °C",
+     "Courant du Labrador (froid)"
+    ]
+   ]
+  },
+  "vois": "à la même latitude, Brest a une moyenne de 7 °C en janvier et Saint-Jean de Terre-Neuve −5 °C",
+  "sais": "les courants océaniques transportent de la chaleur et influencent les climats des régions côtières",
+  "choices": [
+   "Brest reçoit beaucoup plus d'énergie solaire que Saint-Jean",
+   "les deux villes devraient avoir le même climat, le tableau est faux",
+   "le courant chaud qui longe les côtes européennes contribue à adoucir l'hiver à Brest",
+   "l'hiver à Brest est doux parce qu'il y a moins de vent"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : elles sont à la même latitude, elles reçoivent à peu près la même énergie solaire.",
+   "Non : le climat ne dépend pas que de la latitude.",
+   "",
+   "Non : le tableau ne parle pas de vent, mais des courants."
+  ],
+  "explanation": "Je vois que Brest est beaucoup plus douce en hiver que Saint-Jean de Terre-Neuve, à la même latitude, or la dérive nord-atlantique apporte de l'eau chaude près des côtes européennes, donc ce courant contribue à adoucir l'hiver à Brest."
+ },
+ {
+  "id": "c7-042",
+  "chapter": 7,
+  "level": 3,
+  "type": "ordre",
+  "skill": "document",
+  "prompt": "D'après la carte de l'Atlantique Nord, remets dans l'ordre le trajet d'une masse d'eau chaude.",
+  "steps": [
+   "L'eau se réchauffe près de l'équateur",
+   "Le Gulf Stream l'emporte vers le nord-est",
+   "La dérive nord-atlantique l'amène près des côtes de l'Europe",
+   "Refroidie, elle redescend vers le sud avec le courant des Canaries"
+  ],
+  "explanation": "L'eau chauffée dans la zone équatoriale est entraînée par le Gulf Stream vers le nord-est, puis par la dérive nord-atlantique vers l'Europe. Refroidie, elle redescend vers le sud le long de l'Afrique avec le courant des Canaries."
+ },
+ {
+  "id": "c7-043",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "graphique",
+  "prompt": "Le graphique montre la température de l'eau de surface le long d'un trajet en bateau, de l'équateur vers le nord (données fictives). Que remarques-tu ?",
+  "figure": {
+   "kind": "line",
+   "title": "Température de l'eau de surface selon la latitude (données fictives, Atlantique)",
+   "x": {
+    "label": "Latitude",
+    "unit": "° N"
+   },
+   "y": {
+    "label": "Température de l'eau",
+    "unit": "°C"
+   },
+   "points": [
+    [
+     0,
+     28
+    ],
+    [
+     15,
+     26
+    ],
+    [
+     30,
+     22
+    ],
+    [
+     45,
+     15
+    ],
+    [
+     60,
+     9
+    ]
+   ]
+  },
+  "choices": [
+   "L'eau est plus chaude vers le nord",
+   "L'eau gèle dès 30° N",
+   "La température est la même partout",
+   "L'eau se refroidit quand on s'éloigne de l'équateur"
+  ],
+  "answer": 3,
+  "why": [
+   "C'est l'inverse : la courbe baisse vers le nord.",
+   "Non : à 30° N, l'eau est encore à 22 °C.",
+   "Non : elle passe de 28 °C à 9 °C.",
+   ""
+  ],
+  "explanation": "La température de l'eau baisse quand on s'éloigne de l'équateur, car l'énergie solaire reçue y est moins concentrée. Les courants chauds, comme le Gulf Stream, transportent une partie de cette chaleur vers le nord."
+ },
+ {
+  "id": "c7-044",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "D'après le bilan du cours, quel rôle jouent les vents et les courants océaniques ?",
+  "choices": [
+   "Ils redistribuent une partie de la chaleur à la surface du globe",
+   "Ils produisent la chaleur du Soleil",
+   "Ils empêchent toute pluie",
+   "Ils ne jouent aucun rôle dans les climats"
+  ],
+  "answer": 0,
+  "why": [
+   "",
+   "Non : la chaleur vient du Soleil ; les vents et les courants la déplacent.",
+   "Non : les masses d'air en mouvement amènent au contraire nuages et pluie.",
+   "Non : le cours dit qu'ils influencent les climats."
+  ],
+  "explanation": "Le Soleil chauffe inégalement la Terre. Les vents et les courants océaniques redistribuent une partie de cette chaleur à la surface du globe : ils participent à la météo et influencent les climats."
+ },
+ {
+  "id": "c7-045",
+  "chapter": 7,
+  "level": 2,
+  "type": "qcm",
+  "skill": "connaissance",
+  "prompt": "Quelle est la cause principale du changement climatique actuel, d'après le cours ?",
+  "choices": [
+   "Une journée de canicule",
+   "Les émissions humaines de gaz à effet de serre",
+   "Les courants océaniques",
+   "Les anticyclones"
+  ],
+  "answer": 1,
+  "why": [
+   "Non : une journée, c'est de la météo.",
+   "",
+   "Non : les courants transportent la chaleur, ils ne causent pas le réchauffement actuel.",
+   "Non : un anticyclone est une situation météo."
+  ],
+  "explanation": "Le changement climatique actuel est principalement dû aux émissions humaines de gaz à effet de serre. Il modifie les températures et peut perturber les circulations de l'air et de l'eau."
+ },
+ {
+  "id": "c7-046",
+  "chapter": 7,
+  "level": 3,
+  "type": "raisonnement",
+  "skill": "graphique",
+  "prompt": "Le graphique montre l'écart de la température moyenne mondiale par rapport à la période 1951-1980 (valeurs arrondies). Complète le raisonnement.",
+  "figure": {
+   "kind": "line",
+   "title": "Écart de température moyenne mondiale (référence 1951-1980, valeurs arrondies)",
+   "x": {
+    "label": "Année"
+   },
+   "y": {
+    "label": "Écart de température",
+    "unit": "°C"
+   },
+   "points": [
+    [
+     1900,
+     -0.1
+    ],
+    [
+     1920,
+     -0.3
+    ],
+    [
+     1940,
+     0.1
+    ],
+    [
+     1960,
+     0.0
+    ],
+    [
+     1980,
+     0.3
+    ],
+    [
+     2000,
+     0.4
+    ],
+    [
+     2020,
+     1.0
+    ]
+   ]
+  },
+  "vois": "l'écart de température passe d'environ 0 °C vers 1960 à environ +1 °C en 2020",
+  "sais": "le climat se définit à partir de conditions mesurées sur de longues périodes, au moins 30 ans",
+  "choices": [
+   "c'est un simple épisode de météo qui ne dure pas",
+   "la température baisse depuis 1900",
+   "la température mondiale a augmenté sur plusieurs décennies : c'est un changement climatique",
+   "on ne peut rien conclure, il faudrait une seule journée de mesure"
+  ],
+  "answer": 2,
+  "why": [
+   "Non : la hausse dure depuis des décennies, bien au-delà de la météo.",
+   "Non : la courbe monte, surtout depuis 1980.",
+   "",
+   "Non : une seule journée ne dit rien sur le climat."
+  ],
+  "explanation": "Je vois que la température moyenne mondiale augmente nettement depuis plusieurs décennies, or un climat s'étudie sur au moins 30 ans, donc il s'agit bien d'un changement climatique, et pas d'un simple événement météo."
+ }
+]

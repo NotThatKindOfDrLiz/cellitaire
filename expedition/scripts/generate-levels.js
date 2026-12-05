@@ -1,8 +1,9 @@
-// Generate the 42 expedition puzzles (6 regions x 7) into content/levels.json.
+// Generate the expedition puzzles into content/levels.json: the 42-room journey (6 regions x 7),
+// then the open regions (region 7 onward), which use their own seed so adding one never changes the journey.
 // Deterministic (seeded). Each candidate room is solved; the solver's fewest-push solution
 // sets the par, and candidates are scored so difficulty rises through the journey.
-// Usage: node scripts/generate-levels.js [--trials N]
-import { writeFileSync } from 'node:fs';
+// Usage: node scripts/generate-levels.js [--trials N] [--open-only]  (--open-only keeps the existing journey rooms)
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRng } from '../src/engine/rng.js';
@@ -38,7 +39,12 @@ const REGIONS = [
   { w: 8, h: 6, blocks: [3], pushes: [10, 18], density: 0.17 },
   { w: 8, h: 7, blocks: [3], pushes: [12, 22], density: 0.18 },
 ];
+// Open regions (playable from the start, beside the journey): a gentle ramp inside the region.
+const OPEN_REGIONS = [
+  { region: 7, seed: 20261207, w: 7, h: 5, blocks: [1, 1, 2, 2, 2, 3, 3], pushes: [4, 14], density: 0.14 },
+];
 const PER_REGION = 7;
+const openOnly = process.argv.includes('--open-only');
 
 function makeRoom(rng, W, H, nBlocks, density) {
   const w = W + 2, h = H + 2;
@@ -83,9 +89,29 @@ function score(sol) {
   return sol.pushes * 2 + turns;
 }
 
+function pickRoom(rng, spec, nBlocks, minPush, seenRooms, label) {
+  let best = null;
+  for (let k = 0; k < TRIALS; k++) {
+    const rows = makeRoom(rng, spec.w, spec.h, nBlocks, spec.density);
+    if (!rows || seenRooms.has(rows.join('/'))) continue;
+    const { board, state } = parseLevel(rows);
+    const sol = solve(board, state, { maxStates: 60000 });
+    if (!sol || sol.unknown || sol.pushes < minPush) continue;
+    const s = score(sol);
+    // prefer close to the target difficulty, not the hardest possible
+    const fit = -Math.abs(sol.pushes - minPush * 1.2) + s * 0.05;
+    if (!best || fit > best.fit) best = { rows, sol, fit };
+  }
+  if (!best) throw new Error(`${label}: no candidate (try more --trials)`);
+  seenRooms.add(best.rows.join('/'));
+  console.log(`${label}: ${nBlocks} blocks, ${best.sol.pushes} pushes, ${best.sol.moves.length} moves`);
+  return { rows: best.rows, par: { moves: best.sol.moves.length, pushes: best.sol.pushes } };
+}
+
 const rng = createRng(20261204);
-const levels = [];
-TUTORIAL.forEach((rows, i) => {
+let levels = [];
+if (openOnly) levels = JSON.parse(readFileSync(join(ROOT, 'content/levels.json'), 'utf8')).levels.filter(l => l.region <= REGIONS.length);
+else TUTORIAL.forEach((rows, i) => {
   const { board, state } = parseLevel(rows);
   const sol = solve(board, state);
   if (!sol || sol.unknown) throw new Error(`tutorial ${i} unsolvable`);
@@ -93,29 +119,22 @@ TUTORIAL.forEach((rows, i) => {
 });
 
 const seenRooms = new Set(levels.map(l => l.rows.join('/')));
-for (let r = 0; r < REGIONS.length; r++) {
+for (let r = 0; r < (openOnly ? 0 : REGIONS.length); r++) {
   const spec = REGIONS[r];
   const start = r === 0 ? TUTORIAL.length : 0;
   for (let i = start; i < PER_REGION; i++) {
     const nBlocks = spec.blocks[Math.min(i - start, spec.blocks.length - 1)];
     const t = (i - start) / Math.max(1, PER_REGION - start - 1);
     const minPush = Math.round(spec.pushes[0] + t * (spec.pushes[1] - spec.pushes[0]));
-    let best = null;
-    for (let k = 0; k < TRIALS; k++) {
-      const rows = makeRoom(rng, spec.w, spec.h, nBlocks, spec.density);
-      if (!rows || seenRooms.has(rows.join('/'))) continue;
-      const { board, state } = parseLevel(rows);
-      const sol = solve(board, state, { maxStates: 60000 });
-      if (!sol || sol.unknown || sol.pushes < minPush) continue;
-      const s = score(sol);
-      // prefer close to the target difficulty, not the hardest possible
-      const fit = -Math.abs(sol.pushes - minPush * 1.2) + s * 0.05;
-      if (!best || fit > best.fit) best = { rows, sol, fit };
-    }
-    if (!best) throw new Error(`region ${r + 1} level ${i + 1}: no candidate (try more --trials)`);
-    seenRooms.add(best.rows.join('/'));
-    levels.push({ region: r + 1, index: i, rows: best.rows, par: { moves: best.sol.moves.length, pushes: best.sol.pushes } });
-    console.log(`region ${r + 1} level ${i + 1}: ${nBlocks} blocks, ${best.sol.pushes} pushes, ${best.sol.moves.length} moves`);
+    levels.push({ region: r + 1, index: i, ...pickRoom(rng, spec, nBlocks, minPush, seenRooms, `region ${r + 1} level ${i + 1}`) });
+  }
+}
+for (const spec of OPEN_REGIONS) {
+  const orng = createRng(spec.seed);
+  for (let i = 0; i < PER_REGION; i++) {
+    const nBlocks = spec.blocks[Math.min(i, spec.blocks.length - 1)];
+    const minPush = Math.round(spec.pushes[0] + (i / (PER_REGION - 1)) * (spec.pushes[1] - spec.pushes[0]));
+    levels.push({ region: spec.region, index: i, ...pickRoom(orng, spec, nBlocks, minPush, seenRooms, `region ${spec.region} level ${i + 1}`) });
   }
 }
 writeFileSync(join(ROOT, 'content/levels.json'), JSON.stringify({ version: 1, levels }, null, 1) + '\n');
