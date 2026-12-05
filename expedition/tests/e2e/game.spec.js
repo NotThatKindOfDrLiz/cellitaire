@@ -214,6 +214,12 @@ test('notebook: per-chapter progress, review only for chapters reached, reset as
 
 const ocean = (page) => page.locator('.region', { hasText: 'L’océan et le ciel' });
 
+test('map lists the chapters in order, 1 to 7', async ({ page }) => {
+  await fresh(page);
+  const chaps = await page.locator('.region .chap').allTextContents();
+  expect(chaps.map(t => Number(t.match(/Ch\. (\d)/)[1]))).toEqual([1, 2, 3, 4, 5, 6, 7]);
+});
+
 test('open region: playable from the start, keeps its own progress', async ({ page }) => {
   await fresh(page);
   await expect(ocean(page).getByRole('button', { name: /^Salle 1/ })).toBeEnabled();

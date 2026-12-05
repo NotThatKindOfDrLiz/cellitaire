@@ -2,9 +2,9 @@
 // Open expeditions (open: true) sit beside the journey and are playable from the start.
 
 export const EXPEDITIONS = [
-  { id: 'fluides', title: 'Vents et courants', regions: [7], open: true },
   { id: 'vivant', title: 'Voyage dans le vivant', regions: [1, 2, 3, 4] },
   { id: 'terre', title: 'Au cœur de la Terre', regions: [5, 6] },
+  { id: 'fluides', title: 'Vents et courants', regions: [7], open: true },
 ];
 
 export const REGIONS = {

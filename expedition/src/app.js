@@ -86,7 +86,7 @@ function renderMap() {
   const next = Math.min(save.unlocked, JOURNEY_LEVELS - 1);
   const parts = [
     h('h1', { text: save.finished ? 'Expédition terminée !' : 'Ta carte d’expédition' }),
-    h('p', { class: 'lede', text: 'Résous les salles dans l’ordre. Entre deux salles, un point de contrôle te pose une question de SVT. Chaque bonne réponse te donne un indice. La région « Vents et courants » est ouverte dès le départ.' }),
+    h('p', { class: 'lede', text: 'Résous les salles dans l’ordre. Entre deux salles, un point de contrôle te pose une question de SVT. Chaque bonne réponse te donne un indice. La région « Vents et courants », en bas de la carte, est ouverte dès le départ.' }),
     h('p', {}, h('button', { type: 'button', class: 'primary continue', onclick: () => startLevel(next), text: save.unlocked === 0 ? 'Commencer l’expédition' : save.finished ? 'Rejouer la dernière salle' : `Continuer : ${REGIONS[regionOf(next)].name}, salle ${roomOf(next)}` }),
       ' ', h('span', { class: 'hint-count', text: `Indices : ${save.hints}` })),
   ];
